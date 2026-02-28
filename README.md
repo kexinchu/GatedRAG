@@ -1,6 +1,15 @@
-# LiteGate: Online Write Gating for Stable Long-Horizon Agent Memory under Budget Constraints
+# GatedRAG: Online Write Gating for Stable Long-Horizon Agent Memory
 
-## 0. Paper Snapshot
+## 问题和影响面
+- 问题：“写入”是长期 agent 的关键瓶颈
+  - 针对多智能体系统（MAS），一个核心挑战是：如何使智能体有效的管理，解释和重用通过过去积累的信息
+  - 当前大量 agent memory 系统把重点放在 检索(retrieval)，但在长时交互里更常见的失败链条是：
+    - Write noise → Memory pollution → Retrieval injects garbage → Policy drift / hallucinated state → More wrong writes
+  - 影响
+    - 成本面：memory 越写越多导致检索候选与注入内容增大，prompt tokens 持续爬升，出现“越用越贵”
+    - 正确性面：错误或过期内容一旦入库，被反复注入后会系统性拉低成功率
+    - 泛化面：跨域/跨任务迁移时，旧域写入的“局部策略”或事实会污染新域
+  
 - **Core idea (A2)**: Use an *online, lightweight, interpretable* write-gating policy (uncertainty + conflict + task phase) to decide what gets promoted to long-term memory.
 - **Goal**: Reduce memory pollution and prompt growth (token/cost) **without hurting** task success.
 - **Positioning vs. SEDM (arXiv:2509.09498v3)**: SEDM uses verification-heavy admission (SCEC + A/B replay) and self-scheduling evolution; LiteGate targets **deployment-friendly runtime gating** that does not require replay or environment reproduction.

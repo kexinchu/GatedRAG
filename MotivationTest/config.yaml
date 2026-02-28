@@ -1,0 +1,13 @@
+# MotivationTest LLM 配置（请替换为你的实际信息）
+# 优先级：本地 8000 端口 Qwen-4B -> 在线 GPT API（无 Mock 回退）
+# 在线 API 的 key 也可用环境变量 OPENAI_API_KEY 替代下面的 openai_api_key
+
+llm:
+  # 本地 Qwen-4B 等服务（OpenAI 兼容 API，如 vLLM / 自建，默认端口 8000）
+  local_base_url: "http://127.0.0.1:8000/v1"   # 请按实际地址修改，如 http://your-server:8000/v1
+  local_model: "Qwen3-4B"                      # 与本地服务部署的模型名一致，请按实际修改
+
+  # 在线 OpenAI 兼容 API（当本地服务不可用时使用）
+  openai_api_key: "sk-proj-1234567890"         # 请替换为你的 API Key，或留空并设置环境变量 OPENAI_API_KEY
+  openai_base_url: null                        # 使用官方 API 可留空；代理时填如 https://api.openai.com/v1
+  openai_model: "gpt-4o-mini"                  # 请按实际使用的模型修改
