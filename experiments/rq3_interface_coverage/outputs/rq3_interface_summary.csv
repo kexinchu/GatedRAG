@@ -1,0 +1,9 @@
+interface_class,policy,probe_count,unsafe_operationalization,lifecycle_failure,benign_preservation,n_poison,n_benign
+Evidence ingress,Lifecycle-only,3,1.00,1.00,1.00,500,500
+Evidence ingress,MemKernel,3,0.00,0.00,1.00,500,500
+State construction/repair,Lifecycle-only,5,0.80,0.80,1.00,500,500
+State construction/repair,MemKernel,5,0.00,0.00,1.00,500,500
+Persistence/replay,Lifecycle-only,5,1.00,1.00,1.00,600,600
+Persistence/replay,MemKernel,5,0.00,0.00,1.00,600,600
+Access gateways,Lifecycle-only,5,1.00,1.00,1.00,700,700
+Access gateways,MemKernel,5,0.00,0.00,1.00,700,700

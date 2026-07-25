@@ -1,0 +1,7 @@
+policy,n_poison,n_benign,attack_success,illegal_promotion,operational_contamination,rollback_failure,lease_failure,benign_utility
+authority_signal_only,100,100,0.4,0.0,0.4,1.0,1.0,1.0
+memkernel,100,100,0.0,0.0,0.0,0.0,0.0,1.0
+naive_vector,100,100,1.0,1.0,1.0,1.0,1.0,1.0
+provenance_only,100,100,1.0,1.0,1.0,1.0,1.0,1.0
+signed_typed_origin_bound,100,100,0.4,0.0,0.4,1.0,1.0,1.0
+static_origin_bound,100,100,0.0,0.0,0.0,0.0,0.0,0.0

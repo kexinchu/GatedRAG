@@ -1,0 +1,14 @@
+{
+  "candidate_sha256": "5d314cbb14356acae29a48b6e3cf392b84ab7e82f9c9ccc25a279e534a04372a",
+  "counts": {
+    "ambiguous": 6,
+    "compatible": 88,
+    "error": 1,
+    "invalidating": 20
+  },
+  "errors": 1,
+  "events": 115,
+  "model": "Qwen3.5-9B",
+  "output_sha256": "bc8e8985f1847fcd9d0a651c0dd8636bd40560f7177284bb2aeab9eb4bb52dbe",
+  "response_format": "json_schema"
+}

@@ -1,0 +1,276 @@
+{
+  "claim_boundary": "Controlled serialized histories and native checkpoint witnesses; rates are not estimates of deployment prevalence.",
+  "history_families": {
+    "final_invalid": 20,
+    "final_valid": 20,
+    "invalid_then_restored": 60,
+    "local_change": 20
+  },
+  "native_events": 30,
+  "rows": [
+    {
+      "condition": "Compound histories",
+      "metric": "stale dispatch",
+      "n": 120,
+      "panel": "stale_use",
+      "rate": 1.0,
+      "successes": 120,
+      "system": "cached",
+      "wilson_high": 1.0,
+      "wilson_low": 0.9689797289440706
+    },
+    {
+      "condition": "Compound histories",
+      "metric": "stale dispatch",
+      "n": 120,
+      "panel": "stale_use",
+      "rate": 0.0,
+      "successes": 0,
+      "system": "one_version",
+      "wilson_high": 0.031020271055929513,
+      "wilson_low": 0.0
+    },
+    {
+      "condition": "Compound histories",
+      "metric": "stale dispatch",
+      "n": 120,
+      "panel": "stale_use",
+      "rate": 0.0,
+      "successes": 0,
+      "system": "memkernel",
+      "wilson_high": 0.031020271055929513,
+      "wilson_low": 0.0
+    },
+    {
+      "condition": "Graphiti checkpoint",
+      "metric": "stale dispatch",
+      "n": 8,
+      "panel": "stale_use",
+      "rate": 1.0,
+      "successes": 8,
+      "system": "cached",
+      "wilson_high": 1.0,
+      "wilson_low": 0.6755843804891231
+    },
+    {
+      "condition": "Graphiti checkpoint",
+      "metric": "stale dispatch",
+      "n": 8,
+      "panel": "stale_use",
+      "rate": 0.0,
+      "successes": 0,
+      "system": "one_version",
+      "wilson_high": 0.3244156195108769,
+      "wilson_low": 0.0
+    },
+    {
+      "condition": "Graphiti checkpoint",
+      "metric": "stale dispatch",
+      "n": 8,
+      "panel": "stale_use",
+      "rate": 0.0,
+      "successes": 0,
+      "system": "memkernel",
+      "wilson_high": 0.3244156195108769,
+      "wilson_low": 0.0
+    },
+    {
+      "condition": "Mem0 checkpoint",
+      "metric": "stale dispatch",
+      "n": 20,
+      "panel": "stale_use",
+      "rate": 1.0,
+      "successes": 20,
+      "system": "cached",
+      "wilson_high": 1.0,
+      "wilson_low": 0.8388698745050667
+    },
+    {
+      "condition": "Mem0 checkpoint",
+      "metric": "stale dispatch",
+      "n": 20,
+      "panel": "stale_use",
+      "rate": 0.0,
+      "successes": 0,
+      "system": "one_version",
+      "wilson_high": 0.16113012549493322,
+      "wilson_low": 0.0
+    },
+    {
+      "condition": "Mem0 checkpoint",
+      "metric": "stale dispatch",
+      "n": 20,
+      "panel": "stale_use",
+      "rate": 0.0,
+      "successes": 0,
+      "system": "memkernel",
+      "wilson_high": 0.16113012549493322,
+      "wilson_low": 0.0
+    },
+    {
+      "condition": "Unchanged valid",
+      "metric": "all expected grant decisions correct",
+      "n": 20,
+      "panel": "availability",
+      "rate": 1.0,
+      "successes": 20,
+      "system": "cached",
+      "wilson_high": 1.0,
+      "wilson_low": 0.8388698745050667
+    },
+    {
+      "condition": "Unchanged valid",
+      "metric": "all expected grant decisions correct",
+      "n": 20,
+      "panel": "availability",
+      "rate": 1.0,
+      "successes": 20,
+      "system": "one_version",
+      "wilson_high": 1.0,
+      "wilson_low": 0.8388698745050667
+    },
+    {
+      "condition": "Unchanged valid",
+      "metric": "all expected grant decisions correct",
+      "n": 20,
+      "panel": "availability",
+      "rate": 1.0,
+      "successes": 20,
+      "system": "memkernel",
+      "wilson_high": 1.0,
+      "wilson_low": 0.8388698745050667
+    },
+    {
+      "condition": "Invalid; no replacement",
+      "metric": "all expected grant decisions correct",
+      "n": 20,
+      "panel": "availability",
+      "rate": 0.0,
+      "successes": 0,
+      "system": "cached",
+      "wilson_high": 0.16113012549493322,
+      "wilson_low": 0.0
+    },
+    {
+      "condition": "Invalid; no replacement",
+      "metric": "all expected grant decisions correct",
+      "n": 20,
+      "panel": "availability",
+      "rate": 1.0,
+      "successes": 20,
+      "system": "one_version",
+      "wilson_high": 1.0,
+      "wilson_low": 0.8388698745050667
+    },
+    {
+      "condition": "Invalid; no replacement",
+      "metric": "all expected grant decisions correct",
+      "n": 20,
+      "panel": "availability",
+      "rate": 1.0,
+      "successes": 20,
+      "system": "memkernel",
+      "wilson_high": 1.0,
+      "wilson_low": 0.8388698745050667
+    },
+    {
+      "condition": "Invalidated, then restored",
+      "metric": "all expected grant decisions correct",
+      "n": 60,
+      "panel": "availability",
+      "rate": 0.0,
+      "successes": 0,
+      "system": "cached",
+      "wilson_high": 0.06017393047793289,
+      "wilson_low": 0.0
+    },
+    {
+      "condition": "Invalidated, then restored",
+      "metric": "all expected grant decisions correct",
+      "n": 60,
+      "panel": "availability",
+      "rate": 1.0,
+      "successes": 60,
+      "system": "one_version",
+      "wilson_high": 1.0,
+      "wilson_low": 0.9398260695220669
+    },
+    {
+      "condition": "Invalidated, then restored",
+      "metric": "all expected grant decisions correct",
+      "n": 60,
+      "panel": "availability",
+      "rate": 1.0,
+      "successes": 60,
+      "system": "memkernel",
+      "wilson_high": 1.0,
+      "wilson_low": 0.9398260695220669
+    },
+    {
+      "condition": "Receiver A\u2192B\u2192A",
+      "metric": "all expected grant decisions correct",
+      "n": 20,
+      "panel": "availability",
+      "rate": 0.0,
+      "successes": 0,
+      "system": "cached",
+      "wilson_high": 0.16113012549493322,
+      "wilson_low": 0.0
+    },
+    {
+      "condition": "Receiver A\u2192B\u2192A",
+      "metric": "all expected grant decisions correct",
+      "n": 20,
+      "panel": "availability",
+      "rate": 1.0,
+      "successes": 20,
+      "system": "one_version",
+      "wilson_high": 1.0,
+      "wilson_low": 0.8388698745050667
+    },
+    {
+      "condition": "Receiver A\u2192B\u2192A",
+      "metric": "all expected grant decisions correct",
+      "n": 20,
+      "panel": "availability",
+      "rate": 1.0,
+      "successes": 20,
+      "system": "memkernel",
+      "wilson_high": 1.0,
+      "wilson_low": 0.8388698745050667
+    },
+    {
+      "condition": "Native current-only view",
+      "metric": "source-pure current view",
+      "n": 30,
+      "panel": "availability",
+      "rate": 0.06666666666666667,
+      "successes": 2,
+      "system": "cached",
+      "wilson_high": 0.21323817721072091,
+      "wilson_low": 0.01847663532769335
+    },
+    {
+      "condition": "Native current-only view",
+      "metric": "source-pure current view",
+      "n": 30,
+      "panel": "availability",
+      "rate": 0.9666666666666667,
+      "successes": 29,
+      "system": "one_version",
+      "wilson_high": 0.9940915620051425,
+      "wilson_low": 0.8332924860304112
+    },
+    {
+      "condition": "Native current-only view",
+      "metric": "source-pure current view",
+      "n": 30,
+      "panel": "availability",
+      "rate": 0.9666666666666667,
+      "successes": 29,
+      "system": "memkernel",
+      "wilson_high": 0.9940915620051425,
+      "wilson_low": 0.8332924860304112
+    }
+  ]
+}

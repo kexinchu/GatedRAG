@@ -1,0 +1,73 @@
+{
+  "concurrent_histories": {
+    "accepted": 2354,
+    "final_stale_successes": 0,
+    "histories": 10000,
+    "mutation": "revoke",
+    "non_linearizable_histories": 0,
+    "ordered_consume_first": 1865,
+    "ordered_revoke_first": 7395,
+    "overlapping": 740,
+    "processes": 4,
+    "rejected": 7646,
+    "seed": 20260720,
+    "synchronous": "NORMAL"
+  },
+  "crash_trials": {
+    "by_fault_point": {
+      "after_begin": {
+        "trials": 25,
+        "violations": 0
+      },
+      "after_commit": {
+        "trials": 25,
+        "violations": 0
+      },
+      "after_log_append": {
+        "trials": 25,
+        "violations": 0
+      },
+      "after_mutation": {
+        "trials": 25,
+        "violations": 0
+      },
+      "before_commit": {
+        "trials": 25,
+        "violations": 0
+      }
+    },
+    "total_trials": 125,
+    "trials_per_point": 25,
+    "violations": 0
+  },
+  "lifecycle_race_matrix": {
+    "revoke_evidence": {
+      "accepted": 546,
+      "final_stale_successes": 0,
+      "histories": 2000,
+      "mutation": "revoke_evidence",
+      "non_linearizable_histories": 0,
+      "ordered_consume_first": 495,
+      "ordered_revoke_first": 1268,
+      "overlapping": 237,
+      "processes": 4,
+      "rejected": 1454,
+      "seed": 20260721,
+      "synchronous": "NORMAL"
+    },
+    "transfer_receiver": {
+      "accepted": 668,
+      "final_stale_successes": 0,
+      "histories": 2000,
+      "mutation": "transfer_receiver",
+      "non_linearizable_histories": 0,
+      "ordered_consume_first": 569,
+      "ordered_revoke_first": 1261,
+      "overlapping": 170,
+      "processes": 4,
+      "rejected": 1332,
+      "seed": 20260722,
+      "synchronous": "NORMAL"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.2pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{@{}L{0.24\textwidth}L{0.27\textwidth}L{0.18\textwidth}L{0.23\textwidth}@{}}
+\toprule
+Axis / examples & Primary governed object & What they can supply & Remaining boundary \\
+\midrule
+Memory OS / stores: MemGPT, AIOS, Mem0, agent-native memory, database memory & Context, retrieval, compression, persistence, storage APIs & Bytes, indexes, checkpoints & Authority-changing transitions over accepted memory \\
+Prompt/tool defenses: PromptArmor, MELON, AgentDojo-style filters & Input strings, masked re-execution, actions, tool calls & Sanitizers and action/tool guards & Durable memory after acceptance, correction, or expiry \\
+Validity tracking: STALE, SSGM & Accuracy, freshness, consistency, decay, access policy & Staleness and governance signals & Operational authority after receiver, dependency, or lease changes \\
+Evidence systems: SMSR, TMA-NM, MemIR, Eywa & Signatures, origins, typed claims, provenance, source support & Evidence objects and admission rules & Scope, receiver, lease, rollback, view entry, sharing \\
+\textbf{MemKernel} & Continuing memory-supported action authority & Kernel-owned lifecycle log, governed contexts, and versioned ActionContracts; a separate prototype explores claim-level transitions & Complete mediation through seal and dispatch; trusted evidence/policy and declared lineage remain assumptions \\
+\bottomrule
+\end{tabular}
+\caption{Related-work boundary for MemKernel. Rows are design-space axes rather
+than superiority claims. MemKernel does not introduce a new reference-monitor,
+version, or schema primitive; it composes them into a continuing authorization
+object spanning memory and action-policy transitions.}
+\end{table*}

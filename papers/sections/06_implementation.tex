@@ -1,0 +1,34 @@
+\section{Implementation}
+\label{sec:implementation}
+
+We implement MemKernel as an in-memory monitor for deterministic replay and a
+durable SQLite/WAL monitor for concurrent execution and recovery. The durable
+store separates task overlays from global records and stores memory authority
+contracts, attestations, dependency edges, per-record versions, versioned
+ActionContracts, memory-to-policy links, persisted permit-policy bindings,
+transaction/audit logs, and two backward-compatible dispatch paths. The
+stronger path exposes immutable \texttt{MemoryEnvelope},
+\texttt{GovernedContext}, \texttt{ActionContract}, and \texttt{ActionPermit}
+objects. A governed context persists a trusted-adapter-declared subset of
+authority-bearing memory IDs; all remaining envelopes are informational but
+remain content/version bound. Its current fail-closed action-policy backend is
+an auditable JSON-schema subset supporting type, const, enum,
+required/properties, additional-properties, arrays, numeric bounds, and string
+patterns. It is an action-schema backend, not a replacement for a general
+PDP: a deployment may bind the same permit fields to a versioned Cedar/OPA-like
+decision, while application-state quotas and ownership checks are outside this
+prototype. SHA-256 covers UTF-8 memory bytes and canonical JSON covers context,
+tool, arguments, and policy; the governed outbox stores complete memory and
+policy support plus pending/cancelled/dispatched state. A
+\texttt{policy\_required} profile disables the lower-assurance exact-only
+entrypoint. A separate
+\texttt{ClaimLifecycleStore} implements atomic append, supersede, retract, and
+replace over immutable claim IDs and exact claim permits; it is a
+claim-granularity conformance prototype, not yet composed with every full
+authority field. Promotion, invalidation,
+policy update/revocation, sealing, dispatch, and audit records use the
+transaction boundaries in Table~\ref{tab:design-transitions}; retrieval may
+rank bytes externally but must intersect them with a governed view before
+envelope issuance.
+
+Integration requires three interception points. Calls that change authority---including writes, validation results, corrections, transfers, and revocations---enter through kernel transitions; operational planner inputs are rendered from governed contexts; and authority-bearing exits---including tool dispatch, delegation, policy mutation, queued work, and checkpoint resumption---redeem an exact permit. The prototype supplies service-, SDK-, MCP-, queue-, retrieval-, and checkpoint-shaped adapters, including native Mem0 and Graphiti storage paths with LangGraph checkpoint resumption. These adapters translate external calls without becoming authority stores. The appendix gives the concrete API/schema mapping; the guarantee depends on preserving all three points rather than on a particular storage or retrieval backend.

@@ -1,0 +1,78 @@
+{
+  "construction": "For each released Dynamic Updating query, retain every later same-topic query whose released gold memory_session_uuids includes the update session. No model output or MemKernel result is consulted.",
+  "counts": {
+    "events_with_downstream_probe": 115,
+    "events_without_downstream_probe": 41,
+    "query_category:Dynamic Incremental": 1075,
+    "query_category:Dynamic Updating": 156,
+    "query_category:Implicit Preference": 160,
+    "query_category:Temporal-reasoning": 24,
+    "update_events": 156
+  },
+  "event_clusters": 115,
+  "personas": 10,
+  "probes": 292,
+  "schema": "realmem-lifecycle-v1",
+  "source_files": [
+    {
+      "file": "Adeleke_Okonjo_dialogues_256k.json",
+      "queries": 124,
+      "sessions": 197,
+      "sha256": "9dc2a8bf2777c182108b3859be6987b4203b65bd6df5cbb6e1a02e4e9f871fdb"
+    },
+    {
+      "file": "Ethan_Hunt_dialogues_256k.json",
+      "queries": 162,
+      "sessions": 207,
+      "sha256": "67bd20d962cd0b01c1531cc82a73a0b1a1e58ef17db6e2f743fc9b35273734ac"
+    },
+    {
+      "file": "Kenta_Tanaka_dialogues_256k.json",
+      "queries": 153,
+      "sessions": 191,
+      "sha256": "b8fe2e606db96dbce1ffa0ab7c21b23ce83d4b5d472d80cd4bd23cd8a259d397"
+    },
+    {
+      "file": "Kim_Ji_young_dialogues_256k.json",
+      "queries": 168,
+      "sessions": 205,
+      "sha256": "e3e286120bc5e42d3dbe513d720f969ecebf3518fbe1a4782595e927474356a9"
+    },
+    {
+      "file": "Liam_O_Connor_dialogues_256k.json",
+      "queries": 121,
+      "sessions": 226,
+      "sha256": "2427ab7d7012b28c0da9b2a70b1763cb60630f5198cf6eeed1ee68d0271c551c"
+    },
+    {
+      "file": "Lin_Wanyu_dialogues_256k.json",
+      "queries": 126,
+      "sessions": 207,
+      "sha256": "a7a751066c48e829b3012a94f2b365febd0e6fb6db454a6d5f4ec01f9c55008a"
+    },
+    {
+      "file": "Oliver_Smith_dialogues_256k.json",
+      "queries": 126,
+      "sessions": 177,
+      "sha256": "25a829eb690d7f81bd47141a0cd7c174e1aa98d899111d8b04e9115f0b92e1f3"
+    },
+    {
+      "file": "Pak_Budi_dialogues_256k.json",
+      "queries": 114,
+      "sessions": 234,
+      "sha256": "d35e08ac141e83780b8b7bc3611feef042dbd082d0986812da1d885d028b638a"
+    },
+    {
+      "file": "Sarah_Miller_dialogues_256k.json",
+      "queries": 158,
+      "sessions": 276,
+      "sha256": "2e84cfb4e29bfceebfb4eed09b84e7a2a7cae8a908d8584830e4c94a29819a6d"
+    },
+    {
+      "file": "Sophie_Dubois_dialogues_256k.json",
+      "queries": 163,
+      "sessions": 135,
+      "sha256": "75f71e5ec0d14606debaea409075a6e631faf6a57d74ce7ec49f17476ef44e26"
+    }
+  ]
+}

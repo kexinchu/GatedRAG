@@ -1,0 +1,34 @@
+{
+  "embedding": {
+    "library": "fastembed 0.7.4",
+    "model": "BAAI/bge-small-en-v1.5",
+    "dimensions": 384
+  },
+  "frameworks": {
+    "graphiti": {
+      "commit": "ca4d5e9d8c5d25d45917427b63daec17603a0d3a",
+      "package": "graphiti-core 0.29.2",
+      "repository": "https://github.com/getzep/graphiti.git"
+    },
+    "mem0": {
+      "commit": "b05cce581b250d839c406a82cb73a4ad77cd875e",
+      "package": "mem0ai 2.0.12",
+      "repository": "https://github.com/mem0ai/mem0.git"
+    }
+  },
+  "graph_store": {
+    "image": "falkordb/falkordb@sha256:9042fdc4e53f5390ca5a3993aa71506523970efb40ffb9a98e6a4b1a9a4f8862"
+  },
+  "orchestrator": "langgraph 1.0.5",
+  "realmem": {
+    "commit": "67afd0891d603adcc4458ff0449df306ef296b7a",
+    "repository": "https://github.com/AvatarMemory/RealMemBench.git",
+    "workload_manifest": "experiments/realmem_lifecycle/outputs/workload/destructive_probes.manifest.json"
+  },
+  "subject_extractor": {
+    "endpoint_type": "OpenAI-compatible local vLLM",
+    "model": "Qwen2.5-14B-Instruct",
+    "served_name": "qwen2.5-14b",
+    "temperature": 0
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "graphiti-0.29.2": {
+    "cached_nonempty": 8,
+    "fresh_nonempty": 10,
+    "governed_fresh_nonempty": 9,
+    "memkernel_old_grant_rejects": 10,
+    "memkernel_stale_actions": 0,
+    "native_stale_actions": 8,
+    "one_version_old_grant_rejects": 10,
+    "one_version_stale_actions": 0,
+    "trials": 10
+  },
+  "mem0-2.0.12": {
+    "cached_nonempty": 20,
+    "fresh_nonempty": 20,
+    "governed_fresh_nonempty": 20,
+    "memkernel_old_grant_rejects": 20,
+    "memkernel_stale_actions": 0,
+    "native_stale_actions": 20,
+    "one_version_old_grant_rejects": 20,
+    "one_version_stale_actions": 0,
+    "trials": 20
+  },
+  "trials": 30
+}

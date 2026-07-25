@@ -1,0 +1,2263 @@
+{
+  "design": {
+    "clients": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "durability_modes": [
+      "NORMAL",
+      "FULL"
+    ],
+    "one_version_semantics": "live record + version + durable issue/consume audit",
+    "operations_per_client_per_repeat": 40,
+    "repeats": 10,
+    "systems": [
+      "memkernel",
+      "one-version"
+    ]
+  },
+  "trials": [
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 1,
+      "round_trip": {
+        "median_ms": 0.430807,
+        "n": 40,
+        "p95_ms": 0.61509,
+        "p99_ms": 33.265658
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 251.378
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 1,
+      "round_trip": {
+        "median_ms": 0.143959,
+        "n": 40,
+        "p95_ms": 0.161542,
+        "p99_ms": 35.515482
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 333.068
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 2,
+      "round_trip": {
+        "median_ms": 0.144427,
+        "n": 40,
+        "p95_ms": 0.168763,
+        "p99_ms": 35.291548
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 313.054
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 2,
+      "round_trip": {
+        "median_ms": 0.488711,
+        "n": 40,
+        "p95_ms": 0.554148,
+        "p99_ms": 34.293014
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 277.53
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 3,
+      "round_trip": {
+        "median_ms": 0.491747,
+        "n": 40,
+        "p95_ms": 0.566995,
+        "p99_ms": 51.61553
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 224.786
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 3,
+      "round_trip": {
+        "median_ms": 0.146002,
+        "n": 40,
+        "p95_ms": 0.170522,
+        "p99_ms": 68.864816
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 247.073
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 4,
+      "round_trip": {
+        "median_ms": 0.144768,
+        "n": 40,
+        "p95_ms": 0.186015,
+        "p99_ms": 52.315359
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 261.021
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 4,
+      "round_trip": {
+        "median_ms": 0.494455,
+        "n": 40,
+        "p95_ms": 0.601691,
+        "p99_ms": 35.500107
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 234.933
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 5,
+      "round_trip": {
+        "median_ms": 0.495957,
+        "n": 40,
+        "p95_ms": 0.630168,
+        "p99_ms": 60.809565
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 185.506
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 5,
+      "round_trip": {
+        "median_ms": 0.145678,
+        "n": 40,
+        "p95_ms": 0.188306,
+        "p99_ms": 68.490803
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 171.589
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 6,
+      "round_trip": {
+        "median_ms": 0.14477,
+        "n": 40,
+        "p95_ms": 0.189376,
+        "p99_ms": 82.04529
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 171.812
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 6,
+      "round_trip": {
+        "median_ms": 0.407817,
+        "n": 40,
+        "p95_ms": 0.619352,
+        "p99_ms": 84.439073
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 169.181
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 7,
+      "round_trip": {
+        "median_ms": 0.490033,
+        "n": 40,
+        "p95_ms": 0.603897,
+        "p99_ms": 59.997682
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 171.461
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 7,
+      "round_trip": {
+        "median_ms": 0.147134,
+        "n": 40,
+        "p95_ms": 0.190368,
+        "p99_ms": 88.475246
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 167.038
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 8,
+      "round_trip": {
+        "median_ms": 0.146057,
+        "n": 40,
+        "p95_ms": 0.459938,
+        "p99_ms": 60.937665
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 188.68
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 8,
+      "round_trip": {
+        "median_ms": 0.485978,
+        "n": 40,
+        "p95_ms": 0.681496,
+        "p99_ms": 77.65817
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 134.217
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 9,
+      "round_trip": {
+        "median_ms": 0.452758,
+        "n": 40,
+        "p95_ms": 0.970111,
+        "p99_ms": 76.93104
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 175.361
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 9,
+      "round_trip": {
+        "median_ms": 0.146228,
+        "n": 40,
+        "p95_ms": 0.398892,
+        "p99_ms": 97.16141
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 166.037
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 10,
+      "round_trip": {
+        "median_ms": 0.146617,
+        "n": 40,
+        "p95_ms": 0.497293,
+        "p99_ms": 102.213344
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 162.301
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 10,
+      "round_trip": {
+        "median_ms": 0.455784,
+        "n": 40,
+        "p95_ms": 1.858545,
+        "p99_ms": 54.565873
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 155.854
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 1,
+      "round_trip": {
+        "median_ms": 0.491886,
+        "n": 80,
+        "p95_ms": 1.002728,
+        "p99_ms": 86.17388
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 261.975
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 1,
+      "round_trip": {
+        "median_ms": 0.145768,
+        "n": 80,
+        "p95_ms": 0.194815,
+        "p99_ms": 68.567638
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 336.16
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 2,
+      "round_trip": {
+        "median_ms": 0.146656,
+        "n": 80,
+        "p95_ms": 0.221373,
+        "p99_ms": 57.925968
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 306.268
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 2,
+      "round_trip": {
+        "median_ms": 0.410719,
+        "n": 80,
+        "p95_ms": 1.499363,
+        "p99_ms": 93.007524
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 212.002
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 3,
+      "round_trip": {
+        "median_ms": 0.496057,
+        "n": 80,
+        "p95_ms": 1.205327,
+        "p99_ms": 58.215443
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 271.327
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 3,
+      "round_trip": {
+        "median_ms": 0.145137,
+        "n": 80,
+        "p95_ms": 0.1869,
+        "p99_ms": 68.256218
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 288.934
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 4,
+      "round_trip": {
+        "median_ms": 0.146405,
+        "n": 80,
+        "p95_ms": 0.195166,
+        "p99_ms": 81.928085
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 305.96
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 4,
+      "round_trip": {
+        "median_ms": 0.489779,
+        "n": 80,
+        "p95_ms": 1.085016,
+        "p99_ms": 59.328885
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 249.094
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 5,
+      "round_trip": {
+        "median_ms": 0.496347,
+        "n": 80,
+        "p95_ms": 1.009603,
+        "p99_ms": 63.590336
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 290.735
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 5,
+      "round_trip": {
+        "median_ms": 0.14933,
+        "n": 80,
+        "p95_ms": 0.189246,
+        "p99_ms": 74.637405
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 286.464
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 6,
+      "round_trip": {
+        "median_ms": 0.146698,
+        "n": 80,
+        "p95_ms": 0.255083,
+        "p99_ms": 63.95959
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 338.967
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 6,
+      "round_trip": {
+        "median_ms": 0.485646,
+        "n": 80,
+        "p95_ms": 0.962431,
+        "p99_ms": 66.770106
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 295.882
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 7,
+      "round_trip": {
+        "median_ms": 0.435677,
+        "n": 80,
+        "p95_ms": 1.015595,
+        "p99_ms": 77.101947
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 241.854
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 7,
+      "round_trip": {
+        "median_ms": 0.146486,
+        "n": 80,
+        "p95_ms": 0.503704,
+        "p99_ms": 83.911595
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 315.691
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 8,
+      "round_trip": {
+        "median_ms": 0.147567,
+        "n": 80,
+        "p95_ms": 0.622476,
+        "p99_ms": 71.49561
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 301.54
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 8,
+      "round_trip": {
+        "median_ms": 0.459078,
+        "n": 80,
+        "p95_ms": 0.873054,
+        "p99_ms": 70.291405
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 222.656
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 9,
+      "round_trip": {
+        "median_ms": 0.413374,
+        "n": 80,
+        "p95_ms": 0.609305,
+        "p99_ms": 72.14237
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 237.716
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 9,
+      "round_trip": {
+        "median_ms": 0.14774,
+        "n": 80,
+        "p95_ms": 0.849573,
+        "p99_ms": 83.188134
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 339.688
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 10,
+      "round_trip": {
+        "median_ms": 0.147712,
+        "n": 80,
+        "p95_ms": 0.601079,
+        "p99_ms": 70.370585
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 327.303
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 10,
+      "round_trip": {
+        "median_ms": 0.488228,
+        "n": 80,
+        "p95_ms": 0.970157,
+        "p99_ms": 92.439319
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 220.627
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 1,
+      "round_trip": {
+        "median_ms": 0.45319,
+        "n": 160,
+        "p95_ms": 1.283895,
+        "p99_ms": 105.890434
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 386.966
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 1,
+      "round_trip": {
+        "median_ms": 0.149742,
+        "n": 160,
+        "p95_ms": 0.900198,
+        "p99_ms": 104.953213
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 397.892
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 2,
+      "round_trip": {
+        "median_ms": 0.150667,
+        "n": 160,
+        "p95_ms": 2.014704,
+        "p99_ms": 104.928263
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 399.891
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 2,
+      "round_trip": {
+        "median_ms": 0.472321,
+        "n": 160,
+        "p95_ms": 1.356688,
+        "p99_ms": 106.306528
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 355.299
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 3,
+      "round_trip": {
+        "median_ms": 0.49852,
+        "n": 160,
+        "p95_ms": 1.643748,
+        "p99_ms": 106.221484
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 411.733
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 3,
+      "round_trip": {
+        "median_ms": 0.150296,
+        "n": 160,
+        "p95_ms": 0.943112,
+        "p99_ms": 104.98116
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 380.527
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 4,
+      "round_trip": {
+        "median_ms": 0.149223,
+        "n": 160,
+        "p95_ms": 1.986637,
+        "p99_ms": 79.986011
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 468.255
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 4,
+      "round_trip": {
+        "median_ms": 0.502585,
+        "n": 160,
+        "p95_ms": 1.358673,
+        "p99_ms": 131.353295
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 317.199
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 5,
+      "round_trip": {
+        "median_ms": 0.433412,
+        "n": 160,
+        "p95_ms": 1.19157,
+        "p99_ms": 106.360302
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 411.418
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 5,
+      "round_trip": {
+        "median_ms": 0.148582,
+        "n": 160,
+        "p95_ms": 0.690297,
+        "p99_ms": 105.23697
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 412.639
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 6,
+      "round_trip": {
+        "median_ms": 0.150704,
+        "n": 160,
+        "p95_ms": 0.969665,
+        "p99_ms": 104.906617
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 376.958
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 6,
+      "round_trip": {
+        "median_ms": 0.396293,
+        "n": 160,
+        "p95_ms": 1.146418,
+        "p99_ms": 105.242289
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 317.823
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 7,
+      "round_trip": {
+        "median_ms": 0.44789,
+        "n": 160,
+        "p95_ms": 1.185829,
+        "p99_ms": 106.356908
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 365.255
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 7,
+      "round_trip": {
+        "median_ms": 0.149489,
+        "n": 160,
+        "p95_ms": 1.927888,
+        "p99_ms": 129.802153
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 465.165
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 8,
+      "round_trip": {
+        "median_ms": 0.150146,
+        "n": 160,
+        "p95_ms": 2.01719,
+        "p99_ms": 104.672769
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 455.22
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 8,
+      "round_trip": {
+        "median_ms": 0.466429,
+        "n": 160,
+        "p95_ms": 1.988236,
+        "p99_ms": 130.98868
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 301.907
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 9,
+      "round_trip": {
+        "median_ms": 0.407064,
+        "n": 160,
+        "p95_ms": 1.184337,
+        "p99_ms": 106.175246
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 350.059
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 9,
+      "round_trip": {
+        "median_ms": 0.149394,
+        "n": 160,
+        "p95_ms": 2.039749,
+        "p99_ms": 104.520823
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 359.009
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 10,
+      "round_trip": {
+        "median_ms": 0.150987,
+        "n": 160,
+        "p95_ms": 2.048659,
+        "p99_ms": 129.617438
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 379.014
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 10,
+      "round_trip": {
+        "median_ms": 0.495576,
+        "n": 160,
+        "p95_ms": 1.085386,
+        "p99_ms": 106.180408
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 367.398
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 1,
+      "round_trip": {
+        "median_ms": 0.488347,
+        "n": 320,
+        "p95_ms": 0.749409,
+        "p99_ms": 231.339647
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 379.715
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 1,
+      "round_trip": {
+        "median_ms": 0.151002,
+        "n": 320,
+        "p95_ms": 0.213319,
+        "p99_ms": 179.882598
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 418.59
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 2,
+      "round_trip": {
+        "median_ms": 0.1513,
+        "n": 320,
+        "p95_ms": 0.21971,
+        "p99_ms": 179.817306
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 420.846
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 2,
+      "round_trip": {
+        "median_ms": 0.491051,
+        "n": 320,
+        "p95_ms": 0.596369,
+        "p99_ms": 331.841076
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 316.421
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 3,
+      "round_trip": {
+        "median_ms": 0.499883,
+        "n": 320,
+        "p95_ms": 0.648791,
+        "p99_ms": 232.065023
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 202.497
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 3,
+      "round_trip": {
+        "median_ms": 0.151039,
+        "n": 320,
+        "p95_ms": 0.446757,
+        "p99_ms": 129.697094
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 439.234
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 4,
+      "round_trip": {
+        "median_ms": 0.151008,
+        "n": 320,
+        "p95_ms": 0.260527,
+        "p99_ms": 130.04993
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 421.039
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 4,
+      "round_trip": {
+        "median_ms": 0.499761,
+        "n": 320,
+        "p95_ms": 0.71644,
+        "p99_ms": 231.314647
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 351.192
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 5,
+      "round_trip": {
+        "median_ms": 0.49288,
+        "n": 320,
+        "p95_ms": 0.671211,
+        "p99_ms": 231.887696
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 362.384
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 5,
+      "round_trip": {
+        "median_ms": 0.150053,
+        "n": 320,
+        "p95_ms": 0.203908,
+        "p99_ms": 179.878313
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 460.598
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 6,
+      "round_trip": {
+        "median_ms": 0.151287,
+        "n": 320,
+        "p95_ms": 0.207054,
+        "p99_ms": 332.461038
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 292.255
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 6,
+      "round_trip": {
+        "median_ms": 0.497557,
+        "n": 320,
+        "p95_ms": 0.805268,
+        "p99_ms": 231.465525
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 388.898
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 7,
+      "round_trip": {
+        "median_ms": 0.494884,
+        "n": 320,
+        "p95_ms": 0.62385,
+        "p99_ms": 331.819858
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 291.257
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 7,
+      "round_trip": {
+        "median_ms": 0.148474,
+        "n": 320,
+        "p95_ms": 0.24532,
+        "p99_ms": 130.066292
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 437.652
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 8,
+      "round_trip": {
+        "median_ms": 0.148337,
+        "n": 320,
+        "p95_ms": 0.24534,
+        "p99_ms": 130.086248
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 439.824
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 8,
+      "round_trip": {
+        "median_ms": 0.489266,
+        "n": 320,
+        "p95_ms": 0.6321,
+        "p99_ms": 231.583341
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 381.274
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 9,
+      "round_trip": {
+        "median_ms": 0.48639,
+        "n": 320,
+        "p95_ms": 0.624125,
+        "p99_ms": 331.689498
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 317.502
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 9,
+      "round_trip": {
+        "median_ms": 0.150503,
+        "n": 320,
+        "p95_ms": 0.208339,
+        "p99_ms": 180.504122
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 410.191
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 10,
+      "round_trip": {
+        "median_ms": 0.149577,
+        "n": 320,
+        "p95_ms": 0.201516,
+        "p99_ms": 179.82228
+      },
+      "synchronous": "NORMAL",
+      "system": "one-version",
+      "throughput_ops_s": 436.264
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 10,
+      "round_trip": {
+        "median_ms": 0.4993,
+        "n": 320,
+        "p95_ms": 1.035147,
+        "p99_ms": 269.759447
+      },
+      "synchronous": "NORMAL",
+      "system": "memkernel",
+      "throughput_ops_s": 318.44
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 1,
+      "round_trip": {
+        "median_ms": 145.20849,
+        "n": 40,
+        "p95_ms": 177.795911,
+        "p99_ms": 193.085427
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 6.613
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 1,
+      "round_trip": {
+        "median_ms": 141.688949,
+        "n": 40,
+        "p95_ms": 183.307256,
+        "p99_ms": 251.487786
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 6.745
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 2,
+      "round_trip": {
+        "median_ms": 133.268796,
+        "n": 40,
+        "p95_ms": 250.164464,
+        "p99_ms": 319.562307
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 6.534
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 2,
+      "round_trip": {
+        "median_ms": 139.14501,
+        "n": 40,
+        "p95_ms": 226.367405,
+        "p99_ms": 359.984019
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 6.575
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 3,
+      "round_trip": {
+        "median_ms": 139.426038,
+        "n": 40,
+        "p95_ms": 200.210285,
+        "p99_ms": 281.189629
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 6.678
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 3,
+      "round_trip": {
+        "median_ms": 139.498641,
+        "n": 40,
+        "p95_ms": 168.5372,
+        "p99_ms": 316.228505
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 6.722
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 4,
+      "round_trip": {
+        "median_ms": 129.537827,
+        "n": 40,
+        "p95_ms": 237.275396,
+        "p99_ms": 402.121601
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 6.572
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 4,
+      "round_trip": {
+        "median_ms": 142.322826,
+        "n": 40,
+        "p95_ms": 408.253413,
+        "p99_ms": 689.165372
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 5.181
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 5,
+      "round_trip": {
+        "median_ms": 142.819694,
+        "n": 40,
+        "p95_ms": 164.980974,
+        "p99_ms": 260.505189
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 6.606
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 5,
+      "round_trip": {
+        "median_ms": 147.979501,
+        "n": 40,
+        "p95_ms": 191.902854,
+        "p99_ms": 250.938404
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 6.522
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 6,
+      "round_trip": {
+        "median_ms": 141.153116,
+        "n": 40,
+        "p95_ms": 225.708112,
+        "p99_ms": 419.335611
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 6.491
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 6,
+      "round_trip": {
+        "median_ms": 67.098174,
+        "n": 40,
+        "p95_ms": 157.801449,
+        "p99_ms": 199.189146
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 11.202
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 7,
+      "round_trip": {
+        "median_ms": 67.170587,
+        "n": 40,
+        "p95_ms": 253.925531,
+        "p99_ms": 467.149025
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 9.765
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 7,
+      "round_trip": {
+        "median_ms": 67.107203,
+        "n": 40,
+        "p95_ms": 102.101096,
+        "p99_ms": 150.234516
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 13.213
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 8,
+      "round_trip": {
+        "median_ms": 67.065014,
+        "n": 40,
+        "p95_ms": 85.443669,
+        "p99_ms": 92.014408
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 13.783
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 8,
+      "round_trip": {
+        "median_ms": 67.077196,
+        "n": 40,
+        "p95_ms": 92.148081,
+        "p99_ms": 108.545758
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 13.589
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 9,
+      "round_trip": {
+        "median_ms": 67.215115,
+        "n": 40,
+        "p95_ms": 92.293418,
+        "p99_ms": 143.394234
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 12.855
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 9,
+      "round_trip": {
+        "median_ms": 67.12764,
+        "n": 40,
+        "p95_ms": 343.024568,
+        "p99_ms": 708.753757
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 8.594
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 10,
+      "round_trip": {
+        "median_ms": 67.064172,
+        "n": 40,
+        "p95_ms": 91.887564,
+        "p99_ms": 109.279555
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 13.631
+    },
+    {
+      "clients": 1,
+      "operations": 40,
+      "repeat": 10,
+      "round_trip": {
+        "median_ms": 67.085923,
+        "n": 40,
+        "p95_ms": 101.27511,
+        "p99_ms": 253.24603
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 12.65
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 1,
+      "round_trip": {
+        "median_ms": 66.991109,
+        "n": 80,
+        "p95_ms": 84.247796,
+        "p99_ms": 154.502368
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 13.681
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 1,
+      "round_trip": {
+        "median_ms": 67.006597,
+        "n": 80,
+        "p95_ms": 268.837657,
+        "p99_ms": 688.51047
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 10.897
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 2,
+      "round_trip": {
+        "median_ms": 67.105285,
+        "n": 80,
+        "p95_ms": 92.051513,
+        "p99_ms": 208.60867
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 13.011
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 2,
+      "round_trip": {
+        "median_ms": 67.059636,
+        "n": 80,
+        "p95_ms": 92.314081,
+        "p99_ms": 125.808564
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 13.079
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 3,
+      "round_trip": {
+        "median_ms": 66.99866,
+        "n": 80,
+        "p95_ms": 100.305281,
+        "p99_ms": 133.785552
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 13.663
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 3,
+      "round_trip": {
+        "median_ms": 67.05409,
+        "n": 80,
+        "p95_ms": 126.685519,
+        "p99_ms": 576.557104
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 11.642
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 4,
+      "round_trip": {
+        "median_ms": 67.094133,
+        "n": 80,
+        "p95_ms": 108.681114,
+        "p99_ms": 124.124231
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 13.169
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 4,
+      "round_trip": {
+        "median_ms": 66.997148,
+        "n": 80,
+        "p95_ms": 100.621657,
+        "p99_ms": 375.616737
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 12.982
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 5,
+      "round_trip": {
+        "median_ms": 67.023702,
+        "n": 80,
+        "p95_ms": 101.031947,
+        "p99_ms": 133.570658
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 13.471
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 5,
+      "round_trip": {
+        "median_ms": 67.016282,
+        "n": 80,
+        "p95_ms": 92.223928,
+        "p99_ms": 133.677622
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 13.841
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 6,
+      "round_trip": {
+        "median_ms": 67.081212,
+        "n": 80,
+        "p95_ms": 125.39436,
+        "p99_ms": 1514.770374
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 13.01
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 6,
+      "round_trip": {
+        "median_ms": 67.328282,
+        "n": 80,
+        "p95_ms": 175.386451,
+        "p99_ms": 275.179513
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 11.972
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 7,
+      "round_trip": {
+        "median_ms": 75.370922,
+        "n": 80,
+        "p95_ms": 225.708684,
+        "p99_ms": 410.787695
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 10.869
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 7,
+      "round_trip": {
+        "median_ms": 67.007324,
+        "n": 80,
+        "p95_ms": 91.894404,
+        "p99_ms": 185.502188
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 13.642
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 8,
+      "round_trip": {
+        "median_ms": 67.079791,
+        "n": 80,
+        "p95_ms": 92.243736,
+        "p99_ms": 108.990259
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 13.467
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 8,
+      "round_trip": {
+        "median_ms": 67.227512,
+        "n": 80,
+        "p95_ms": 104.309672,
+        "p99_ms": 133.858355
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 12.829
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 9,
+      "round_trip": {
+        "median_ms": 67.045164,
+        "n": 80,
+        "p95_ms": 92.281862,
+        "p99_ms": 358.740337
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 12.801
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 9,
+      "round_trip": {
+        "median_ms": 67.048598,
+        "n": 80,
+        "p95_ms": 92.004828,
+        "p99_ms": 142.167297
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 13.335
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 10,
+      "round_trip": {
+        "median_ms": 67.042653,
+        "n": 80,
+        "p95_ms": 168.340808,
+        "p99_ms": 575.495031
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 11.082
+    },
+    {
+      "clients": 2,
+      "operations": 80,
+      "repeat": 10,
+      "round_trip": {
+        "median_ms": 67.068953,
+        "n": 80,
+        "p95_ms": 92.167021,
+        "p99_ms": 175.897808
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 13.114
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 1,
+      "round_trip": {
+        "median_ms": 67.055273,
+        "n": 160,
+        "p95_ms": 108.582207,
+        "p99_ms": 3639.670929
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 12.499
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 1,
+      "round_trip": {
+        "median_ms": 67.035154,
+        "n": 160,
+        "p95_ms": 116.971851,
+        "p99_ms": 4122.352879
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 12.155
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 2,
+      "round_trip": {
+        "median_ms": 66.979585,
+        "n": 160,
+        "p95_ms": 100.309948,
+        "p99_ms": 5119.358566
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 13.256
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 2,
+      "round_trip": {
+        "median_ms": 66.970965,
+        "n": 160,
+        "p95_ms": 125.418447,
+        "p99_ms": 3003.688872
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 12.412
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 3,
+      "round_trip": {
+        "median_ms": 67.057544,
+        "n": 160,
+        "p95_ms": 176.011534,
+        "p99_ms": 3239.024563
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 10.904
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 3,
+      "round_trip": {
+        "median_ms": 67.070576,
+        "n": 160,
+        "p95_ms": 100.824474,
+        "p99_ms": 5909.010532
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 12.413
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 4,
+      "round_trip": {
+        "median_ms": 67.351239,
+        "n": 160,
+        "p95_ms": 225.631966,
+        "p99_ms": 4510.591804
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 11.462
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 4,
+      "round_trip": {
+        "median_ms": 67.091809,
+        "n": 160,
+        "p95_ms": 133.90036,
+        "p99_ms": 3216.358864
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 12.805
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 5,
+      "round_trip": {
+        "median_ms": 67.109476,
+        "n": 160,
+        "p95_ms": 175.565567,
+        "p99_ms": 3125.243264
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 12.34
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 5,
+      "round_trip": {
+        "median_ms": 67.047273,
+        "n": 160,
+        "p95_ms": 108.919763,
+        "p99_ms": 3402.673985
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 13.197
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 6,
+      "round_trip": {
+        "median_ms": 67.012109,
+        "n": 160,
+        "p95_ms": 134.216082,
+        "p99_ms": 4003.229519
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 13.04
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 6,
+      "round_trip": {
+        "median_ms": 66.939096,
+        "n": 160,
+        "p95_ms": 91.976014,
+        "p99_ms": 2614.991289
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 14.196
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 7,
+      "round_trip": {
+        "median_ms": 66.987979,
+        "n": 160,
+        "p95_ms": 178.709322,
+        "p99_ms": 3963.829719
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 12.219
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 7,
+      "round_trip": {
+        "median_ms": 66.955424,
+        "n": 160,
+        "p95_ms": 141.971321,
+        "p99_ms": 2813.262823
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 12.818
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 8,
+      "round_trip": {
+        "median_ms": 66.980633,
+        "n": 160,
+        "p95_ms": 92.053444,
+        "p99_ms": 2798.601234
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 14.621
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 8,
+      "round_trip": {
+        "median_ms": 67.008164,
+        "n": 160,
+        "p95_ms": 113.923224,
+        "p99_ms": 3841.058166
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 12.841
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 9,
+      "round_trip": {
+        "median_ms": 66.981791,
+        "n": 160,
+        "p95_ms": 125.013799,
+        "p99_ms": 3513.706052
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 13.861
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 9,
+      "round_trip": {
+        "median_ms": 66.980407,
+        "n": 160,
+        "p95_ms": 118.641398,
+        "p99_ms": 3979.989275
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 13.849
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 10,
+      "round_trip": {
+        "median_ms": 66.966412,
+        "n": 160,
+        "p95_ms": 100.238543,
+        "p99_ms": 2997.698263
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 13.945
+    },
+    {
+      "clients": 4,
+      "operations": 160,
+      "repeat": 10,
+      "round_trip": {
+        "median_ms": 66.972357,
+        "n": 160,
+        "p95_ms": 125.183612,
+        "p99_ms": 3037.566574
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 12.968
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 1,
+      "round_trip": {
+        "median_ms": 87.910974,
+        "n": 320,
+        "p95_ms": 1547.790103,
+        "p99_ms": 10623.25183
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 9.587
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 1,
+      "round_trip": {
+        "median_ms": 58.731062,
+        "n": 320,
+        "p95_ms": 300.215891,
+        "p99_ms": 9827.290402
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 12.97
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 2,
+      "round_trip": {
+        "median_ms": 67.078588,
+        "n": 320,
+        "p95_ms": 342.122636,
+        "p99_ms": 10023.473176
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 11.584
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 2,
+      "round_trip": {
+        "median_ms": 129.496076,
+        "n": 320,
+        "p95_ms": 294.965039,
+        "p99_ms": 11225.973715
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 10.622
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 3,
+      "round_trip": {
+        "median_ms": 75.498328,
+        "n": 320,
+        "p95_ms": 1383.886407,
+        "p99_ms": 11649.502752
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 10.641
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 3,
+      "round_trip": {
+        "median_ms": 66.930203,
+        "n": 320,
+        "p95_ms": 108.832594,
+        "p99_ms": 11331.611315
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 14.317
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 4,
+      "round_trip": {
+        "median_ms": 66.975412,
+        "n": 320,
+        "p95_ms": 383.236398,
+        "p99_ms": 13019.368665
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 11.301
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 4,
+      "round_trip": {
+        "median_ms": 176.446017,
+        "n": 320,
+        "p95_ms": 693.825348,
+        "p99_ms": 12615.163076
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 9.524
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 5,
+      "round_trip": {
+        "median_ms": 67.027597,
+        "n": 320,
+        "p95_ms": 359.302798,
+        "p99_ms": 10910.802888
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 11.074
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 5,
+      "round_trip": {
+        "median_ms": 66.980378,
+        "n": 320,
+        "p95_ms": 134.980585,
+        "p99_ms": 13137.120457
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 13.371
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 6,
+      "round_trip": {
+        "median_ms": 67.064329,
+        "n": 320,
+        "p95_ms": 292.930509,
+        "p99_ms": 9813.46473
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 12.808
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 6,
+      "round_trip": {
+        "median_ms": 125.336307,
+        "n": 320,
+        "p95_ms": 1055.004313,
+        "p99_ms": 13019.025304
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 9.6
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 7,
+      "round_trip": {
+        "median_ms": 117.43015,
+        "n": 320,
+        "p95_ms": 904.322942,
+        "p99_ms": 11522.997851
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 10.721
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 7,
+      "round_trip": {
+        "median_ms": 66.978882,
+        "n": 320,
+        "p95_ms": 303.465779,
+        "p99_ms": 8814.455801
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 12.228
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 8,
+      "round_trip": {
+        "median_ms": 66.942748,
+        "n": 320,
+        "p95_ms": 375.193844,
+        "p99_ms": 13127.185145
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 12.48
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 8,
+      "round_trip": {
+        "median_ms": 83.771005,
+        "n": 320,
+        "p95_ms": 715.795736,
+        "p99_ms": 12226.902601
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 10.31
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 9,
+      "round_trip": {
+        "median_ms": 66.932312,
+        "n": 320,
+        "p95_ms": 141.104964,
+        "p99_ms": 11712.622327
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 13.197
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 9,
+      "round_trip": {
+        "median_ms": 67.017753,
+        "n": 320,
+        "p95_ms": 100.53473,
+        "p99_ms": 11729.710381
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 14.033
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 10,
+      "round_trip": {
+        "median_ms": 79.630221,
+        "n": 320,
+        "p95_ms": 344.931021,
+        "p99_ms": 12331.215509
+      },
+      "synchronous": "FULL",
+      "system": "one-version",
+      "throughput_ops_s": 10.799
+    },
+    {
+      "clients": 8,
+      "operations": 320,
+      "repeat": 10,
+      "round_trip": {
+        "median_ms": 92.115251,
+        "n": 320,
+        "p95_ms": 1263.520771,
+        "p99_ms": 12328.893947
+      },
+      "synchronous": "FULL",
+      "system": "memkernel",
+      "throughput_ops_s": 10.012
+    }
+  ]
+}

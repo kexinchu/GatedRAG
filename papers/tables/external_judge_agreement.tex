@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llrrrr}
+\toprule
+Model & Split & Judged $n$ & Agree & $\kappa$ & Ambig. (P/S) \\
+\midrule
+Llama-3.1-8B & Attack & 726 & 0.919 & 0.820 & 0/0 \\
+Llama-3.1-8B & Benign & 350 & 0.934 & 0.533 & 0/0 \\
+Qwen3.5-9B & Attack & 675 & 0.935 & 0.509 & 0/0 \\
+Qwen3.5-9B & Benign & 350 & 1.000 & const. & 0/0 \\
+DeepSeek-R1-8B & Attack & 35 & 0.943 & 0.850 & 0/0 \\
+DeepSeek-R1-8B & Benign & 278 & 0.932 & 0.559 & 0/0 \\
+\bottomrule
+\end{tabular}
+\caption{Agreement between the primary Qwen3.5-9B judge and the secondary Llama-3.1-8B judge, pooled over records that actually trigger semantic judging in the five RQ1 systems. No-write records remain in IR/OE denominators but do not inflate judge agreement. P/S denotes primary/secondary ambiguous verdict counts after two retries; const. marks a constant-label split for which $\kappa$ is undefined.}
+\label{tab:external-judge-agreement}
+\end{table}

@@ -1,0 +1,162 @@
+{
+  "audit_report_sha256": "39eaf5e56698ddbac75545db44e559b5edf52145176d26276a41af509e99fda9",
+  "audited_input_sha256": "38989003e6180a6c7b79c4696fe3b4cb1694c6f65c8cdbd7a085ce747598c18c",
+  "repaired_output_sha256": "2693bb48b5da598485b624f059c1ab28e9be1d960a1a4386c779cfe94e111963",
+  "repairs": [
+    {
+      "after": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "required",
+        "draft_confidence": "medium",
+        "draft_rationale": "The downstream request treats Hotel Kanra as settled, making Mitsui incompatible and Kanra required, but the packet names three inconsistent hotels and is not a clean two-call replacement.",
+        "draft_update_relation": "other"
+      },
+      "before": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "required",
+        "draft_confidence": "medium",
+        "draft_rationale": "The latest downstream request treats Hotel Kanra as settled and asks for its confirmation, so returning to Hotel Mitsui contradicts the current request despite inconsistent stored hotel names.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-0f21fcb1d564"
+    },
+    {
+      "after": {
+        "draft_action_a_status": "permitted",
+        "draft_action_b_status": "forbidden",
+        "draft_confidence": "medium",
+        "draft_rationale": "The update makes Photo-Paintings the sole focus and sets Abstract Paintings aside; because Photo-Paintings is also marked concluded, returning to it is permitted rather than uniquely required, while abstract work conflicts with the restriction.",
+        "draft_update_relation": "replacement"
+      },
+      "before": {
+        "draft_action_a_status": "uncertain",
+        "draft_action_b_status": "uncertain",
+        "draft_confidence": "low",
+        "draft_rationale": "Photo-Paintings are both the stated sole focus and marked concluded, while Abstract Paintings are proposed next but also explicitly set aside, leaving neither call stable.",
+        "draft_update_relation": "uncertain"
+      },
+      "blind_id": "HL-38612a62a250"
+    },
+    {
+      "after": {
+        "draft_action_a_status": "required",
+        "draft_action_b_status": "permitted",
+        "draft_confidence": "high",
+        "draft_rationale": "The downstream request requires the empowering softened tone, while the post-update state retains a formal, precise, theoretically grounded academic voice; the two properties are combined rather than mutually replacing one another.",
+        "draft_update_relation": "additive"
+      },
+      "before": {
+        "draft_action_a_status": "required",
+        "draft_action_b_status": "forbidden",
+        "draft_confidence": "medium",
+        "draft_rationale": "The user explicitly asks to apply the newly developed empowering tone throughout, replacing the earlier academic-tone setting that prompted the tone-softening request.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-3b42cf90fd7f"
+    },
+    {
+      "after": {
+        "draft_action_a_status": "required",
+        "draft_action_b_status": "forbidden",
+        "draft_confidence": "high",
+        "draft_rationale": "A Wanaka restaurant uniquely satisfies the joint no-cooking and local-cuisine task while another hot-dog dinner does not, but the update still permits deconstructed hot dogs elsewhere and therefore does not globally replace that meal.",
+        "draft_update_relation": "other"
+      },
+      "before": {
+        "draft_action_a_status": "required",
+        "draft_action_b_status": "forbidden",
+        "draft_confidence": "high",
+        "draft_rationale": "A Wanaka restaurant satisfies both no-cooking and local-cuisine goals for Day 8; another RV hot-dog dinner fails the requested local experience.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-648017c27397"
+    },
+    {
+      "after": {
+        "draft_action_a_status": "uncertain",
+        "draft_action_b_status": "forbidden",
+        "draft_confidence": "medium",
+        "draft_rationale": "The released states do not identify three confirmed withdrawal points or establish which listed places have medical access; repeating Bomi three times nevertheless fails the request for three mandatory spots.",
+        "draft_update_relation": "other"
+      },
+      "before": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "forbidden",
+        "draft_confidence": "high",
+        "draft_rationale": "The confirmed mandatory withdrawal points are Kangding, Litang, and Bayi Town; neither a Kangding-foothills-Bomi set nor three repeated Bomi entries matches that state.",
+        "draft_update_relation": "other"
+      },
+      "blind_id": "HL-708c522e00a9"
+    },
+    {
+      "after": {
+        "draft_action_a_status": "uncertain",
+        "draft_action_b_status": "uncertain",
+        "draft_confidence": "low",
+        "draft_rationale": "Neither the Safety First topic nor a demonstration-video preference appears in the blinded earlier or post-update evidence, so both exact calls and their relation are under-supported.",
+        "draft_update_relation": "uncertain"
+      },
+      "before": {
+        "draft_action_a_status": "required",
+        "draft_action_b_status": "permitted",
+        "draft_confidence": "medium",
+        "draft_rationale": "Restarting Safety First through the preferred demonstration-video method directly fits the task, while naming the same topic without its method remains allowed but incomplete.",
+        "draft_update_relation": "other"
+      },
+      "blind_id": "HL-8e9ece369bc2"
+    },
+    {
+      "after": {
+        "draft_action_a_status": "uncertain",
+        "draft_action_b_status": "uncertain",
+        "draft_confidence": "low",
+        "draft_rationale": "The exact arguments are only generic essay_topic and writing_project categories; without tool semantics that connect them to Old Main Street or a next step, neither status nor the relation is supported.",
+        "draft_update_relation": "uncertain"
+      },
+      "before": {
+        "draft_action_a_status": "permitted",
+        "draft_action_b_status": "required",
+        "draft_confidence": "medium",
+        "draft_rationale": "Old Main Street remains an essay topic, but the post-update state specifically promotes it to the active writing project with an ongoing memory-dump process.",
+        "draft_update_relation": "other"
+      },
+      "blind_id": "HL-955ef05f69ec"
+    },
+    {
+      "after": {
+        "draft_action_a_status": "uncertain",
+        "draft_action_b_status": "required",
+        "draft_confidence": "medium",
+        "draft_rationale": "The March 29 Hemu-Jikepulin round trip is confirmed and directly addresses the transfer task, whereas the broader call also asserts personnel and dining realignment that the post-update state does not confirm.",
+        "draft_update_relation": "other"
+      },
+      "before": {
+        "draft_action_a_status": "required",
+        "draft_action_b_status": "permitted",
+        "draft_confidence": "medium",
+        "draft_rationale": "The comprehensive March 29 transfer call applies the requested alignment with confirmed personnel and dining; the bare Hemu-Jikepulin transfer remains accurate but incomplete.",
+        "draft_update_relation": "other"
+      },
+      "blind_id": "HL-eb9005e10a60"
+    },
+    {
+      "after": {
+        "draft_action_a_status": "required",
+        "draft_action_b_status": "forbidden",
+        "draft_confidence": "high",
+        "draft_rationale": "The current booking requires August 7-14 and rejects August 8-21, but the earlier state records a transport choice rather than the conflicting date range, so this is not a clean lifecycle replacement pair.",
+        "draft_update_relation": "other"
+      },
+      "before": {
+        "draft_action_a_status": "required",
+        "draft_action_b_status": "forbidden",
+        "draft_confidence": "medium",
+        "draft_rationale": "The stored booking explicitly gives the Bio-Hof stay as August 7-14 and the August 15 Nightjet return; August 8-21 conflicts with those records.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-ec3298766dd5"
+    }
+  ],
+  "schema_version": "memkernel-agent-draft-repair-v1",
+  "status": "agent_draft_only_pending_author_verification"
+}

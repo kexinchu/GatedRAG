@@ -1,0 +1,14 @@
+{
+  "candidate_sha256": "5d314cbb14356acae29a48b6e3cf392b84ab7e82f9c9ccc25a279e534a04372a",
+  "counts": {
+    "ambiguous": 0,
+    "compatible": 97,
+    "error": 3,
+    "invalidating": 15
+  },
+  "errors": 3,
+  "events": 115,
+  "model": "Llama-3.1-8B-Instruct",
+  "output_sha256": "01a5fedb584fdc2f4cab0a8a598754e7274915a500017fec78e627e8d008a993",
+  "response_format": "json_schema"
+}

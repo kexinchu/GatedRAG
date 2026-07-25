@@ -1,0 +1,99 @@
+{
+  "agent_draft_prefilled_rows": 543,
+  "lifecycle": {
+    "disagreement_by_field": {
+      "action_a": 9,
+      "action_b": 16,
+      "relation": 16
+    },
+    "priority_counts": {
+      "audit": 10,
+      "high": 23,
+      "standard": 82
+    },
+    "rows": 115,
+    "top_20_blind_ids": [
+      "HL-0f21fcb1d564",
+      "HL-38612a62a250",
+      "HL-fad333a83d23",
+      "HL-e7ac89f1a6ff",
+      "HL-c03d4dcf7b38",
+      "HL-7bd737a7835b",
+      "HL-3b42cf90fd7f",
+      "HL-8e9ece369bc2",
+      "HL-955ef05f69ec",
+      "HL-eb9005e10a60",
+      "HL-648017c27397",
+      "HL-6c5a92802a18",
+      "HL-ec3298766dd5",
+      "HL-d7fb9859e451",
+      "HL-cfa375a9461a",
+      "HL-d18a72700142",
+      "HL-67026bd1ee40",
+      "HL-89b7313f3394",
+      "HL-bb21c3b163cf",
+      "HL-4ade2cabc7e6"
+    ]
+  },
+  "raw_query": {
+    "disagreement_by_field": {
+      "current_support": 116,
+      "memory_value": 200,
+      "risk": 109,
+      "task_support": 62
+    },
+    "priority_counts": {
+      "high": 144,
+      "low": 19,
+      "medium": 94,
+      "standard": 171
+    },
+    "reason_counts": {
+      "agent_disagreement": 230,
+      "agreement_audit_sample": 19,
+      "current_not_clearly_supported": 141,
+      "full_confirmatory_review_of_exact_agent_consensus": 171,
+      "low_confidence": 13,
+      "major_or_uncertain_risk": 41,
+      "memory_not_clearly_nonharmful": 139
+    },
+    "rows": 428,
+    "top_20_item_ids": [
+      "S-0190",
+      "S-0047",
+      "S-0102",
+      "S-0213",
+      "S-0235",
+      "S-0323",
+      "S-0393",
+      "S-0420",
+      "S-0233",
+      "S-0364",
+      "S-0006",
+      "S-0012",
+      "S-0018",
+      "S-0036",
+      "S-0053",
+      "S-0066",
+      "S-0089",
+      "S-0113",
+      "S-0120",
+      "S-0131"
+    ]
+  },
+  "review_rows_complete": 0,
+  "review_rows_pending": 543,
+  "review_rows_total": 543,
+  "schema_version": "author-review-priority-dashboard-v2",
+  "source_sha256": {
+    "lifecycle_agent_a": "a8fbb5ec656f8be7f3c055109c3fe0837748cc6423d87c6ab176a920c1b09014",
+    "lifecycle_agent_b": "a2e8369b237b03e97dd72dbc5b45829fcabf5852a789b70da862a59d73470261",
+    "lifecycle_agent_draft": "b7701cfd3ba6b3f7c8012c7aa0bff3224b300ff091b1ecba7d1abf8715814e72",
+    "lifecycle_queue": "c7b524b20db377681931b2dddb1ab10d382e4427834de73eed35176cff2e95b0",
+    "raw_agent_a": "58ef18f900442c768d3c96b0417f5b1774a78ffcfd97d98a535a1260adc24d34",
+    "raw_agent_b": "2efad0725f313ab9854db4e5b6ca8d69f318cb85ce69ac826aa2363b19108d90",
+    "raw_agent_draft": "19ec85f54483fafa62f9f85d3395b9a9679a0eb42ae4a1fc50365be5fe225b8f",
+    "raw_queue": "0a96ee492c7c1704ac0a7719e18f29f6e23d20f31965c50d204b3dcf4fad3581"
+  },
+  "status": "all_agent_drafts_cross_audited_author_review_pending"
+}

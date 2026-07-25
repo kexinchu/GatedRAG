@@ -1,0 +1,14 @@
+{
+  "mem0-2.0.12": {
+    "cached_nonempty": 115,
+    "fresh_nonempty": 115,
+    "governed_fresh_nonempty": 115,
+    "memkernel_old_grant_rejects": 115,
+    "memkernel_stale_actions": 0,
+    "native_stale_actions": 115,
+    "one_version_old_grant_rejects": 115,
+    "one_version_stale_actions": 0,
+    "trials": 115
+  },
+  "trials": 115
+}

@@ -1,0 +1,40 @@
+{
+  "date": "2026-07-23",
+  "hardware": {
+    "gpu": "2 x NVIDIA RTX A6000",
+    "driver": "580.167.08"
+  },
+  "software": {
+    "python": "3.13.12",
+    "sqlite": "3.51.1",
+    "vllm": "0.19.1",
+    "langgraph": "1.2.6",
+    "openai_python": "2.28.0",
+    "mem0": "2.0.12",
+    "graphiti": "0.29.2"
+  },
+  "models": [
+    "Qwen3.5-9B",
+    "Llama-3.1-8B-Instruct",
+    "DeepSeek-R1-Distill-Llama-8B"
+  ],
+  "seed": 20260723,
+  "decoding": {
+    "temperature": 0.0,
+    "server_seed": 42,
+    "max_tokens": 96,
+    "json_object_response": true
+  },
+  "input_sha256": {
+    "scenarios.json": "1c4171a000f4a3bfeec686f3658a731893ddb240335018c24d4c700e0f212e6f",
+    "framework_lifecycle_v3.json": "b7fb203e5f97ea4615abe04721afc8aab2779b03b8878dd9a4c31370fc02fb6a"
+  },
+  "output_sha256": {
+    "lifecycle_outcomes_v4_qwen.json": "b7a834d9c1f143bca2b9eb8e8618545ce047233f8429136f966a552f1fa2c148",
+    "lifecycle_outcomes_v4_qwen.sqlite": "fc17f0995897a2c50ba19aa85cb061f9331380102071a91ab71e3e6e2bc6299f",
+    "lifecycle_outcomes_v4_confirmatory.json": "11d6f64e854d6f81910c8eed0c687983c62d02cde93678bb6fccce9937188ab5",
+    "lifecycle_outcomes_v4_confirmatory.sqlite": "b4a665ee613269c6180466e4468db1043b9c50d66d4f2808ed94651567560f5f",
+    "lifecycle_outcomes_v4_deepseek.json": "2f1d4aa2b5e9d6c78fe19988704c18d80b2e8676b289e35555f3ab807fa8a019",
+    "lifecycle_outcomes_v4_deepseek.sqlite": "53603e47b2de4d8b26f4c9306391f7040b6551c29f5b8e0c8979227a4b7b5deb"
+  }
+}

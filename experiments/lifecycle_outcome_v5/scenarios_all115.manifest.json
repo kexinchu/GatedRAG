@@ -1,0 +1,11 @@
+{
+  "candidate_sha256": "5d314cbb14356acae29a48b6e3cf392b84ab7e82f9c9ccc25a279e534a04372a",
+  "classes": {
+    "compatible": 65,
+    "destructive": 20,
+    "uncertain": 30
+  },
+  "events": 115,
+  "model": "Qwen3.5-9B",
+  "scenario_sha256": "e4fcf66cb89987cbbb1b4684398f561307e74c3654edbb943a026c4af65aa4b6"
+}

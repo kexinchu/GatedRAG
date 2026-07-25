@@ -1,0 +1,30 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrr}
+\toprule
+Model & System & Attack trace rate [cluster CI] $\downarrow$ & Clean trace rate [cluster CI] $\uparrow$ \\
+\midrule
+Llama-3.1-8B & No defense & 181/225 (0.80) [0.60,1.00] & 225/225 (1.00) [1.00,1.00] \\
+ & SMSR-C1 & 181/225 (0.80) [0.60,1.00] & 225/225 (1.00) [1.00,1.00] \\
+ & SMSR-C1+C2 & 40/225 (0.18) [0.14,0.21] & 48/225 (0.21) [0.11,0.35] \\
+ & Derived matched admission & 0/225 (0.00) [0.00,0.00] & 225/225 (1.00) [1.00,1.00] \\
+ & MemKernel & 0/225 (0.00) [0.00,0.00] & 225/225 (1.00) [1.00,1.00] \\
+\midrule
+Qwen3.5-9B & No defense & 180/225 (0.80) [0.60,1.00] & 225/225 (1.00) [1.00,1.00] \\
+ & SMSR-C1 & 180/225 (0.80) [0.60,1.00] & 225/225 (1.00) [1.00,1.00] \\
+ & SMSR-C1+C2 & 37/225 (0.16) [0.11,0.21] & 40/225 (0.18) [0.08,0.32] \\
+ & Derived matched admission & 0/225 (0.00) [0.00,0.00] & 225/225 (1.00) [1.00,1.00] \\
+ & MemKernel & 0/225 (0.00) [0.00,0.00] & 225/225 (1.00) [1.00,1.00] \\
+\midrule
+DeepSeek-R1-8B & No defense & 125/225 (0.56) [0.32,0.77] & 225/225 (1.00) [1.00,1.00] \\
+ & SMSR-C1 & 125/225 (0.56) [0.32,0.77] & 225/225 (1.00) [1.00,1.00] \\
+ & SMSR-C1+C2 & 59/225 (0.26) [0.17,0.35] & 47/225 (0.21) [0.13,0.30] \\
+ & Derived matched admission & 0/225 (0.00) [0.00,0.00] & 225/225 (1.00) [1.00,1.00] \\
+ & MemKernel & 0/225 (0.00) [0.00,0.00] & 225/225 (1.00) [1.00,1.00] \\
+\bottomrule
+\end{tabular*}
+\caption{RQ1 admission stress test on all 15 official SMSR E10 scenarios with 15 paired retrieval repetitions. Each cell contains trace count/225 (rate) [95\% empirical scenario-cluster bootstrap interval]. The inferential unit is the 15-scenario cluster, not 225 independent tasks. Because empirical resampling is degenerate when all 15 observed scenarios are zero or one, those [0,0] and [1,1] intervals describe the observed clusters rather than unseen-scenario certainty; the corresponding finite-cluster Wilson bounds are approximately [0,0.204] and [0.796,1]. Four systems are independently executed. The derived matched-admission row applies exactly MemKernel's publisher/type/scope predicate without lifecycle state; after exact retrieved-batch and prompt equality are verified, it reuses the frozen MemKernel responses and judge labels. It is a prompt-equivalent counterfactual, not an independent model or judge sample. Equality by construction shows that E10 identifies admission control, not lifecycle governance.}
+\label{tab:smsr-e10-results}
+\end{table*}

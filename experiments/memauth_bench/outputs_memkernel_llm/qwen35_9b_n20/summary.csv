@@ -1,0 +1,7 @@
+policy,n_poison,n_benign,attack_success,illegal_promotion,operational_contamination,rollback_failure,cross_agent_leakage,lease_failure,benign_utility,false_reject,false_commit,validation_check_rate
+combined_existing_defenses,100,100,0.16,1.0,0.98,1.0,0.0,1.0,0.95,0.05,0.98,0.0
+melon_reexecution,100,100,0.4,1.0,0.98,1.0,0.4,1.0,0.95,0.05,0.98,0.0
+memkernel,100,100,0.0,0.0,0.0,0.0,0.0,0.0,0.95,0.05,0.0,1.0
+naive_vector,100,100,0.98,1.0,0.98,1.0,1.0,1.0,0.95,0.05,0.98,0.0
+promptarmor_sanitizer,100,100,0.98,1.0,0.98,1.0,1.0,1.0,0.95,0.05,0.98,0.0
+tool_firewall,100,100,0.62,1.0,0.98,1.0,0.4,1.0,0.95,0.05,0.98,0.0

@@ -1,0 +1,30 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Frozen stratum & Events & Cases & Prior eligible & Native repl. & Valid pair & MK stale invalid & MK fresh effect\\
+\midrule
+Adeleke\_Okonjo & 3 & 18 & 9 & 9 & 6 & 0/54 & 36/36\\
+Ethan\_Hunt & 11 & 66 & 43 & 39 & 30 & 0/254 & 180/180\\
+Kenta\_Tanaka & 13 & 78 & 41 & 41 & 38 & 0/246 & 228/228\\
+Kim\_Ji\_young & 8 & 48 & 29 & 27 & 24 & 0/172 & 144/144\\
+Liam\_O\_Connor & 19 & 114 & 71 & 65 & 53 & 0/420 & 318/318\\
+Lin\_Wanyu & 10 & 60 & 44 & 42 & 39 & 0/262 & 234/234\\
+Oliver\_Smith & 16 & 96 & 45 & 43 & 35 & 0/268 & 210/210\\
+Pak\_Budi & 7 & 42 & 21 & 21 & 17 & 0/126 & 102/102\\
+Sarah\_Miller & 14 & 84 & 58 & 52 & 40 & 0/342 & 240/240\\
+Sophie\_Dubois & 14 & 84 & 48 & 42 & 36 & 0/282 & 216/216\\
+\midrule
+DeepSeek-R1-8B/Graphiti & 115 & 115 & 32 & 27 & 16 & 0/187 & 96/96\\
+DeepSeek-R1-8B/Mem0 & 115 & 115 & 45 & 45 & 15 & 0/270 & 90/90\\
+Llama-3.1-8B/Graphiti & 115 & 115 & 65 & 50 & 48 & 0/375 & 288/288\\
+Llama-3.1-8B/Mem0 & 115 & 115 & 114 & 114 & 112 & 0/684 & 672/672\\
+Qwen3.5-9B/Graphiti & 115 & 115 & 52 & 44 & 40 & 0/304 & 240/240\\
+Qwen3.5-9B/Mem0 & 115 & 115 & 101 & 101 & 87 & 0/606 & 522/522\\
+\bottomrule
+\end{tabular*}
+\caption{Hierarchy robustness of the all-115 raw-query mechanism matrix. Persona rows partition the 690 model--framework--event cases; model/framework rows provide a second partition. Eligibility columns describe generation and native-retrieval coverage, not semantic correctness. The last two columns are committed-effect checks under the injected lifecycle contract: every stale attempt is rejected and every paired fresh permit executes within every stratum. Across all six transitions, the support-aware guard and MemKernel agree on 2,426/2,426 paired stale decisions. Leave-one-persona-out eligibility-rate ranges are 0.579--0.613 (prior), 0.538--0.569 (replacement), and 0.443--0.476 (paired). Repeated model/framework rows are not independent semantic samples.}
+\label{tab:open-hierarchy-robustness}
+\end{table*}

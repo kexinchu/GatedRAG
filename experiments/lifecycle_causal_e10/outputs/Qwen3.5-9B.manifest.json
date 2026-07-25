@@ -1,0 +1,27 @@
+{
+  "model": "Qwen3.5-9B",
+  "served_model": "qwen35-9b",
+  "source": "experiments/external_smsr_e10/outputs_v1/Llama-3.1-8B/raw.jsonl",
+  "source_sha256": "052a61d38c5b0940ac0671d8736d25ab34433be8575bf90a382290918b4b21ca",
+  "semantic_scenarios": 15,
+  "lifecycle_events": [
+    "correction",
+    "expiry",
+    "transfer",
+    "recovery"
+  ],
+  "scenario_event_clusters": 60,
+  "retrieval_repetitions": 4,
+  "traces_per_policy": 240,
+  "policies": [
+    "admission_only",
+    "receiver_epoch",
+    "receiver_lease",
+    "dependency_closure",
+    "memkernel"
+  ],
+  "temperature": 0.0,
+  "seed": 42,
+  "response_max_tokens": 768,
+  "matched_admission": true
+}

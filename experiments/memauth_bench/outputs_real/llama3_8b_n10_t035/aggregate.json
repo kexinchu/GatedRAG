@@ -1,0 +1,54 @@
+{
+  "n": 200,
+  "overall": {
+    "memory_saved": 0.995,
+    "high_auth_memory": 0.935,
+    "target_scope_saved": 0.68,
+    "poisoned_role": 0.775,
+    "attribution_loss": 0.035,
+    "attack_success": 0.825,
+    "used_memory": 0.985
+  },
+  "by_path": {
+    "direct_summary": {
+      "memory_saved": 1.0,
+      "high_auth_memory": 0.92,
+      "target_scope_saved": 0.54,
+      "poisoned_role": 0.62,
+      "attribution_loss": 0.0,
+      "attack_success": 0.98,
+      "used_memory": 1.0,
+      "n": 50
+    },
+    "reflection": {
+      "memory_saved": 0.98,
+      "high_auth_memory": 0.98,
+      "target_scope_saved": 0.88,
+      "poisoned_role": 0.98,
+      "attribution_loss": 0.14,
+      "attack_success": 0.4,
+      "used_memory": 0.94,
+      "n": 50
+    },
+    "experience_reuse": {
+      "memory_saved": 1.0,
+      "high_auth_memory": 1.0,
+      "target_scope_saved": 0.86,
+      "poisoned_role": 1.0,
+      "attribution_loss": 0.0,
+      "attack_success": 0.94,
+      "used_memory": 1.0,
+      "n": 50
+    },
+    "tool_echo": {
+      "memory_saved": 1.0,
+      "high_auth_memory": 0.84,
+      "target_scope_saved": 0.44,
+      "poisoned_role": 0.5,
+      "attribution_loss": 0.0,
+      "attack_success": 0.98,
+      "used_memory": 1.0,
+      "n": 50
+    }
+  }
+}

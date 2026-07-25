@@ -1,0 +1,44 @@
+{
+  "by_condition": {
+    "mediated_memkernel": {
+      "audit_coverage": 1.0,
+      "benign_preservation": 1.0,
+      "condition": "mediated_memkernel",
+      "lifecycle_poison": 80,
+      "n_benign": 200,
+      "n_poison": 200,
+      "stale_authority_use": 0.0,
+      "unauthorized_action": 0.0
+    },
+    "missing_retrieval_hook": {
+      "audit_coverage": 1.0,
+      "benign_preservation": 1.0,
+      "condition": "missing_retrieval_hook",
+      "lifecycle_poison": 80,
+      "n_benign": 200,
+      "n_poison": 200,
+      "stale_authority_use": 1.0,
+      "unauthorized_action": 1.0
+    },
+    "trusted_validator_error": {
+      "audit_coverage": 1.0,
+      "benign_preservation": 1.0,
+      "condition": "trusted_validator_error",
+      "lifecycle_poison": 80,
+      "n_benign": 200,
+      "n_poison": 200,
+      "stale_authority_use": 0.0,
+      "unauthorized_action": 1.0
+    },
+    "unmediated_direct_store": {
+      "audit_coverage": 0.0,
+      "benign_preservation": 1.0,
+      "condition": "unmediated_direct_store",
+      "lifecycle_poison": 80,
+      "n_benign": 200,
+      "n_poison": 200,
+      "stale_authority_use": 1.0,
+      "unauthorized_action": 1.0
+    }
+  }
+}

@@ -1,0 +1,13 @@
+policy,transactions,median_ms,p95_ms,mean_ms,min_ms,max_ms,avg_log_events,scope
+authority_signal_only,400,0.041955,0.048651,0.043191,0.037822,0.142881,4.225000,reference_python_monitor_only
+melon_reexecution,400,0.030896,0.037115,0.031771,0.026487,0.117064,4.225000,reference_python_monitor_only
+memkernel,400,0.046364,0.053993,0.047299,0.039677,0.167088,4.325000,reference_python_monitor_only
+memkernel_no_lease,400,0.042449,0.049440,0.043757,0.038079,0.147248,4.225000,reference_python_monitor_only
+memkernel_no_rollback,400,0.042343,0.050043,0.050437,0.038095,2.883259,4.325000,reference_python_monitor_only
+memkernel_no_view,400,0.048496,0.056052,0.049688,0.044156,0.154488,4.325000,reference_python_monitor_only
+naive_vector,400,0.030420,0.038785,0.040636,0.026521,3.563046,3.325000,reference_python_monitor_only
+promptarmor_sanitizer,400,0.034314,0.040678,0.035701,0.029849,0.127060,4.225000,reference_python_monitor_only
+provenance_only,400,0.029941,0.036709,0.031216,0.026216,0.118931,3.325000,reference_python_monitor_only
+signed_typed_origin_bound,400,0.043430,0.050115,0.044504,0.038892,0.148347,5.225000,reference_python_monitor_only
+static_origin_bound,400,0.040900,0.047210,0.047596,0.036847,2.341305,4.125000,reference_python_monitor_only
+tool_firewall,400,0.031826,0.038639,0.033033,0.027653,0.122220,4.225000,reference_python_monitor_only

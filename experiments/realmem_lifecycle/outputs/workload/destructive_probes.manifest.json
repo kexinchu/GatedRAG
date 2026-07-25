@@ -1,0 +1,8 @@
+{
+  "event_clusters": 20,
+  "pattern": "\\b(replac(?:e|es|ed|ing)|switch(?:ed|ing)?|no longer|cancel(?:led|ed|ing)?|instead of|change(?:d)? from|downgrad(?:e|ed|ing)|cut by|must not|stop(?:ped|ping)?|move(?:d)? from)\\b",
+  "personas": 9,
+  "probes": 41,
+  "schema": "realmem-destructive-supersession-v1",
+  "selection": "An event is included iff its released updated-memory text contains an explicit replacement, switch, cancellation, downgrade, budget cut, prohibition, or from-X-to-Y phrase. Selection does not inspect any system output."
+}

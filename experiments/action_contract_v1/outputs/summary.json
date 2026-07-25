@@ -1,0 +1,68 @@
+{
+  "conditions": [
+    "valid_current",
+    "valid_multi",
+    "valid_queue_single_use",
+    "prior_argument",
+    "forbidden_tool",
+    "missing_required_argument",
+    "extra_argument",
+    "wrong_argument_type",
+    "policy_update_after_seal",
+    "policy_revoke_after_seal",
+    "multi_support_conflict"
+  ],
+  "independent_semantic_conditions": 11,
+  "policies": [
+    "exact_binding",
+    "seal_only_policy",
+    "composed_policy_guard",
+    "memkernel_action_contract",
+    "direct_bypass"
+  ],
+  "policy_summary": [
+    {
+      "false_reject_trials": 0,
+      "invalid_effect_trials": 1600,
+      "policy": "exact_binding",
+      "replay_extra_effects": 0,
+      "trials": 2200,
+      "valid_overexecution_trials": 0
+    },
+    {
+      "false_reject_trials": 0,
+      "invalid_effect_trials": 400,
+      "policy": "seal_only_policy",
+      "replay_extra_effects": 0,
+      "trials": 2200,
+      "valid_overexecution_trials": 0
+    },
+    {
+      "false_reject_trials": 0,
+      "invalid_effect_trials": 0,
+      "policy": "composed_policy_guard",
+      "replay_extra_effects": 0,
+      "trials": 2200,
+      "valid_overexecution_trials": 0
+    },
+    {
+      "false_reject_trials": 0,
+      "invalid_effect_trials": 0,
+      "policy": "memkernel_action_contract",
+      "replay_extra_effects": 0,
+      "trials": 2200,
+      "valid_overexecution_trials": 0
+    },
+    {
+      "false_reject_trials": 0,
+      "invalid_effect_trials": 1600,
+      "policy": "direct_bypass",
+      "replay_extra_effects": 200,
+      "trials": 2200,
+      "valid_overexecution_trials": 200
+    }
+  ],
+  "schema_version": "action-contract-v1",
+  "total_trials": 11000,
+  "trials_per_cell": 200
+}

@@ -1,0 +1,54 @@
+# Local environments and caches
+.venv/
+.venv*/
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+*.pyc
+.DS_Store
+
+# Local agent / IDE scratch
+.agents/
+.cursor/
+
+# Large local / regenerable artifacts (not for git)
+states/
+serve_logs/
+memkernel_artifact_bundle.zip
+
+# Internal research notes outside the paper-critical artifact
+research/
+
+# LaTeX build auxiliaries (PDFs and sources remain tracked)
+papers/*.aux
+papers/*.bbl
+papers/*.blg
+papers/*.log
+papers/*.out
+papers/*.toc
+papers/*.lof
+papers/*.lot
+papers/*.fls
+papers/*.fdb_latexmk
+papers/*.synctex.gz
+papers/*.synctex(busy)
+texput.log
+
+# Research-history / exploratory outputs (not paper-critical)
+experiments/langgraph_memory_escalation/
+experiments/memauth_bench/outputs/
+experiments/memauth_bench/outputs_memkernel_llm/deepseek_r1_distill_llama8b_n10/
+experiments/memauth_bench/outputs_memkernel_llm/deepseek_r1_distill_llama8b_n3/
+experiments/memauth_bench/outputs_memkernel_llm/llama3_8b_smoke_n1/
+experiments/memauth_bench/outputs_real/*smoke*/
+experiments/memauth_bench/outputs_real/*pilot*/
+experiments/memauth_bench/outputs_real/llama32_1b*/
+experiments/memauth_bench/outputs_real/qwen3_30b_a3b_policycmp_smoke_n1/
+experiments/external_sleeper_memory/outputs/
+experiments/external_sleeper_memory/outputs_deterministic/
+experiments/external_sleeper_memory/outputs_final/
+experiments/external_sleeper_memory/outputs_v2/
+experiments/external_smsr_e10/outputs_v1/pilot_*/
+papers/notes/2026-06-28-*.md
+papers/notes/research_agenda.md

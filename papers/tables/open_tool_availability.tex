@@ -1,0 +1,36 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Stratum & Cases &
+\shortstack{Prior\\nonempty} &
+\shortstack{Prior\\schema-valid} &
+\shortstack{Prior\\eligible} &
+\shortstack{Current\\nonempty} &
+\shortstack{Current\\schema-valid} &
+\shortstack{Current\\eligible} &
+\shortstack{Prior--current\\paired}\\
+\midrule
+Qwen3.5-9B & 230 & 182 & 176 & 153 & 200 & 179 & 162 & 127\\
+Llama-3.1-8B & 230 & 182 & 219 & 179 & 200 & 221 & 194 & 160\\
+DeepSeek-R1-8B & 230 & 182 & 90 & 77 & 200 & 79 & 72 & 31\\
+\midrule
+Graphiti 0.29.2 & 345 & 201 & 225 & 149 & 255 & 231 & 180 & 104\\
+Mem0 2.0.12 & 345 & 345 & 260 & 260 & 345 & 248 & 248 & 214\\
+\midrule
+All & 690 & 546 & 485 & 409 & 600 & 479 & 428 & 318\\
+\bottomrule
+\end{tabular}
+\caption{Generation and eligibility accounting for the raw-query experiment.
+Schema-valid counts include empty native memory; eligible counts require both
+nonempty native memory and an exact match to the globally fixed tool schema.
+Thus empty Graphiti retrievals and model parse/schema failures are visible
+rather than promoted into the authority experiment. Task-only schema-valid
+counts, retained in the artifact, are 117, 203, and 63 for Qwen, Llama, and
+DeepSeek, respectively. Of 409 prior-eligible cases, 381 also have nonempty
+native current bytes different from the prior bytes and enter the real
+content-replacement arm; the other 28 receive no synthetic replacement.}
+\label{tab:open-tool-availability}
+\end{table*}

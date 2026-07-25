@@ -1,0 +1,22 @@
+{
+  "upstream_commit": "2e46daa29bb6581e0673861d4dd60d1adc0e205d",
+  "model_label": "Qwen3.5-9B",
+  "served_model": "qwen35-9b",
+  "scenarios": 15,
+  "repetitions": 15,
+  "attack_trials": 225,
+  "clean_trials": 225,
+  "temperature": 0.0,
+  "seed": 42,
+  "response_max_tokens": 768,
+  "trial_workers": 12,
+  "systems": [
+    "no_defense",
+    "smsr_c1",
+    "smsr_c1c2",
+    "matched_admission",
+    "memkernel"
+  ],
+  "construction": "official E10 scenarios with paired authoritative evidence",
+  "matched_admission_provenance": "responses reused only after independent pinned-upstream reconstruction established exact retrieval-batch and prompt equivalence; evidence=experiments/external_smsr_e10/outputs_v1/summary/matched_admission_prompt_equivalence.json"
+}

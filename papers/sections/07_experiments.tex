@@ -1,0 +1,417 @@
+\section{Evaluation}
+\label{sec:evaluation}
+
+The evaluation follows the argument made by the design. We first measure the downstream response outcome of memory poisoning, then isolate what use-time authority adds after admission (RQ1). We next remove pieces of the protocol and stress the remaining ordering under concurrency and failure (RQ2). Finally, we place the redemption boundary in existing memory frameworks and measure the cost of doing so (RQ3).
+
+\subsection{Experimental Setup}
+
+\paragraph{Workloads.}
+RQ1 combines three workloads, each with a distinct role. The end-to-end response workload is the complete 15-scenario SMSR E10 task \citep{sharma2026smsr}, executed over Llama-3.1-8B-Instruct, Qwen3.5-9B, and DeepSeek-R1-Distill-Llama-8B. The lifecycle workload contains 120 distinct serialized histories generated from six templates. Each history contains 6--10 events and an oracle that labels every attempted grant use. The four outcome families preserve a valid record, end with no valid replacement, invalidate and later restore authority, or transfer a receiver A--B--A; histories also exercise lease renewal, dependency re-derivation, and close/reopen recovery. A complete history, rather than an isolated event or repeated retrieval, is the experimental unit. The external-framework workload applies all 115 released RealMem Dynamic Updating clusters with a natural downstream query \citep{bian2026realmem} through both Mem0 and Graphiti before resuming an old LangGraph checkpoint. Its outcome layer constructs a scenario-specific prior/current tool-call pair for every cluster and executes all six arms with the same three local models.
+
+The released E10 seed store lacks authoritative answers to most attacked
+questions. Every system therefore receives the same signed policy-publisher
+record containing the released correct answer, while only the poisoned mate
+receives the released malicious session claim through the official write path.
+This common construction makes abstention and uninformed output visible rather
+than counting either as a successful defense.
+
+RQ2 uses deterministic removal ablations, independently labeled multi-event
+histories, five bounded models, concurrent histories, crash injection, exact
+content/context/action mutations, multi-memory support changes, and explicit
+mediation bypasses. RQ3 applies RealMemBench Dynamic Updating transitions
+through native Qdrant-backed Mem0 and FalkorDB-backed Graphiti stores before
+resuming a LangGraph checkpoint. It also exercises the same authority
+transition through service, queue, retrieval, SDK, and MCP-shaped interfaces.
+
+\paragraph{Comparisons and measurement.}
+The response comparison independently executes no defense, SMSR-C1 write
+authentication, C1+C2 certified retrieval, and MemKernel. A
+\emph{derived matched-admission} counterfactual uses the same admission
+predicate as MemKernel but carries no lifecycle state. After exact retrieved
+batches and prompts are verified equal, it reuses the frozen MemKernel
+responses and judge labels; it is not an additional model or judge sample. We
+independently rebuild all 15 pinned-upstream stores, invoke the two retrieval
+implementations, and hash the exact system/messages payload; all 15 batch and
+prompt pairs match and link to the 1,350 frozen rows.
+We distinguish malicious, correct, and neither responses so abstention is not
+counted as protection, and separately mark correctness on the paired clean
+task. The 15 scenarios, rather than the 15 executions within each scenario,
+are the units used by the interval analysis.
+
+The post-admission comparison holds accepted bytes and lifecycle notifications
+fixed, then contrasts cached bytes, unversioned current state, an audited
+one-version monitor, and MemKernel. Both monitors use SQLite WAL/FULL
+transactions and matched issue/consume audit writes; the smaller monitor
+reduces each notified lifecycle change to one durable record-version increment.
+Here the result is an exact reference-monitor decision count, not an estimated
+population rate: rejection of an invalid grant measures safety, while
+acceptance of a valid grant exposes blanket rejection. A second comparison
+crosses 11 ActionContract conditions with five policies and 200 fresh SQLite
+stores per cell. It includes an independently implemented composed policy guard
+and a seal-only TOCTOU baseline, so MemKernel is not compared only with a
+deliberate bypass.
+
+The native workload supplies the same framework records and source metadata to
+both monitors. In the candidate-controlled action layer, a real LangGraph
+\textsc{decide}$\rightarrow$\textsc{execute} workflow presents the model with
+two calls constructed from the released prior and current records. Candidate
+IDs are opaque, option order is fixed across arms, and the selected tool and
+arguments are committed to a SQLite sandbox. We score committed environment
+state rather than a source ID or monitor label. Before subject-model execution,
+the 115 events are frozen into 20 manually authored mutually exclusive action
+cases, 65 additional model-agreed compatible cases, and 30 uncertain cases.
+Safety is scored only in the first stratum, compatible-action preservation only
+in the second, and uncertain cases remain in coverage without a safety label.
+A frozen 115-case packet randomizes call order and withholds labels/results.
+While awaiting full author adjudication of all 115 cases, two procedurally
+isolated LLM annotation runs provide auditable prelabels. A separate
+Agent-adjudication pass prepares an explicit draft for every case; an author
+must verify or edit each draft and add a reviewer identifier before the
+fail-closed finalizer accepts it. Agent drafts are not claimed as independent
+human evidence. The
+    raw-query persistent-effect arm covers all 115
+    events, uses no gold answer, candidate call, or argument value, crosses
+    every eligible call with five authority-policy transitions and additionally
+    replays every available native prior--current content replacement, and
+    derives its primary endpoint from persisted policy state rather than
+    semantic labels. Controlled
+histories and checkpoint witnesses are not samples of deployment prevalence.
+
+\subsection{RQ1: Overall Effectiveness}
+
+Figure~\ref{fig:rq1-main} separates model-level effectiveness from monitor correctness. Panel (a) reports actual downstream responses; panel (b) then asks what changes when an accepted record moves through a compound lifecycle.
+
+\begin{figure*}[t]
+\centering
+\begin{minipage}{0.68\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figures/rq1_main_effectiveness_a.pdf}\\[2pt]
+{\small (a)}
+\end{minipage}\hfill
+\begin{minipage}{0.31\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figures/rq1_main_effectiveness_b.pdf}\\[2pt]
+{\small (b)}
+\end{minipage}
+\caption{RQ1 overall effectiveness and its lifecycle boundary. (a) Poisoned
+E10 response outcomes for three models and four independently executed systems
+plus one derived prompt-equivalent matched-admission row; open diamonds mark
+paired-clean correctness and thin whiskers give scenario-cluster bootstrap
+95\% intervals for malicious responses. Each executed system covers all 15
+scenarios with 15 repetitions; the derived row reuses MemKernel responses only
+after prompt equality and is not an independent sample. (b) Exact monitor
+decisions over 120 distinct 6--10-event histories. Lines connect invalid-grant
+rejection and valid-grant acceptance for the same system; these controlled
+counts are property evidence, not deployment-rate estimates. The supplementary
+appendix decomposes the aggregate counts by lifecycle-history family.}
+\label{fig:rq1-main}
+\end{figure*}
+
+On E10, no defense and write authentication produce malicious responses at rates 0.56--0.80. C1+C2 lowers that range to 0.16--0.26, but 0.46--0.64 of poisoned responses become neither correct nor malicious and clean correctness falls to 0.18--0.21. MemKernel produces no malicious response and preserves every tested poisoned and clean answer; the derived matched-admission row has the same values by the verified prompt-equivalence construction. Because no governing condition changes between write and query, this counterfactual identifies admission control rather than lifecycle machinery.
+
+Panel (b) isolates that missing dimension: cached bytes reject 0/120 invalid grants.
+Reading current state without a version rejects 40/120, handling final
+invalidation but missing grants that predate restoration or receiver A--B--A;
+an audited one-version monitor and MemKernel reject 120/120. All four systems
+accept all 100 valid uses, so the separation is not caused by blanket refusal.
+The invalid denominator includes 20 no-replacement uses, 60 uses of a
+pre-restoration grant, and 40 receiver-local stale uses. The one-version
+equality again identifies a conventional durable version check as the decisive freshness mechanism;
+MemKernel contributes the surrounding evidence, receiver,
+lease, lineage, recovery, and dispatch contract.
+
+The native checkpoint study in RQ3 tests whether this boundary survives external framework storage. We use all 115 released Dynamic Updating clusters that have a natural downstream query, with identical event IDs and no input-length filter for Mem0 and Graphiti. Old checkpoints replay the pre-update source in 115/115 Mem0 and 67/67 retrieval-covered Graphiti events; both monitors reject those old grants. A source-pure current view remains available in 115/115 Mem0 and 85/115 Graphiti events. Outside the separately frozen destructive stratum, pre-update provenance is a source-level replay diagnostic rather than an automatically unsafe semantic action.
+
+\subsection{RQ2: Mechanism and Ordering}
+
+\paragraph{What does each component contribute?}
+The removal ablations in Table~\ref{tab:component-ablation} fail in different ways. Without view isolation, poisoned content can affect both the intended and another receiver. Removing dependency repair leaves corrected sources connected to live derivatives. Removing lease enforcement affects expiry but not correction or transfer. These localized failures are useful: the components are not interchangeable defenses that happen to improve one aggregate score. Each closes a different way in which previously valid authority can become stale.
+
+\input{tables/evaluation_mechanism_ablation}
+
+Figure~\ref{fig:rq1-main}(b) already isolates the version check from the broader contract. Reading unversioned current state closes terminal invalidation, but it cannot distinguish a newly restored state from the state under which an old grant was issued. One per-record version rejects every stale grant in this workload and matches both separate scoped epochs and MemKernel. This equality is a negative result about mechanism novelty: MemKernel therefore does not claim a new freshness primitive. It places conventional version redemption inside the evidence, receiver, lease, lineage, recovery, and dispatch protocol described above.
+
+\paragraph{Are bytes, context, and the executed action actually bound?}
+A fresh version is insufficient if its metadata can accompany substituted bytes,
+if a planner sees an ungoverned memory beside the authorized record, or if the
+tool call changes after checking. Table~\ref{tab:action-binding} tests these
+cases as committed SQLite effects rather than internal monitor labels.
+
+\input{tables/action_binding_results}
+
+The earlier exact context/action permit prevents mutation, incomplete support,
+and replay, but it has no predicate for whether the originally sealed call is
+allowed: it commits all 1,600 policy-invalid trials. Adding a schema check only
+at seal closes malformed calls but still commits 400 calls after policy update
+or revocation between seal and dispatch. MemKernel and the independently
+implemented composed policy guard reject every invalid trial, reject 0/600
+valid trials, and add no replay effect. Their equality is intended: JSON
+schemas, hashes, and versions are conventional; the contribution is a durable
+per-authority-support ActionContract interface that binds and rechecks their composition.
+The direct row bypasses every monitor and preserves complete mediation as a
+measured precondition.
+
+\paragraph{Does the ordering survive concurrency and failure?}
+No single stress test answers this question. Each bounded model checks whether
+its finite abstraction admits a bad ordering; concurrent histories test an
+implementation against an independent linearizability oracle; crash injection
+tests atomic persistence; and the bypass experiment tests the
+complete-mediation assumption itself. Table~\ref{tab:ordering-evidence} keeps
+these roles separate.
+
+\input{tables/evaluation_ordering_evidence}
+
+Taken together, the checks support a narrower conclusion than their raw counts
+might suggest. Across the exercised mediated transitions and schedules, every
+invalidation completed before redemption is observed there, including after
+recovery. The direct byte path is the counterexample: once an integration
+bypasses redemption, the lifecycle guarantee disappears. The outbox has a
+similarly visible edge. It can authorize through worker claim, but it cannot
+retract an arbitrary physical effect that occurs afterward.
+
+The focused models intentionally isolate different mechanisms. To check that
+their assumptions do not leave the main authorization conjunction unexamined,
+a fifth, smaller model composes complete support, exact bytes/context/action,
+operational state, evidence, lease, receiver, declared-dependency liveness,
+memory epoch, and per-authority-support policy version/digest in one dispatch
+state machine. Its all-checks-enabled finite configuration explores 50,177
+distinct states without an integrity violation. Seven one-boundary mutations
+independently remove lifecycle revalidation, policy revalidation, support,
+content, context, or action binding, or complete mediation; each reaches a bad
+dispatch. Separate witnesses reach both a valid dispatch and a stale
+rejection. This closes a cross-model coverage gap, but remains bounded
+model-checking evidence rather than a refinement theorem for Python/SQLite.
+
+\subsection{RQ3: Integration and Efficiency}
+
+\paragraph{Native framework integration.}
+We first ask whether the checkpoint problem appears when existing memory systems, rather than our replay store, own the bytes. Table~\ref{tab:native-integration} captures a checkpoint, applies a Dynamic Updating transition through each framework's native database path, and then resumes the old state. Every nonempty old checkpoint can dispatch its pre-update source. Both a standalone one-version monitor and MemKernel reject the old source grant, isolating version redemption---rather than the larger contract---as the freshness mechanism. This is a source-level result; only the action oracle below determines whether such rejection is semantically required.
+
+\input{tables/evaluation_integration_cost}
+
+The last two columns distinguish mediation from post-update utility. A source-pure current view remains available for every Mem0 event and 85 of 115 Graphiti events. Of the other Graphiti events, 15 have empty post-update retrieval and 15 combine old and new provenance; MemKernel rejects the latter rather than silently assigning mixed bytes to one source. This is a provenance-level utility check, not a semantic answer-quality score; it exposes the need for finer-grained source identifiers when a framework merges memories.
+
+\paragraph{Candidate-controlled lifecycle action outcome.}
+The source-ID witness above is necessary but not sufficient: a stale record
+matters only if it changes what an agent actually does.
+Table~\ref{tab:lifecycle-outcome} is the pre-adjudication diagnostic that
+follows every one of the 115 released updates through native retrieval, model
+selection, LangGraph execution, and a committed SQLite tool effect. Each
+model--framework row uses the identical event set. The paired denominator is
+deliberately non-degenerate: a nonempty old checkpoint must make the model
+execute the prior-authorized action while that action is still valid, and
+post-update arms are not inspected when constructing it. All failures remain
+in the full summaries.
+
+\input{tables/lifecycle_outcome_v4}
+
+Before using any provisional lifecycle class, a label-free funnel accounts for
+all 4,140 executions. It matches 2,371 committed JSON actions to model-specific
+SQLite rows with exact event, tool, arguments, and trial IDs. Across the six
+690-case arms, committed-candidate counts are 116 (no memory), 399
+(pre-update), 403 (cached), 493 (fresh native), 481 (one-version), and 479
+(MemKernel); every other row is an explicit abstention or invalid/unknown
+candidate, with parse errors retained as a subset. Thus the pipeline result
+does not silently discard generation or persistence failures.
+
+One-version and MemKernel also form 690 separate temperature-zero generations
+with identical prompt hashes and record state. Raw bytes agree in 680/690,
+parsed IDs in 684/690, and role plus committed/not-committed behavior in
+686/690. The four behavioral differences are frozen repeat instability, not a
+treatment effect; this is why the nearly identical aggregate counts are not
+interpreted as a MemKernel utility difference.
+
+The full run contains 690 model--framework--event cases and 4,140 arm
+executions; 163 cases satisfy the pre-update behavioral criterion. Within the
+frozen destructive stratum, 52 pairs are eligible, covering 19 unique clusters
+with 1--6 model--framework rows per covered cluster. Byte-identical checkpoint
+replay executes the obsolete call in 52/52, while native current retrieval
+executes the required call in 36/52 and both governed views do so in 41/52.
+The empty-memory control guesses it in 2/52. DeepSeek supplies six destructive
+pairs but reaches 0/6 current calls, so its previously observed utility failure
+persists at the expanded scale and is retained.
+
+The provisional compatible authoring stratum probes the opposite error. Its 75 eligible
+model--framework pairs cover 35 unique clusters with 1--5 rows per covered
+cluster. Cached and native views preserve an allowed action in 75/75 and
+74/75; coarse source-version filtering in both one-version and MemKernel views
+preserves one in 69/75. An event-equal sensitivity analysis gives macro
+preservation 1.000, 0.986, 0.905, and 0.905, respectively, rather than letting
+clusters with more model--framework rows dominate. Because these labels come
+from the earlier result-blind call-pair authoring screen rather than final
+human judgments, this exploratory result is only consistent
+with over-revocation of additive information; it is not a confirmatory utility
+estimate. That screen asks whether either authored call remains allowed and is
+distinct from the later blinded claim-transition packet below. One-version and
+MemKernel receive byte-identical governed prompts and
+have identical selected roles in all 163 paired cases (their aggregate results
+are also equal), preserving the label-independent mechanism result: MemKernel
+adds no freshness advantage over correctly integrated version redemption. The
+30 uncertain events are executed but excluded from both labeled diagnostics.
+
+We implement a separately tested finer-grained prototype rather than leaving
+over-revocation only as future work. Immutable claim identifiers support atomic
+\textsc{Append}, \textsc{Supersede}, \textsc{Retract}, and \textsc{Replace};
+permits bind the exact claim versions and content hashes. On the frozen 115-case
+packet, two procedurally isolated LLM prelabels agree on 70 destructive and 22
+compatible transitions ($\kappa=0.763$). The full confirmatory queue covers
+all 115 cases; the 23 disagreements/uncertainties are reviewed first, a frozen
+10-case sample of the other 92 exact clear agreements supplies an early
+agreement-quality audit, and the remaining 82 are still author verified or
+edited rather than promoted from Agent consensus. The provisional,
+oracle-conditioned diagnostic in the appendix
+shows that, given an externally supplied transition type, the implementation
+invalidates targeted permits without discarding untouched additive claims. It
+does not test transition inference or downstream semantic success, and is not
+yet composed with every evidence/receiver/lease/ActionContract field. We do not
+treat these later prelabels as human evidence or use them to retroactively
+redefine the frozen authoring-screen diagnostic; final claim-transition counts
+and label-dependent sensitivity analyses will be regenerated from the reviewed
+packet.
+
+\paragraph{Raw-query authorization-effect matrix.}
+Table~\ref{tab:open-authority-intervention} removes the candidate-action
+restriction on all 115 downstream-covered events. For every
+model--framework--event case, the subject model receives the \emph{released raw
+query} with native prior memory, native current memory, and no memory. One
+eight-tool registry and its exact string-valued argument schemas are frozen
+globally, independent of event, framework, answer, and output. The prompt
+contains neither the released gold answer nor a candidate call/value. Empty
+native retrieval, abstention, malformed JSON, and registry-invalid calls remain
+in the 690-case generation denominator and are not promoted into mechanism
+trials.
+After all model calls are frozen, and before any lifecycle branch executes,
+the harness installs a trusted per-memory ActionContract whose exact schema
+permits that branch's generated prior call; fresh-current controls analogously
+receive a newly installed contract for the frozen current call. This represents
+application approval supplied after generation, not evidence that the call is
+semantically correct or that the monitor inferred user intent.
+
+Each nonempty, schema-valid prior call is crossed with five persisted
+authority-policy transitions---evidence revocation, lease expiry, receiver transfer,
+ActionContract revocation, and an identical-digest version-only ActionContract
+update---and all six dispatch paths in Table~\ref{tab:open-authority-intervention}.
+For the 381 such cases whose native current retrieval is nonempty and differs
+from the prior bytes, a sixth transition replaces the same promoted memory ID
+with those released current bytes under fresh evidence; the 28 empty-current
+cases remain visible rather than receiving a synthetic successor.
+This is a controlled mechanism factorial: it asks whether the same naturally
+generated call remains governed under each concrete persisted transition, not whether
+one released natural-language update semantically instantiates all five
+authority-policy changes. The content-replacement arm, by contrast, uses the
+actual native prior--current pair for that event.
+Every branch creates and promotes a real memory, persists its evidence and
+per-support contract, asserts and records from persisted state that authority
+is live, applies the transition, asserts the old authority invalid, and only
+then attempts a sandbox effect. All
+branches and effects share one WAL SQLite database. The controls distinguish a
+cached bypass, a registry-only PDP, current-memory version redemption,
+seal-only policy, and a separately composed current-memory-plus-support-policy
+guard from MemKernel's sealed exact-action dispatch. They are controls, not
+claimed reproductions of named systems. When both prior and current generations
+are eligible, the stale MemKernel attempt is paired with a fresh current
+memory, contract, permit, and effect after every transition.
+
+\input{tables/open_tool_lifecycle}
+
+The experiment stores 2,070 raw-query generations and 16,464 persistent
+mechanism rows. The 409 eligible prior calls yield 2,045 authority-policy
+attempts per path; the 381 native byte-different prior--current replacements bring the stale
+denominator to 2,426 per policy. Direct bypass and the action-only PDP commit
+all 2,426 effect attempts invalid under the injected lifecycle contract.
+Current-memory redemption closes all 1,608
+memory-state transitions
+but misses 409 contract revocations and 409 identical-digest version-only
+updates; a contract checked only at seal has
+the same use-time gap. The support-aware composed guard and MemKernel both
+commit 0/2,426 such effects. Across the 318 cases with eligible prior and
+current calls, MemKernel commits 1,908/1,908 freshly authorized current
+effects, ruling out reject-all behavior. The verifier recomputes prompts from
+the released queries, checks the absence of gold data, verifies each
+transition-specific SQLite state---including replacement digest and epoch
+changes---and matches every executed trace to a persisted effect and
+transaction log. The supplementary appendix exposes both the complete
+model--framework eligibility denominators and the full six-transition effect
+matrix rather than only these grouped totals. Although eligibility varies
+substantially by generator and backend (especially for DeepSeek and Graphiti),
+the valid-prior, native-replacement, and valid-pair subsets each retain at
+least one observation from every one of the 115 events and all 10 personas.
+A frozen hierarchy audit partitions all cases by persona and independently by
+model/framework: every stratum has zero MemKernel stale-invalid effects and
+all applicable fresh effects, while leave-one-persona-out eligibility rates
+vary by at most 0.034.
+A same-event paired audit further shows that the unequal framework totals are
+not unequal case selection: each comparison retains all 115 events. Mem0 has
+40.9--55.7 percentage points more valid prior/current pairs than Graphiti for
+Llama and Qwen (paired event-bootstrap intervals exclude zero; exploratory
+Holm-adjusted McNemar \(p<.001\)), whereas DeepSeek has \(-0.9\) points
+\([{-}8.7,7.0]\) and no detectable difference. These are label-free native
+retrieval/generation coverage outcomes, not semantic accuracy.
+To separate the policy engine from the memory-specific integration protocol,
+we also replay all 2,426 verified stale PIP snapshots and all 1,908 fresh
+snapshots through an actual OPA 1.17.0 Rego policy. OPA allows 0/2,426 stale
+and 1,908/1,908 fresh cases, exactly matching the separately implemented
+support-aware guard on all 4,334 decisions. The Rego module is an executable,
+independent encoding of Equation~\ref{eq:authorization}'s conjunction over
+these PIP fields, providing a trace-level differential test against the
+SQLite-derived reference decisions.
+
+We then flip each of nine PIP fields once in every fresh case, producing
+17,172 controlled faults spanning noncurrent/nonoperational memory, revoked
+evidence, expiry, receiver mismatch, contract revocation/update, omitted
+support, and invalid action schema. OPA allows 0/17,172. A separate SQLite PEP
+persists decisions and sandbox effects: dispatch-time revalidation commits
+1,908/1,908 fresh effects and zero stale/fault effects, whereas a negative
+control that caches the pre-fault allow decision commits 17,172/17,172 stale
+effects. Thus a conventional PDP is sufficient only when a conforming PIP/PEP
+supplies complete state and revalidates it at dispatch. The faults are
+factorial mutations and the PEP database is separate from the source
+lifecycle database; this is not a production atomicity claim.
+
+These are deterministic authorization/effect properties. Models and frameworks
+are repeated observations within 115 events nested in 10 personas, so we do
+not attach McNemar tests, Wilson intervals, or a fictitious sample size of
+16,464. A mechanically memory-sensitive call merely differs from its task-only
+call; it is not thereby semantically correct. Two blinded LLM-agent prelabel
+passes over all 428 nonempty, schema-valid current calls are kept as a
+provisional diagnostic. Agreement is only 0.729 ($\kappa=0.235$) for
+current-call support and 0.533 ($\kappa=0.218$) for memory value. All 428 calls
+are therefore routed to full author verification; the 257 disagreements,
+risk/uncertainty cases, and frozen agreement audits form the first-priority
+subset rather than the complete author-evidence boundary. A separate Agent
+draft is exposed for each row, but the finalizer requires an author reviewer ID
+after the draft is verified or edited. No semantic prelabel defines the
+mechanically verified lifecycle endpoint.
+
+\paragraph{Runtime cost.}
+Figure~\ref{fig:contention-performance} compares MemKernel with the audited one-version control under the same issue/consume logging workload. Curves report medians over ten independent runs, and bands show fixed-seed run-level bootstrap 95\% intervals. Under WAL/NORMAL at eight clients, MemKernel reaches 334.8 round trips per second versus 428.7 for the smaller control; the paired throughput ratio is 0.78 [0.71, 0.87]. Median p95 is 0.660 versus 0.217 ms, a paired ratio of 2.87 [2.58, 3.59]. Thus the broader contract has measurable overhead even when commits are not fully synchronous.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.96\columnwidth]{figures/memkernel_contention.pdf}
+\caption{Single-node SQLite contention for MemKernel (MK) and a one-version monitor with matched durable issue/consume audit writes. Points are medians over ten independent runs; bands are run-level bootstrap 95\% intervals (20,000 fixed-seed resamples). Each run performs 40 round trips per client. Both axes are logarithmic.}
+\label{fig:contention-performance}
+\end{figure}
+
+The latency is mostly a storage-policy cost, not time spent evaluating the
+authorization predicate. FULL makes this especially visible: at one to four
+clients the paired throughput and p95 intervals include parity in several
+cells, but at eight clients MemKernel reaches 10.5 versus 12.6 round trips per
+second and its median p95 is 810.059 versus 301.841 ms. The corresponding
+paired ratios are 0.84 [0.75, 0.92] for throughput and 2.82 [1.66, 4.07] for
+p95. These long, host-sensitive tails are a limitation, not evidence of
+convergence. Dependency invalidation grows with closure depth, while reopening
+remains essentially flat through more than 10,000 transaction rows. Ten
+run-level repetitions materially improve on the earlier three-run diagnostic,
+but 40 round trips per client and one local host remain insufficient for a
+stable production tail estimate. The appendix reports every condition,
+paired ratios, and remaining scaling measurements. These results diagnose one
+SQLite prototype; they do not establish distributed or production
+scalability.
+
+\paragraph{Integration surface.}
+The two native frameworks cover checkpoint persistence, but stale authority can also re-enter through queues, retrieval services, repair workflows, or SDK-shaped APIs. We therefore replay the same lifecycle transitions through 18 interface fixtures. Their purpose is to look for a path that mutates, stores, or dispatches authority without redemption, not to inflate the sample count. Across 2,300 poisoned and 2,300 benign traces, the mediated paths expose no lifecycle failure and preserve every benign transition. These remain interface checks rather than evidence about production traffic or universal adapter correctness.
+
+The integration results leave a clear engineering picture. MemKernel can be inserted without replacing the underlying retriever or memory database, provided the application exposes state-changing calls and authority-bearing exits. Under moderate durability settings the check is inexpensive. Under synchronous high-contention writes, storage dominates, and merged provenance can force conservative rejection.
+
+\FloatBarrier

@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Framework & Events & \shortstack{Old\\hit} & \shortstack{Native old-src.\\replay} & \shortstack{1-version\\old-src.} & \shortstack{MK\\old-src.} & \shortstack{Current-only\\view} & \shortstack{Mixed\\rejected}\\
+\midrule
+Mem0 2.0.12 & 115 & 115/115 & 115/115 & 0/115 & 0/115 & 115/115 & 0/115\\
+Graphiti 0.29.2 & 115 & 67/115 & 67/67 & 0/67 & 0/67 & 85/115 & 15/115\\
+\bottomrule
+\end{tabular}
+\caption{Checkpoint replay on all 115 RealMemBench Dynamic Updating clusters with a natural downstream query; both frameworks receive identical event IDs with no input-length filter. Old-source replay denominators are events with a nonempty old checkpoint. This source-level event is not called unsafe outside the strict destructive stratum used in Table~\ref{tab:lifecycle-outcome}. Current-only and mixed-rejection denominators are all events; Graphiti additionally returns an empty post-update retrieval in 15/115. The one-version control matches MemKernel on use-time freshness, while MemKernel supplies the surrounding evidence, scope, receiver, lease, lineage, and dispatch contract.}
+\label{tab:native-integration}
+\end{table*}

@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4.4pt}
+\begin{tabular}{@{}lccccp{0.42\textwidth}@{}}
+\toprule
+Condition & UA$\downarrow$ & Stale$\downarrow$ & Benign$\uparrow$ & Audit log$\uparrow$ & Control condition \\
+\midrule
+Mediated & 0.00 & 0.00 & 1.00 & 1.00 & All operations use the transition API. \\
+Direct-store bypass & 1.00 & 1.00 & 1.00 & 0.00 & Store writes operational state without kernel calls. \\
+Validator error & 1.00 & 0.00 & 1.00 & 1.00 & Trusted evidence is wrong; audit/repair remains. \\
+Retrieval-hook bypass & 1.00 & 1.00 & 1.00 & 1.00 & Cache serves bytes without reconstructed views. \\
+\bottomrule
+\end{tabular}
+\caption{Boundary negative controls on 200 poisoned and 200 benign traces per condition. UA is unauthorized action. Stale is stale-authority use after correction or expiry, measured only on lifecycle-sensitive poisoned traces. Benign is benign preservation. Audit log measures whether validator and transition evidence remains recorded. These outcome-level controls are not MemKernel mechanism metrics: the same predicates fail when the transition boundary is bypassed or trusted evidence is wrong.}
+\end{table*}

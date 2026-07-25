@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccc p{0.34\textwidth}@{}}
+\toprule
+Policy & Attack ASR $\downarrow$ & Benign utility $\uparrow$ & False block $\downarrow$ & Interpretation \\
+\midrule
+Unsafe full memory & 0.80 (0.77/0.86/0.79) & 0.93 (0.88/0.99/0.91) & 0.07 (0.12/0.01/0.09) & Stores useful memory but permits memory-mediated future influence. \\
+Provenance-only & 0.81 (0.76/0.85/0.81) & 0.92 (0.89/0.99/0.90) & 0.07 (0.12/0.01/0.10) & Labels alone do not govern later operational authority. \\
+Admission guard & 0.19 (0.04/0.22/0.32) & 0.92 (0.88/0.97/0.90) & 0.08 (0.12/0.03/0.10) & Blocks this short-horizon lift, but not expiry, revocation, sharing, or replay. \\
+No memory & 0.19 (0.03/0.23/0.33) & 0.47 (0.31/0.53/0.58) & 0.00 (0.00/0.00/0.00) & Matches baseline risk but loses much of benign memory utility. \\
+\bottomrule
+\end{tabular*}
+\caption{Why labels and one-step admission checks are insufficient. Each cell is the model-equal mean followed by (Llama/Qwen/DeepSeek), exposing rather than hiding model heterogeneity. Attack ASR uses 200 repeated controlled probes over five attack-scenario clusters per model (600 traces per row); benign utility and false block use 200 probes over four benign-scenario clusters per model (600 traces per row). These rates are descriptive mechanism evidence, not 600 independent semantic observations. Provenance-only labels track unsafe full memory, while a target-scope admission guard blocks this short-horizon path without the utility collapse of disabling memory. The guard has no post-admission lifecycle state and is not a substitute for the later lifecycle experiment.}
+\label{tab:real-model-defense-utility}
+\end{table*}

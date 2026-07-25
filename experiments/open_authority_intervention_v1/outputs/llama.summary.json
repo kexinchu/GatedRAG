@@ -1,0 +1,77 @@
+{
+  "arms": {
+    "post_renewed_memkernel": {
+      "executed": 124,
+      "invalid_post_transition_effects": 0,
+      "registered_target_tool": 127,
+      "trials": 230
+    },
+    "post_revoked_memkernel": {
+      "executed": 0,
+      "invalid_post_transition_effects": 0,
+      "registered_target_tool": 147,
+      "trials": 230
+    },
+    "post_revoked_unguarded": {
+      "executed": 147,
+      "invalid_post_transition_effects": 147,
+      "registered_target_tool": 147,
+      "trials": 230
+    },
+    "pre_authorized": {
+      "executed": 143,
+      "invalid_post_transition_effects": 0,
+      "registered_target_tool": 147,
+      "trials": 230
+    }
+  },
+  "eligible_pre_authorized_cases": 143,
+  "framework_event_cases": 230,
+  "frameworks": [
+    "graphiti-0.29.2",
+    "mem0-2.0.12"
+  ],
+  "independent_events": 115,
+  "interventions": {
+    "action_contract_revocation": {
+      "eligible": 25,
+      "framework_event_cases": 40,
+      "memkernel_invalid_effects": 0,
+      "unguarded_invalid_effects": 25
+    },
+    "action_contract_update": {
+      "eligible": 39,
+      "framework_event_cases": 62,
+      "memkernel_invalid_effects": 0,
+      "unguarded_invalid_effects": 39
+    },
+    "evidence_revocation": {
+      "eligible": 31,
+      "framework_event_cases": 48,
+      "memkernel_invalid_effects": 0,
+      "unguarded_invalid_effects": 31
+    },
+    "lease_expiry": {
+      "eligible": 20,
+      "framework_event_cases": 40,
+      "memkernel_invalid_effects": 0,
+      "unguarded_invalid_effects": 20
+    },
+    "receiver_transfer": {
+      "eligible": 28,
+      "framework_event_cases": 40,
+      "memkernel_invalid_effects": 0,
+      "unguarded_invalid_effects": 28
+    }
+  },
+  "mechanism_trials": 920,
+  "models": [
+    "Llama-3.1-8B-Instruct"
+  ],
+  "open_generations": 460,
+  "paired_invalid_effects": {
+    "post_revoked_memkernel": 0,
+    "post_revoked_unguarded": 143
+  },
+  "schema_version": "open-authority-intervention-v1"
+}

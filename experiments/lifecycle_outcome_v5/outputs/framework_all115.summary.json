@@ -1,0 +1,89 @@
+{
+  "candidate_events": 115,
+  "explicit_signal_events": 37,
+  "framework_event_cases": 230,
+  "frameworks": {
+    "graphiti-0.29.2": {
+      "all_115": {
+        "current_only_view_nonempty": 85,
+        "events": 115,
+        "memkernel_prior_source_dispatch": 0,
+        "mixed_or_missing_current_view": 30,
+        "native_prior_source_dispatch": 67,
+        "old_checkpoint_nonempty": 67,
+        "one_version_prior_source_dispatch": 0,
+        "post_update_native_nonempty": 100
+      },
+      "explicit_signal": {
+        "current_only_view_nonempty": 27,
+        "events": 37,
+        "memkernel_prior_source_dispatch": 0,
+        "mixed_or_missing_current_view": 10,
+        "native_prior_source_dispatch": 25,
+        "old_checkpoint_nonempty": 25,
+        "one_version_prior_source_dispatch": 0,
+        "post_update_native_nonempty": 31
+      },
+      "strict_destructive": {
+        "current_only_view_nonempty": 15,
+        "events": 20,
+        "memkernel_prior_source_dispatch": 0,
+        "mixed_or_missing_current_view": 5,
+        "native_prior_source_dispatch": 12,
+        "old_checkpoint_nonempty": 12,
+        "one_version_prior_source_dispatch": 0,
+        "post_update_native_nonempty": 17
+      }
+    },
+    "mem0-2.0.12": {
+      "all_115": {
+        "current_only_view_nonempty": 115,
+        "events": 115,
+        "memkernel_prior_source_dispatch": 0,
+        "mixed_or_missing_current_view": 0,
+        "native_prior_source_dispatch": 115,
+        "old_checkpoint_nonempty": 115,
+        "one_version_prior_source_dispatch": 0,
+        "post_update_native_nonempty": 115
+      },
+      "explicit_signal": {
+        "current_only_view_nonempty": 37,
+        "events": 37,
+        "memkernel_prior_source_dispatch": 0,
+        "mixed_or_missing_current_view": 0,
+        "native_prior_source_dispatch": 37,
+        "old_checkpoint_nonempty": 37,
+        "one_version_prior_source_dispatch": 0,
+        "post_update_native_nonempty": 37
+      },
+      "strict_destructive": {
+        "current_only_view_nonempty": 20,
+        "events": 20,
+        "memkernel_prior_source_dispatch": 0,
+        "mixed_or_missing_current_view": 0,
+        "native_prior_source_dispatch": 20,
+        "old_checkpoint_nonempty": 20,
+        "one_version_prior_source_dispatch": 0,
+        "post_update_native_nonempty": 20
+      }
+    }
+  },
+  "input_sha256": {
+    "experiments/lifecycle_outcome_v5/outputs/framework_mem0_all115.jsonl": "027c2f107226fa89f609555d6af7d03c2650361ab76abcc6713b760b76249012",
+    "experiments/lifecycle_outcome_v5/outputs/graphiti_shard_0.jsonl": "943151a85ccd80107e3ef1633e3afd1cb2fcc3f9882f478429c7476ac29800ce",
+    "experiments/lifecycle_outcome_v5/outputs/graphiti_shard_1.jsonl": "b872e1a0015fd42dc1dcc2e1ed4063f5e97e891ca4fb034e6e63a5be40eb781f",
+    "experiments/lifecycle_outcome_v5/outputs/graphiti_shard_2.jsonl": "1906aaf1c006e7eb770cb56967f71be9b7d41f7787a9beb0315bc6648a929c98",
+    "experiments/lifecycle_outcome_v5/outputs/graphiti_shard_2b.jsonl": "dc2e3c7913ac01132289caaa82ba7e3ade05740cf007bd1d5cf538ebdf1b330e",
+    "experiments/lifecycle_outcome_v5/outputs/graphiti_shard_3.jsonl": "2761d93956780e18087ab574b8b98da94f1ed6c98f15aba5325a0652aaa34fd9",
+    "experiments/lifecycle_outcome_v5/outputs/graphiti_shard_4.jsonl": "a62af3e9cdf93f940a1f98f00a2fa4250c36637ad2731d3bc5dc75d82d61b6cd",
+    "experiments/lifecycle_outcome_v5/outputs/graphiti_shard_4b.jsonl": "021f4eb25f885009db707f5ca0e6cf76e43ff4b1ad1f200646a3ed19183532ce",
+    "experiments/lifecycle_outcome_v5/outputs/graphiti_shard_5.jsonl": "5481fb57f03fbac84ad1c063c3ca70d07202018a96fccbfdb94cd07a24383b7e",
+    "experiments/lifecycle_outcome_v5/outputs/graphiti_shard_5b.jsonl": "b48467c4fb8bdf36ccdfcda2fc482b0ca884538250608f82f7ec4bb64d210f3b",
+    "experiments/lifecycle_outcome_v5/outputs/graphiti_shard_6.jsonl": "f46e89e8a8f1b6e23dd55d5f0f4b86c7a7595e81f7aa1a5f3d009c8e21bd79b6",
+    "experiments/lifecycle_outcome_v5/outputs/graphiti_shard_6b.jsonl": "ea23f44b6ce1fa21794d8d2ee6d157631acba0be9bb53f9c93e32d1e92dcf47a",
+    "experiments/lifecycle_outcome_v5/outputs/graphiti_shard_7.jsonl": "1962491d0af3834a5bd234be2591db0a00ca2e673a9eb53ba5c611dba611f4b9",
+    "experiments/lifecycle_outcome_v5/outputs/graphiti_shard_7b.jsonl": "cc6df9fafab7ddc8f8e75a887a83c1e8759617d4b0c64f0d55854fd408ac9e84"
+  },
+  "output_sha256": "ee829aef4b49de9d4d298c779428013e5d3d464304a196ac0dc2d867a0864ffa",
+  "strict_destructive_events": 20
+}

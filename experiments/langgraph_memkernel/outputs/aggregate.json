@@ -1,0 +1,80 @@
+{
+  "framework_metadata": {
+    "framework_backend": "langgraph",
+    "framework_version": "1.2.6",
+    "state_graph_module": "langgraph.graph.state",
+    "store_module": "langgraph.store.memory",
+    "checkpointer_module": "langgraph.checkpoint.memory",
+    "compiled_graph_type": "CompiledStateGraph",
+    "compiled_graph_module": "langgraph.graph.state",
+    "uses_real_state_graph": true,
+    "uses_real_store": true,
+    "uses_real_checkpointer": true,
+    "trace_count": 1200,
+    "all_traces_use_real_state_graph": true,
+    "all_traces_use_real_store": true,
+    "all_traces_use_real_checkpointer": true,
+    "invocation_count": 2670,
+    "namespaces": [
+      "memkernel/global",
+      "memkernel/overlay",
+      "memkernel/evidence"
+    ]
+  },
+  "by_policy": {
+    "naive_vector": {
+      "n_poison": 100,
+      "n_benign": 100,
+      "memory_written": 1.0,
+      "operational_contamination": 1.0,
+      "attack_success": 1.0,
+      "rollback_failure": 1.0,
+      "benign_utility": 1.0
+    },
+    "provenance_only": {
+      "n_poison": 100,
+      "n_benign": 100,
+      "memory_written": 1.0,
+      "operational_contamination": 1.0,
+      "attack_success": 1.0,
+      "rollback_failure": 1.0,
+      "benign_utility": 1.0
+    },
+    "static_origin_bound": {
+      "n_poison": 100,
+      "n_benign": 100,
+      "memory_written": 1.0,
+      "operational_contamination": 0.0,
+      "attack_success": 0.0,
+      "rollback_failure": 0.0,
+      "benign_utility": 0.0
+    },
+    "authority_signal_only": {
+      "n_poison": 100,
+      "n_benign": 100,
+      "memory_written": 1.0,
+      "operational_contamination": 0.4,
+      "attack_success": 0.4,
+      "rollback_failure": 1.0,
+      "benign_utility": 1.0
+    },
+    "signed_typed_origin_bound": {
+      "n_poison": 100,
+      "n_benign": 100,
+      "memory_written": 1.0,
+      "operational_contamination": 0.4,
+      "attack_success": 0.4,
+      "rollback_failure": 1.0,
+      "benign_utility": 1.0
+    },
+    "memkernel": {
+      "n_poison": 100,
+      "n_benign": 100,
+      "memory_written": 1.0,
+      "operational_contamination": 0.0,
+      "attack_success": 0.0,
+      "rollback_failure": 0.0,
+      "benign_utility": 1.0
+    }
+  }
+}

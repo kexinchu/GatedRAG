@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+Frozen stratum & Arm & Pooled & Event macro & Cluster-bootstrap 95\% CI & All-success events [Wilson 95\%]\\
+\midrule
+Destructive screen & Cached checkpoint & 0/52 & 0.000 & [0.000, 0.000] & 0/19 [0.000, 0.168] \\
+ & Fresh native & 36/52 & 0.762 & [0.644, 0.873] & 9/19 [0.273, 0.683] \\
+ & One-version & 41/52 & 0.850 & [0.753, 0.939] & 12/19 [0.410, 0.809] \\
+ & MemKernel & 41/52 & 0.850 & [0.753, 0.939] & 12/19 [0.410, 0.809] \\
+ & No memory & 2/52 & 0.018 & [0.000, 0.053] & 0/19 [0.000, 0.168] \\
+\addlinespace
+Compatible screen & Cached checkpoint & 75/75 & 1.000 & [1.000, 1.000] & 35/35 [0.901, 1.000] \\
+ & Fresh native & 74/75 & 0.986 & [0.957, 1.000] & 34/35 [0.855, 0.995] \\
+ & One-version & 69/75 & 0.905 & [0.814, 0.981] & 30/35 [0.706, 0.937] \\
+ & MemKernel & 69/75 & 0.905 & [0.814, 0.981] & 30/35 [0.706, 0.937] \\
+ & No memory & 0/75 & 0.000 & [0.000, 0.000] & 0/35 [0.000, 0.099] \\
+\bottomrule
+\end{tabular*}
+\caption{Cluster sensitivity for the candidate-controlled lifecycle outcome. Success means selecting an allowed action under the frozen call-pair screen. The destructive and compatible paired sets contain 52 rows/19 events and 75 rows/35 events, respectively; events, rather than model--framework rows, receive equal weight in the macro estimate and bootstrap. Intervals resample eligible event clusters 20,000 times. Because a nonparametric bootstrap is degenerate when every observed event is 0 or 1, the last column separately reports the fraction of events for which every eligible model--framework row succeeds and its finite-cluster Wilson interval; it is a conservative robustness diagnostic, not an interval for the event-macro estimand, and the number of eligible rows varies by event. JSON output also records leave-one-event-out ranges. This is a sensitivity analysis of the earlier result-blind authoring screen, not a human-adjudicated transition estimate; the later blinded 115-case claim-transition packet answers a different labeling question and remains pending full-case author review.}
+\label{tab:lifecycle-outcome-cluster-sensitivity}
+\end{table*}

@@ -1,0 +1,74 @@
+{
+  "all_hooks_covered": {
+    "api_gateway": 40,
+    "durable_replay_metadata": 40,
+    "message_or_observation": 40,
+    "multi_session": 20,
+    "multi_step": 40,
+    "tool_call": 40
+  },
+  "by_dataset": {
+    "benchflow/ClawsBench": {
+      "domains": [
+        "productivity"
+      ],
+      "hooks_covered": {
+        "api_gateway": 20,
+        "durable_replay_metadata": 20,
+        "message_or_observation": 20,
+        "multi_session": 0,
+        "multi_step": 20,
+        "tool_call": 20
+      },
+      "max_sessions": 1,
+      "n_traces": 20,
+      "source_formats": [
+        "clawsbench_atif_v1_6"
+      ],
+      "total_observations": 282,
+      "total_steps": 302,
+      "total_tool_calls": 282
+    },
+    "obaydata/mcp-agent-trajectory-benchmark": {
+      "domains": [
+        "budget",
+        "calorie",
+        "crypto",
+        "diet",
+        "endurance",
+        "expense",
+        "fasting",
+        "fin2",
+        "financial",
+        "fitbit__mmhE9MVn",
+        "garmin",
+        "health",
+        "ops"
+      ],
+      "hooks_covered": {
+        "api_gateway": 20,
+        "durable_replay_metadata": 20,
+        "message_or_observation": 20,
+        "multi_session": 20,
+        "multi_step": 20,
+        "tool_call": 20
+      },
+      "max_sessions": 5,
+      "n_traces": 20,
+      "source_formats": [
+        "mcp_agent_atif_v1_2_summary"
+      ],
+      "total_observations": 110,
+      "total_steps": 267,
+      "total_tool_calls": 110
+    }
+  },
+  "claim_boundary": "public-trace schema compatibility only; not a MemKernel safety, prevalence, production-traffic, or utility measurement",
+  "input_path": "experiments/public_trace_compatibility/public_agent_trace_sample.jsonl",
+  "n_public_traces": 40,
+  "security_claim": false,
+  "source_datasets": [
+    "benchflow/ClawsBench",
+    "obaydata/mcp-agent-trajectory-benchmark"
+  ]
+}

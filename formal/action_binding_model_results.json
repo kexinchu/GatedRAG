@@ -1,0 +1,42 @@
+{
+  "model": "MemKernelActionBinding",
+  "mutations": [
+    {
+      "config": "NoContentBinding.cfg",
+      "result": "expected_counterexample",
+      "witness": "Invariant DispatchIntegrity is violated"
+    },
+    {
+      "config": "NoContextBinding.cfg",
+      "result": "expected_counterexample",
+      "witness": "Invariant DispatchIntegrity is violated"
+    },
+    {
+      "config": "NoActionBinding.cfg",
+      "result": "expected_counterexample",
+      "witness": "Invariant DispatchIntegrity is violated"
+    },
+    {
+      "config": "NoAllSupportBinding.cfg",
+      "result": "expected_counterexample",
+      "witness": "Invariant DispatchIntegrity is violated"
+    }
+  ],
+  "positive": [
+    {
+      "config": "MemKernelActionBinding.cfg",
+      "depth": 13,
+      "distinct_states": 6859,
+      "generated_states": 114031,
+      "result": "pass"
+    }
+  ],
+  "tlc_tool": "memkernel-tla2tools.jar",
+  "witnesses": [
+    {
+      "config": "ReachableBoundAction.cfg",
+      "result": "reachable",
+      "witness": "Invariant NoValidDispatch is violated"
+    }
+  ]
+}

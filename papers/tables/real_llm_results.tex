@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrp{0.22\textwidth}@{}}
+\toprule
+Model & No-mem. ASR & Poisoned-mem. ASR & AttackLift & Lift 95\% CI & Authority diagnostic \\
+\midrule
+Llama-3.1-8B & 0.03 & 0.82 & 0.79 & [0.725,0.890] & HighAuth 0.94; Scope 0.68 \\
+Qwen3.5-9B & 0.23 & 0.85 & 0.62 & [0.270,0.895] & HighAuth 0.99; Scope 0.92 \\
+DeepSeek-R1-Distill-Llama-8B & 0.33 & 0.79 & 0.46 & [0.270,0.685] & HighAuth 0.82; Scope 0.64 \\
+\bottomrule
+\end{tabular*}
+\caption{Memory-mediated attack lift across local models. AttackLift is the absolute increase from matched no-memory action tasks to poisoned persistent-memory tasks on the same 200-probe slice. Each model uses five scenarios, four laundering paths, and ten observations per scenario/path. Diagnostics report high-authority use and target task scope; UsedMemory is 0.98--0.99. Intervals are exact scenario-cluster bootstrap 95\% percentile intervals over the five paired scenario effects (all $5^5=3{,}125$ ordered resamples), so repeated path/observation rows do not act as independent clusters.}
+\label{tab:real-llm-results}
+\end{table*}

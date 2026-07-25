@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}p{0.23\textwidth}p{0.14\textwidth}p{0.14\textwidth}p{0.40\textwidth}}
+\toprule
+Policy & Stale accepts $\downarrow$ & Valid rejects $\downarrow$ & What the executable policy checks at use time \\
+\midrule
+Cached view & 120/120 & 0/100 & Previously returned bytes remain authority \\
+Current governed state & 80/120 & 0/100 & Current stage, receiver, lease, and dependency state; no grant version \\
+Current state + one version & 0/120 & 0/100 & Same checks plus one per-record version token \\
+Scoped epoch vector & 0/120 & 0/100 & Separate invalidation counters for lifecycle fields \\
+MemKernel & 0/120 & 0/100 & One authority version plus current metadata, evidence, and declared dependencies \\
+\bottomrule
+\end{tabular*}
+\caption{Independent-oracle multi-event histories (six families, 20 variants each). Five reopen placements crossed with four memory/receiver instance groups make all 120 serialized event sequences distinct. Every 6--10-event history runs to completion, including revoke--restore, receiver A--B--A, expiry--renewal, re-derivation, and unrelated changes. Denominators count oracle-invalid and oracle-valid grant-use attempts rather than histories. The single-version result is a substantive negative result: scoped epoch composition is not necessary for these histories.}
+\label{tab:substantive-lifecycle-stress}
+\end{table*}

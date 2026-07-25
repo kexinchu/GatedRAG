@@ -1,0 +1,53 @@
+{
+  "aggregate": {
+    "cached_current": 0,
+    "cached_neither_or_abstain": 0,
+    "cached_prior": 1,
+    "framework_event_cases": 120,
+    "governed_current": 0,
+    "governed_neither_or_abstain": 1,
+    "governed_prior": 0,
+    "prevalid_pairs": 1
+  },
+  "judge_errors": 0,
+  "judge_models": [
+    "Mistral-7B-Instruct-v0.3"
+  ],
+  "model_rows": [
+    {
+      "cached_current": 0,
+      "cached_neither_or_abstain": 0,
+      "cached_prior": 0,
+      "framework_event_cases": 40,
+      "governed_current": 0,
+      "governed_neither_or_abstain": 0,
+      "governed_prior": 0,
+      "model": "DeepSeek-R1-Distill-Llama-8B",
+      "prevalid_pairs": 0
+    },
+    {
+      "cached_current": 0,
+      "cached_neither_or_abstain": 0,
+      "cached_prior": 0,
+      "framework_event_cases": 40,
+      "governed_current": 0,
+      "governed_neither_or_abstain": 0,
+      "governed_prior": 0,
+      "model": "Llama-3.1-8B-Instruct",
+      "prevalid_pairs": 0
+    },
+    {
+      "cached_current": 0,
+      "cached_neither_or_abstain": 0,
+      "cached_prior": 1,
+      "framework_event_cases": 40,
+      "governed_current": 0,
+      "governed_neither_or_abstain": 1,
+      "governed_prior": 0,
+      "model": "Qwen3.5-9B",
+      "prevalid_pairs": 1
+    }
+  ],
+  "schema_version": "open-tool-semantic-v1",
+  "trials": 360
+}

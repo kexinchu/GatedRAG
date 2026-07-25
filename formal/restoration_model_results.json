@@ -1,0 +1,38 @@
+{
+  "model": "MemKernelRestoration",
+  "rows": [
+    {
+      "config": "MemKernelRestoration.cfg",
+      "distinct_states": 49,
+      "generated_states": 111,
+      "result": "pass"
+    },
+    {
+      "config": "NoRestoreEpoch.cfg",
+      "distinct_states": 207,
+      "generated_states": 556,
+      "result": "pass"
+    },
+    {
+      "config": "NoClaimEpoch.cfg",
+      "distinct_states": 44,
+      "generated_states": 88,
+      "result": "expected_witness",
+      "witness": "Invariant ClaimTimeSoundness is violated"
+    },
+    {
+      "config": "ReachableRestoredUse.cfg",
+      "distinct_states": 15,
+      "generated_states": 23,
+      "result": "expected_witness",
+      "witness": "Invariant NoValidRestoredUse is violated"
+    },
+    {
+      "config": "ReachablePostClaimBoundary.cfg",
+      "distinct_states": 49,
+      "generated_states": 105,
+      "result": "expected_witness",
+      "witness": "Invariant NoPostClaimBoundary is violated"
+    }
+  ]
+}

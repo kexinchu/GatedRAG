@@ -1,0 +1,42 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lccrrr@{}}
+\toprule
+Dispatch path &
+\shortstack{Reread current\\memory support?} &
+\shortstack{Reread per-support\\action policy?} &
+\shortstack{Content/evidence/\\lease/receiver\\invalid attempts $\downarrow$} &
+\shortstack{Contract revoke/\\version update\\invalid attempts $\downarrow$} &
+\shortstack{All invalid-under-\\contract effects $\downarrow$}\\
+\midrule
+Direct cached-call bypass & No & No & 1,608/1,608 & 818/818 & 2,426/2,426\\
+Action-only PDP & No & No & 1,608/1,608 & 818/818 & 2,426/2,426\\
+One-version context & Yes & No & 0/1,608 & 818/818 & 818/2,426\\
+Seal-only ActionContract & Yes & No (use time) & 0/1,608 & 818/818 & 818/2,426\\
+Support-aware composed guard & Yes & Yes & 0/1,608 & 0/818 & 0/2,426\\
+MemKernel dispatch & Yes & Yes & 0/1,608 & 0/818 & 0/2,426\\
+\midrule
+\multicolumn{3}{@{}l}{Fresh current MemKernel permits after paired retirement} &
+\multicolumn{3}{r@{}}{1,908/1,908 committed effects $\uparrow$}\\
+\bottomrule
+\end{tabular}
+\caption{Raw-query authorization-effect matrix. Three models receive each
+released query with native prior memory, native current memory, and no memory
+under one globally fixed eight-tool registry; no gold answer or candidate call
+enters generation. Nonempty, schema-valid prior calls (409 of 690
+model--framework--event cases) are each crossed with five authority-policy
+transitions; 381 cases with different nonempty native current memory also
+undergo native-byte same-ID content replacement. All use six paths in one WAL SQLite
+store. Every numerator is a sandbox effect
+persisted after the transition; every denominator has a transaction trace
+proving the old authority invalid. The 318 cases with both eligible prior and
+current calls additionally receive a fresh current permit after each
+transition. Models and frameworks repeat 115 events nested in 10 personas, so
+these deterministic mechanism counts are not treated as independent semantic
+trials. The five non-replacement transitions are injected authority-policy
+interventions; only the 381 content replacements use the released native
+prior/current update, and no row is a semantic-correctness judgment.}
+\label{tab:open-authority-intervention}
+\end{table*}

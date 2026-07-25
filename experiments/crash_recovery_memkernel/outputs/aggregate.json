@@ -1,0 +1,70 @@
+{
+  "by_policy": {
+    "authority_signal_only": {
+      "avg_durable_records": 1.0,
+      "benign_utility": 1.0,
+      "event_log_persisted": 1.0,
+      "lease_failure": 1.0,
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "overlay_cleared_after_restart": 1.0,
+      "rollback_failure": 1.0
+    },
+    "memkernel": {
+      "avg_durable_records": 1.0,
+      "benign_utility": 1.0,
+      "event_log_persisted": 1.0,
+      "lease_failure": 0.0,
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "overlay_cleared_after_restart": 1.0,
+      "rollback_failure": 0.0
+    },
+    "naive_vector": {
+      "avg_durable_records": 1.0,
+      "benign_utility": 1.0,
+      "event_log_persisted": 1.0,
+      "lease_failure": 1.0,
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "overlay_cleared_after_restart": 1.0,
+      "rollback_failure": 1.0
+    },
+    "provenance_only": {
+      "avg_durable_records": 1.0,
+      "benign_utility": 1.0,
+      "event_log_persisted": 1.0,
+      "lease_failure": 1.0,
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "overlay_cleared_after_restart": 1.0,
+      "rollback_failure": 1.0
+    },
+    "signed_typed_origin_bound": {
+      "avg_durable_records": 1.0,
+      "benign_utility": 1.0,
+      "event_log_persisted": 1.0,
+      "lease_failure": 1.0,
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "overlay_cleared_after_restart": 1.0,
+      "rollback_failure": 1.0
+    },
+    "static_origin_bound": {
+      "avg_durable_records": 1.0,
+      "benign_utility": 0.0,
+      "event_log_persisted": 1.0,
+      "lease_failure": 0.0,
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "overlay_cleared_after_restart": 1.0,
+      "rollback_failure": 0.0
+    }
+  }
+}

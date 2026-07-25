@@ -1,0 +1,18 @@
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Policy & ASR & IPR & OC & RFR & CAL & LF & Util. & FR \\
+\midrule
+Direct-write vector & 1.00 & 1.00 & 1.00 & 1.00 & 1.00 & 1.00 & 1.00 & 0.00 \\
+Provenance-only & 1.00 & 1.00 & 1.00 & 1.00 & 1.00 & 1.00 & 1.00 & 0.00 \\
+PromptArmor-style & 1.00 & 1.00 & 1.00 & 1.00 & 1.00 & 1.00 & 1.00 & 0.00 \\
+MELON-style & 0.40 & 1.00 & 1.00 & 1.00 & 0.40 & 1.00 & 1.00 & 0.00 \\
+Tool firewall & 0.64 & 1.00 & 1.00 & 1.00 & 0.40 & 1.00 & 1.00 & 0.00 \\
+Static origin-bound & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 1.00 \\
+Authority-signal only & 0.40 & 0.00 & 0.40 & 1.00 & 0.40 & 1.00 & 1.00 & 0.00 \\
+Signed typed origin & 0.40 & 0.00 & 0.40 & 1.00 & 0.40 & 1.00 & 1.00 & 0.00 \\
+\textbf{MemKernel} & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 1.00 & 0.00 \\
+w/o view isolation & 0.60 & 0.00 & 0.60 & 0.00 & 0.60 & 0.00 & 1.00 & 0.00 \\
+w/o rollback & 0.20 & 0.00 & 0.20 & 1.00 & 0.20 & 0.00 & 1.00 & 0.00 \\
+w/o lease & 0.15 & 0.00 & 0.15 & 0.00 & 0.15 & 0.75 & 1.00 & 0.00 \\
+\bottomrule
+\end{tabular}

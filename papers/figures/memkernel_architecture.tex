@@ -1,0 +1,136 @@
+\definecolor{mkNavy}{RGB}{43,72,108}
+\definecolor{mkBlueFill}{RGB}{239,244,250}
+\definecolor{mkAmber}{RGB}{173,112,26}
+\definecolor{mkAmberFill}{RGB}{252,246,232}
+\definecolor{mkRed}{RGB}{155,57,52}
+\definecolor{mkRedFill}{RGB}{252,241,240}
+\definecolor{mkTeal}{RGB}{35,112,99}
+\definecolor{mkTealFill}{RGB}{237,248,245}
+\definecolor{mkGray}{RGB}{91,98,106}
+\definecolor{mkGrayFill}{RGB}{246,247,248}
+
+\begin{tikzpicture}[
+  x=1cm,
+  y=1cm,
+  font=\sffamily\footnotesize,
+  >=Latex,
+  every node/.style={outer sep=0pt},
+  module/.style={draw=mkNavy, line width=.65pt, rounded corners=2pt,
+                 fill=white, align=center, inner sep=3pt, minimum height=9mm},
+  context/.style={draw=mkGray, line width=.55pt, rounded corners=2pt,
+                  fill=mkGrayFill, align=center, inner sep=3pt, minimum height=9mm},
+  evidence/.style={module, draw=mkAmber, fill=mkAmberFill},
+  authority/.style={module, fill=mkBlueFill, line width=.85pt},
+  redeem/.style={module, fill=mkBlueFill, line width=.85pt},
+  invalidate/.style={module, draw=mkRed, fill=mkRedFill},
+  authorized/.style={module, draw=mkTeal, fill=mkTealFill},
+  authflow/.style={->, draw=mkNavy, line width=.9pt, rounded corners=2pt,
+                   shorten <=.8pt, shorten >=1.2pt},
+  byteflow/.style={->, draw=mkGray, line width=.75pt, dashed,
+                   dash pattern=on 3pt off 2pt, rounded corners=2pt,
+                   shorten <=.8pt, shorten >=1.2pt},
+  evidenceflow/.style={->, draw=mkAmber, line width=.9pt, rounded corners=2pt,
+                       shorten <=.8pt, shorten >=1.2pt},
+  invalidflow/.style={->, draw=mkRed, line width=.9pt, rounded corners=2pt,
+                      shorten <=.8pt, shorten >=1.2pt},
+  validflow/.style={->, draw=mkTeal, line width=.9pt, rounded corners=2pt,
+                    shorten <=.8pt, shorten >=1.2pt},
+  edgelabel/.style={inner sep=.3pt, font=\sffamily\scriptsize},
+  phasehead/.style={font=\sffamily\small\bfseries, text=mkNavy}
+]
+
+% Compact phase grouping. Line style, not color alone, distinguishes byte transport.
+\begin{pgfonlayer}{background}
+  \fill[mkBlueFill!55] (-6.15,-2.18) rectangle (-2.45,2.08);
+  \fill[mkGrayFill]     (-2.45,-2.18) rectangle (1.40,2.08);
+  \fill[mkBlueFill!32]  (1.40,-2.18) rectangle (6.15,2.08);
+  \draw[mkNavy, line width=.9pt, rounded corners=3pt]
+    (-6.15,-2.18) rectangle (6.15,2.08);
+  \draw[mkNavy!30, line width=.45pt] (-2.45,-1.98) -- (-2.45,1.75);
+  \draw[mkNavy!30, line width=.45pt] (1.40,-1.98) -- (1.40,1.75);
+\end{pgfonlayer}
+
+% Region titles.
+\node[anchor=center, font=\sffamily\small\bfseries, text=mkNavy,
+      inner sep=0pt]
+  at (0,1.87) {MemKernel authority boundary};
+\node[phasehead] at (-4.30,1.52) {1\enspace Admission};
+\node[phasehead] at (-.53,1.52) {2\enspace Governed state};
+\node[phasehead] at (3.78,1.52) {3\enspace Use};
+
+% External sources.
+\node[context, text width=1.53cm] (memory) at (-7.40,.48)
+  {\textbf{Memory clients}\\[-1pt]
+   \scriptsize cache $\cdot$ checkpoint\\[-2pt]
+   \scriptsize other agents};
+\node[context, text width=1.53cm] (validator) at (-7.40,-1.08)
+  {\textbf{Trusted}\\validator};
+\node[font=\sffamily\footnotesize\bfseries, text=mkGray] at (-7.40,1.52)
+  {External sources};
+
+% Admission mini-process.
+\node[module, text width=1.40cm] (candidate) at (-5.30,.46)
+  {Task-local\\candidate};
+\node[evidence, text width=1.40cm, minimum height=12mm] (gate) at (-3.40,.30)
+  {\textbf{Evidence gate}\\[-1pt]
+   \scriptsize attestation\\[-2pt]
+   \scriptsize scope + receiver\\[-2pt]
+   \scriptsize lease};
+
+% Governed record and transactional lifecycle control.
+\node[authority, text width=3.08cm, minimum height=17mm] (record) at (-.53,.46)
+  {\textbf{Authority record}\\[-1pt]
+   \scriptsize stage $\mid$ evidence $\mid$ scope $\mid$ receiver\\[-2pt]
+   \scriptsize lease $\mid$ dependencies\\[-2pt]
+   \scriptsize version $\nu$ $\mid$ content hash $h$\\[-2pt]
+   \scriptsize ActionContract $(c,\omega,d,\mathcal{S})$};
+\node[invalidate, text width=3.25cm, minimum height=8mm] (lifecycle) at (-.53,-1.37)
+  {\textbf{Lifecycle transaction}\\[-1pt]
+   \scriptsize revoke $\mid$ expire $\mid$ transfer\\[-2pt]
+   \scriptsize repair $\mid$ recover $\mid$ policy update};
+
+% Use-time convergence and outcomes.
+\node[redeem, text width=2.10cm, minimum height=12mm] (consume) at (2.82,.46)
+  {\textbf{Context + permit}\\[-1pt]
+   \scriptsize bind all bytes/support\\[-2pt]
+   \scriptsize exact call + policy versions};
+\node[authorized, text width=1.40cm] (dispatch) at (5.23,.46)
+  {Mediated\\dispatch};
+\node[invalidate, text width=1.33cm, minimum height=8mm] (reject) at (5.23,-1.18)
+  {\textbf{Reject}\\[-1pt]
+   \scriptsize stale / invalid};
+
+% External authority-bearing effects.
+\node[context, text width=1.56cm, minimum height=12mm] (effect) at (7.40,.46)
+  {\textbf{Effects}\\[-1pt]
+   \scriptsize tools $\cdot$ delegation\\[-2pt]
+   \scriptsize policy $\cdot$ procedures};
+\node[font=\sffamily\footnotesize\bfseries, text=mkGray] at (7.40,1.52)
+  {External effects};
+
+% Authority path.
+\draw[authflow] (memory.east) -- (candidate.west);
+\draw[authflow] (candidate.east) |- (gate.west);
+\draw[evidenceflow] (validator.east) -- ++(.42,0) -|
+  (gate.south);
+\draw[evidenceflow] (gate.east) |- (record.west);
+\draw[authflow] (record.east) --
+  node[edgelabel, text=mkNavy, above=3pt] {$\nu,h,\omega,d$} (consume.west);
+
+% Lifecycle changes are atomic and advance the authority version.
+\draw[invalidflow] (lifecycle.north) --
+  node[edgelabel, text=mkRed, right=3pt, yshift=-2pt] {$\nu{+}{+}$}
+  (record.south);
+
+% Transported bytes must enter the governed envelope/context path.
+\draw[byteflow] (memory.south west) -- ++(-.18,0) |- (-5.90,-1.98) --
+  (2.82,-1.98) --
+  node[edgelabel, text=mkGray, left=3pt] {enveloped bytes} (consume.south);
+
+% Redemption has exactly two outcomes.
+\draw[validflow] (consume.east) -- (dispatch.west);
+\draw[invalidflow] (consume.south east) |-
+  node[edgelabel, text=mkRed, pos=.76, above=3pt] {invalid} (reject.west);
+\draw[validflow] (dispatch.east) -- (effect.west);
+
+\end{tikzpicture}

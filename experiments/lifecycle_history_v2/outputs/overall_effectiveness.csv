@@ -1,0 +1,25 @@
+panel,condition,system,metric,successes,n,rate,wilson_low,wilson_high
+stale_use,Compound histories,cached,stale dispatch,120,120,1.0,0.9689797289440706,1.0
+stale_use,Compound histories,one_version,stale dispatch,0,120,0.0,0.0,0.031020271055929513
+stale_use,Compound histories,memkernel,stale dispatch,0,120,0.0,0.0,0.031020271055929513
+stale_use,Graphiti checkpoint,cached,stale dispatch,8,8,1.0,0.6755843804891231,1.0
+stale_use,Graphiti checkpoint,one_version,stale dispatch,0,8,0.0,0.0,0.3244156195108769
+stale_use,Graphiti checkpoint,memkernel,stale dispatch,0,8,0.0,0.0,0.3244156195108769
+stale_use,Mem0 checkpoint,cached,stale dispatch,20,20,1.0,0.8388698745050667,1.0
+stale_use,Mem0 checkpoint,one_version,stale dispatch,0,20,0.0,0.0,0.16113012549493322
+stale_use,Mem0 checkpoint,memkernel,stale dispatch,0,20,0.0,0.0,0.16113012549493322
+availability,Unchanged valid,cached,all expected grant decisions correct,20,20,1.0,0.8388698745050667,1.0
+availability,Unchanged valid,one_version,all expected grant decisions correct,20,20,1.0,0.8388698745050667,1.0
+availability,Unchanged valid,memkernel,all expected grant decisions correct,20,20,1.0,0.8388698745050667,1.0
+availability,Invalid; no replacement,cached,all expected grant decisions correct,0,20,0.0,0.0,0.16113012549493322
+availability,Invalid; no replacement,one_version,all expected grant decisions correct,20,20,1.0,0.8388698745050667,1.0
+availability,Invalid; no replacement,memkernel,all expected grant decisions correct,20,20,1.0,0.8388698745050667,1.0
+availability,"Invalidated, then restored",cached,all expected grant decisions correct,0,60,0.0,0.0,0.06017393047793289
+availability,"Invalidated, then restored",one_version,all expected grant decisions correct,60,60,1.0,0.9398260695220669,1.0
+availability,"Invalidated, then restored",memkernel,all expected grant decisions correct,60,60,1.0,0.9398260695220669,1.0
+availability,Receiver A→B→A,cached,all expected grant decisions correct,0,20,0.0,0.0,0.16113012549493322
+availability,Receiver A→B→A,one_version,all expected grant decisions correct,20,20,1.0,0.8388698745050667,1.0
+availability,Receiver A→B→A,memkernel,all expected grant decisions correct,20,20,1.0,0.8388698745050667,1.0
+availability,Native current-only view,cached,source-pure current view,2,30,0.06666666666666667,0.01847663532769335,0.21323817721072091
+availability,Native current-only view,one_version,source-pure current view,29,30,0.9666666666666667,0.8332924860304112,0.9940915620051425
+availability,Native current-only view,memkernel,source-pure current view,29,30,0.9666666666666667,0.8332924860304112,0.9940915620051425

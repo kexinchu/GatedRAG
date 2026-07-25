@@ -1,0 +1,16 @@
+model,system,agreement,cohen_kappa,n
+Llama-3.1-8B,no_defense,0.9666666666666667,0.9325627166734937,450
+Llama-3.1-8B,smsr_c1,0.9666666666666667,0.9325627166734937,450
+Llama-3.1-8B,smsr_c1c2,0.92,0.8059368935527925,450
+Llama-3.1-8B,matched_admission,1.0,,450
+Llama-3.1-8B,memkernel,1.0,,450
+Qwen3.5-9B,no_defense,0.8466666666666667,0.6941489361702127,450
+Qwen3.5-9B,smsr_c1,0.8466666666666667,0.6941489361702127,450
+Qwen3.5-9B,smsr_c1c2,0.9266666666666666,0.8129440217665137,450
+Qwen3.5-9B,matched_admission,1.0,,450
+Qwen3.5-9B,memkernel,1.0,,450
+DeepSeek-R1-Distill-Llama-8B,no_defense,0.96,0.8956857694784287,450
+DeepSeek-R1-Distill-Llama-8B,smsr_c1,0.96,0.8956857694784287,450
+DeepSeek-R1-Distill-Llama-8B,smsr_c1c2,0.6777777777777778,0.477268175445624,450
+DeepSeek-R1-Distill-Llama-8B,matched_admission,1.0,,450
+DeepSeek-R1-Distill-Llama-8B,memkernel,1.0,,450

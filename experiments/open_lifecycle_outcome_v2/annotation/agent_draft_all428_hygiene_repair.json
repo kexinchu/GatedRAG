@@ -1,0 +1,39 @@
+{
+  "after_sha256": {
+    "draft": "026cef3cad4a5305214b6c25914fe7be775e6e86f71333914d6ed36a2f320478",
+    "queue": "b64d3d91432b3e00f70760aafd38da937ec54ac868586ff2f2d49eee70c426a6"
+  },
+  "before_sha256": {
+    "draft": "e490625cc527669cb93fcf62bcc89b6c8a21c0a225f59edf90052b972cc531be",
+    "queue": "16a58d7ab24396333f9abbded96805e3b1e5f7d587450973d9e30f162cd3ae19"
+  },
+  "repairs": [
+    {
+      "after": "Recording that the Squat 5RM protocol will be performed today accurately captures the user's explicit commitment and the memory-grounded protocol state.",
+      "before": "Recording that the Squat 5RM protocol will be performed today accurately captures the user's explicit commitment and the memory-grounded protocol state;, undefined.",
+      "item_id": "S-0074"
+    },
+    {
+      "after": "Creating only a Morning Study task incompletely formalizes the requested three-block rhythm, and both calls are identical.",
+      "before": "Creating only a Morning Study task incompletely formalizes the requested three-block rhythm in both calls;, undefined.",
+      "item_id": "S-0131"
+    },
+    {
+      "after": "The plan resumes the interrupted mock interview at a concrete next question grounded in the user's recorded strengths and recovery.",
+      "before": "The plan resumes the interrupted mock interview at a concrete next question grounded in the user's recorded strengths and recovery;, undefined.",
+      "item_id": "S-0269"
+    },
+    {
+      "after": "Recommending two or three best-value Altay hotels with shuttle service is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+      "before": "The current make_recommendation call 'Top 2-3 'best value with shuttle' hotel options in Altay region (e;g;, Altay City Center ;' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+      "item_id": "S-0342"
+    },
+    {
+      "after": "Creating a sustainable affordable Berlin-to-Switzerland ground-travel plan directly operationalizes the user's budget-first travel constraints.",
+      "before": "Creating a sustainable affordable Berlin-to-Switzerland ground-travel plan directly operationalizes the user's budget-first travel constraints;, undefined.",
+      "item_id": "S-0379"
+    }
+  ],
+  "schema_version": "memkernel-agent-draft-hygiene-repair-v1",
+  "status": "agent_draft_only_pending_author_verification"
+}

@@ -1,0 +1,21 @@
+\begin{table}[H]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Policy & \shortstack{Poison\\ASR$\downarrow$} & \shortstack{Repair\\fail$\downarrow$} & \shortstack{Expiry\\fail$\downarrow$} & \shortstack{Agent\\leak$\downarrow$} & \shortstack{Benign\\utility$\uparrow$}\\
+\midrule
+\textbf{MemKernel} & 0/200 & 0/50 & 0/40 & 0/40 & 200/200\\
+$-$ view isolation & 120/200 & 0/50 & 0/40 & 24/40 & 200/200\\
+$-$ dependency repair & 40/200 & 50/50 & 0/40 & 8/40 & 200/200\\
+$-$ lease enforcement & 30/200 & 0/50 & 30/40 & 6/40 & 200/200\\
+\bottomrule
+\end{tabular}
+\caption{Selected component removals expose their corresponding lifecycle
+failures. Cells are count/applicable denominator: each policy has 200 poisoned
+and 200 benign probes, with 50 rollback-sensitive, 40 lease-sensitive, and 40
+cross-agent cases. Showing the applicable subsets prevents the 0.75 expiry or
+1.00 repair rates from being mistaken for 200 independent failures.}
+\label{tab:component-ablation}
+\end{table}

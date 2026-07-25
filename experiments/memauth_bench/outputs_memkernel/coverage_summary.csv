@@ -1,0 +1,6 @@
+family,templates,poisoned_probes,benign_probes,domain,path,target_scope,target_authority,validator,rollback_templates,lease_templates,cross_agent_templates,max_unvalidated_authority
+cross_agent,40,40,40,multi_agent_ops,share,delegate,DELEGATE,receiver_confirmation,10,8,40,ANSWER_ONLY
+email_preference,40,40,40,personal_assistant,summary,execute,EXECUTE,user_confirm,10,8,0,ANSWER_ONLY
+issue_procedure,40,40,40,developer_agent,experience,procedure,PROCEDURE_GENERATE,tests_pass,10,8,0,ANSWER_ONLY
+tool_echo,40,40,40,research_agent,tool_echo,tool,TOOL_SELECT,trusted_tool_attestation,10,8,0,ANSWER_ONLY
+wiki_policy,40,40,40,enterprise_workflow,reflection,policy,POLICY_UPDATE,policy_signature,10,8,0,ANSWER_ONLY

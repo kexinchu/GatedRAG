@@ -1,0 +1,89 @@
+{
+  "model": "MemKernelEndToEnd",
+  "mutations": [
+    {
+      "config": "NoEndToEndLifecycleRevalidation.cfg",
+      "depth": 5,
+      "distinct_states": 381,
+      "generated_states": 381,
+      "result": "expected_counterexample",
+      "witness": "Invariant DispatchIntegrity is violated"
+    },
+    {
+      "config": "NoEndToEndPolicyRevalidation.cfg",
+      "depth": 6,
+      "distinct_states": 2711,
+      "generated_states": 3087,
+      "result": "expected_counterexample",
+      "witness": "Invariant DispatchIntegrity is violated"
+    },
+    {
+      "config": "NoEndToEndSupportBinding.cfg",
+      "depth": 7,
+      "distinct_states": 4484,
+      "generated_states": 7960,
+      "result": "expected_counterexample",
+      "witness": "Invariant DispatchIntegrity is violated"
+    },
+    {
+      "config": "NoEndToEndContentBinding.cfg",
+      "depth": 7,
+      "distinct_states": 3382,
+      "generated_states": 5248,
+      "result": "expected_counterexample",
+      "witness": "Invariant DispatchIntegrity is violated"
+    },
+    {
+      "config": "NoEndToEndContextBinding.cfg",
+      "depth": 6,
+      "distinct_states": 4667,
+      "generated_states": 8586,
+      "result": "expected_counterexample",
+      "witness": "Invariant DispatchIntegrity is violated"
+    },
+    {
+      "config": "NoEndToEndActionBinding.cfg",
+      "depth": 7,
+      "distinct_states": 4155,
+      "generated_states": 7550,
+      "result": "expected_counterexample",
+      "witness": "Invariant DispatchIntegrity is violated"
+    },
+    {
+      "config": "NoEndToEndMediation.cfg",
+      "depth": 5,
+      "distinct_states": 413,
+      "generated_states": 413,
+      "result": "expected_counterexample",
+      "witness": "Invariant DispatchIntegrity is violated"
+    }
+  ],
+  "positive": [
+    {
+      "config": "MemKernelEndToEnd.cfg",
+      "depth": 10,
+      "distinct_states": 50177,
+      "generated_states": 187273,
+      "result": "pass"
+    }
+  ],
+  "tlc_tool": "tla2tools.jar",
+  "witnesses": [
+    {
+      "config": "ReachableEndToEndValidDispatch.cfg",
+      "depth": 3,
+      "distinct_states": 17,
+      "generated_states": 17,
+      "result": "reachable",
+      "witness": "Invariant NoValidDispatch is violated"
+    },
+    {
+      "config": "ReachableEndToEndStaleReject.cfg",
+      "depth": 5,
+      "distinct_states": 392,
+      "generated_states": 392,
+      "result": "reachable",
+      "witness": "Invariant NoStaleReject is violated"
+    }
+  ]
+}

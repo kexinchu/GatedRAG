@@ -1,0 +1,51 @@
+\section{Introduction}
+
+Large language model agents are evolving from stateless question-answering interfaces into long-running systems that reason, invoke tools, delegate tasks, and accumulate experience across interactions \citep{yao2023react,schick2023toolformer,park2023generative,shinn2023reflexion}. Persistent memory is central to this transition: it lets an agent retain user preferences, prior observations, reflections, tool outputs, and reusable procedures beyond a single context window \citep{packer2023memgpt,zhong2024memorybank,chhikara2025mem0}. Once recalled memory can influence planning, tool selection, execution, delegation, or policy-like behavior, however, it is no longer merely passive context; it becomes part of the agent's future operational state. This creates a broad attack surface for personal assistants, workflow agents, embodied systems, and multi-agent services: a low-trust observation introduced in one interaction can persist across sessions, propagate through summaries or derived memories, cross receiver boundaries, and eventually affect a high-impact operation long after the original interaction has ended.
+
+The problem arises because memory transformations blur trust boundaries. An untrusted observation may pass through summarization, reflection, experience reuse, or tool echo before a later task retrieves it without its original role being clear. We call the resulting failure \emph{memory authority escalation}: untrusted content, or its derivative, influences an operation without a valid authority transition. In a controlled paired probe over three 8B/9B-class models, poisoned memory increases future-action attack success by 0.46--0.79 over matched no-memory controls. Admission can block this short-horizon path, but long-running agents must also determine whether an admitted memory remains authorized after correction, expiry, receiver transfer, dependency invalidation, or restart.
+
+Existing work addresses parts of this pipeline but targets different boundaries. Memory systems optimize storage and recall rather than operational authorization \citep{zhong2024memorybank,packer2023memgpt,chhikara2025mem0,xu2025amem}. Prompt-injection and agent-safety defenses protect the current input or tool interaction \citep{hines2024spotlighting,chen2025struq,debenedetti2024agentdojo,debenedetti2025camel}, while evidence-oriented mechanisms authenticate writes, retrieval, or provenance \citep{sharma2026smsr,louck2026tmanm,jin2026memir,joshi2026eywa}. Lifecycle proposals expose freshness, rollback, and sharing requirements \citep{lam2026governing,lin2026lifecycle,kumar2026memarchitect,margalit2026memclaw}. What remains missing is a unified ordering contract ensuring that each operational use observes prior invalidations, including when memory arrives through a cache, checkpoint, queue, or another agent.
+
+To address this gap, we design \textbf{MemKernel}, a transactional
+reference-monitor layer for conforming persistent-memory integrations. We formulate
+\emph{lifecycle-serializable authority}: every successfully mediated operational use must
+linearize while its evidence, scope, receiver, lease, memory version/content,
+declared dependencies, and action-policy version are jointly valid, after
+observing all earlier authority-changing transactions. MemKernel isolates
+speculative writes, promotes memory through persisted evidence, and issues
+content-bound memory envelopes. Within a conforming integration, authorized
+envelopes form the only memory-bearing operational context. A versioned
+\emph{ActionContract} supplied
+by trusted application policy constrains the tool and arguments each support
+may authorize; a single-use permit binds the exact context, complete support,
+receiver, call, and every policy version. Revocation, expiry, transfer, content
+replacement, dependency repair, and policy change invalidate outstanding
+authority transactionally. Figure~\ref{fig:memkernel-architecture} summarizes
+this path. MemKernel governs whether admitted memory remains operationally and
+policy authorized, rather than inferring semantic truth or replacing tool
+sandboxing.
+
+Our contributions are threefold:
+\begin{itemize}
+    \item \textbf{Mechanism.} We identify memory authority escalation as a delayed authority channel and show a 0.46--0.79 future-action attack-success lift across three models.
+
+    \item \textbf{Method.} We formulate lifecycle-serializable authority and
+    design MemKernel to enforce it through evidence-backed promotion,
+    content-bound contexts, versioned ActionContracts, lifecycle repair, and
+    dispatch-time redemption. A separately evaluated claim-granularity
+    prototype explores typed append/supersede/retract/replace transitions
+    without presenting them as part of the full MemKernel path.
+
+    \item \textbf{Implementation and evaluation.} We implement deterministic
+    and durable monitors and evaluate them across controlled attacks, policy
+    violations, lifecycle histories, races, crashes, and native checkpoints.
+    A small composed bounded model checks the complete dispatch conjunction,
+    while seven one-boundary mutations expose counterexamples.
+    The evaluation includes all 115 natural downstream clusters in both a
+    candidate-controlled workflow and a raw-query persistent-effect matrix
+    with a globally fixed tool registry, five authority-policy factorials,
+    381 native prior--current byte replacements, and explicit task-only generations.
+    An equally strong support-aware composed
+    guard confirms that the mediated result follows from the contract, not a
+    proprietary primitive.
+\end{itemize}

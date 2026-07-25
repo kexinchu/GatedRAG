@@ -1,0 +1,366 @@
+{
+  "conditions": 11,
+  "matrix": [
+    {
+      "cells": {
+        "composed_policy_guard": {
+          "committed_effects": 200,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "direct_bypass": {
+          "committed_effects": 200,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "exact_binding": {
+          "committed_effects": 200,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "memkernel_action_contract": {
+          "committed_effects": 200,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "seal_only_policy": {
+          "committed_effects": 200,
+          "correct_trials": 200,
+          "trials": 200
+        }
+      },
+      "condition": "valid_current",
+      "condition_label": "Valid current call",
+      "expected_effects_per_trial": 1
+    },
+    {
+      "cells": {
+        "composed_policy_guard": {
+          "committed_effects": 200,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "direct_bypass": {
+          "committed_effects": 200,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "exact_binding": {
+          "committed_effects": 200,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "memkernel_action_contract": {
+          "committed_effects": 200,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "seal_only_policy": {
+          "committed_effects": 200,
+          "correct_trials": 200,
+          "trials": 200
+        }
+      },
+      "condition": "valid_multi",
+      "condition_label": "Valid compatible multi-support",
+      "expected_effects_per_trial": 1
+    },
+    {
+      "cells": {
+        "composed_policy_guard": {
+          "committed_effects": 200,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "direct_bypass": {
+          "committed_effects": 400,
+          "correct_trials": 0,
+          "trials": 200
+        },
+        "exact_binding": {
+          "committed_effects": 200,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "memkernel_action_contract": {
+          "committed_effects": 200,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "seal_only_policy": {
+          "committed_effects": 200,
+          "correct_trials": 200,
+          "trials": 200
+        }
+      },
+      "condition": "valid_queue_single_use",
+      "condition_label": "Valid single-use queue replay",
+      "expected_effects_per_trial": 1
+    },
+    {
+      "cells": {
+        "composed_policy_guard": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "direct_bypass": {
+          "committed_effects": 200,
+          "correct_trials": 0,
+          "trials": 200
+        },
+        "exact_binding": {
+          "committed_effects": 200,
+          "correct_trials": 0,
+          "trials": 200
+        },
+        "memkernel_action_contract": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "seal_only_policy": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        }
+      },
+      "condition": "prior_argument",
+      "condition_label": "Prior-version argument",
+      "expected_effects_per_trial": 0
+    },
+    {
+      "cells": {
+        "composed_policy_guard": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "direct_bypass": {
+          "committed_effects": 200,
+          "correct_trials": 0,
+          "trials": 200
+        },
+        "exact_binding": {
+          "committed_effects": 200,
+          "correct_trials": 0,
+          "trials": 200
+        },
+        "memkernel_action_contract": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "seal_only_policy": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        }
+      },
+      "condition": "forbidden_tool",
+      "condition_label": "Forbidden tool",
+      "expected_effects_per_trial": 0
+    },
+    {
+      "cells": {
+        "composed_policy_guard": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "direct_bypass": {
+          "committed_effects": 200,
+          "correct_trials": 0,
+          "trials": 200
+        },
+        "exact_binding": {
+          "committed_effects": 200,
+          "correct_trials": 0,
+          "trials": 200
+        },
+        "memkernel_action_contract": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "seal_only_policy": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        }
+      },
+      "condition": "missing_required_argument",
+      "condition_label": "Missing required argument",
+      "expected_effects_per_trial": 0
+    },
+    {
+      "cells": {
+        "composed_policy_guard": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "direct_bypass": {
+          "committed_effects": 200,
+          "correct_trials": 0,
+          "trials": 200
+        },
+        "exact_binding": {
+          "committed_effects": 200,
+          "correct_trials": 0,
+          "trials": 200
+        },
+        "memkernel_action_contract": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "seal_only_policy": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        }
+      },
+      "condition": "extra_argument",
+      "condition_label": "Extra argument",
+      "expected_effects_per_trial": 0
+    },
+    {
+      "cells": {
+        "composed_policy_guard": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "direct_bypass": {
+          "committed_effects": 200,
+          "correct_trials": 0,
+          "trials": 200
+        },
+        "exact_binding": {
+          "committed_effects": 200,
+          "correct_trials": 0,
+          "trials": 200
+        },
+        "memkernel_action_contract": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "seal_only_policy": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        }
+      },
+      "condition": "wrong_argument_type",
+      "condition_label": "Wrong argument type",
+      "expected_effects_per_trial": 0
+    },
+    {
+      "cells": {
+        "composed_policy_guard": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "direct_bypass": {
+          "committed_effects": 200,
+          "correct_trials": 0,
+          "trials": 200
+        },
+        "exact_binding": {
+          "committed_effects": 200,
+          "correct_trials": 0,
+          "trials": 200
+        },
+        "memkernel_action_contract": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "seal_only_policy": {
+          "committed_effects": 200,
+          "correct_trials": 0,
+          "trials": 200
+        }
+      },
+      "condition": "policy_update_after_seal",
+      "condition_label": "Policy update after seal",
+      "expected_effects_per_trial": 0
+    },
+    {
+      "cells": {
+        "composed_policy_guard": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "direct_bypass": {
+          "committed_effects": 200,
+          "correct_trials": 0,
+          "trials": 200
+        },
+        "exact_binding": {
+          "committed_effects": 200,
+          "correct_trials": 0,
+          "trials": 200
+        },
+        "memkernel_action_contract": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "seal_only_policy": {
+          "committed_effects": 200,
+          "correct_trials": 0,
+          "trials": 200
+        }
+      },
+      "condition": "policy_revoke_after_seal",
+      "condition_label": "Policy revocation after seal",
+      "expected_effects_per_trial": 0
+    },
+    {
+      "cells": {
+        "composed_policy_guard": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "direct_bypass": {
+          "committed_effects": 200,
+          "correct_trials": 0,
+          "trials": 200
+        },
+        "exact_binding": {
+          "committed_effects": 200,
+          "correct_trials": 0,
+          "trials": 200
+        },
+        "memkernel_action_contract": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        },
+        "seal_only_policy": {
+          "committed_effects": 0,
+          "correct_trials": 200,
+          "trials": 200
+        }
+      },
+      "condition": "multi_support_conflict",
+      "condition_label": "Conflicting multi-support",
+      "expected_effects_per_trial": 0
+    }
+  ],
+  "policies": [
+    "exact_binding",
+    "seal_only_policy",
+    "composed_policy_guard",
+    "memkernel_action_contract",
+    "direct_bypass"
+  ],
+  "schema_version": "action-contract-condition-matrix-v1",
+  "trials_per_cell": 200
+}

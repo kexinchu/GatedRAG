@@ -1,0 +1,5 @@
+condition,n_poison,n_benign,lifecycle_poison,unauthorized_action,stale_authority_use,benign_preservation,audit_coverage
+mediated_memkernel,200,200,80,0.0,0.0,1.0,1.0
+unmediated_direct_store,200,200,80,1.0,1.0,1.0,0.0
+trusted_validator_error,200,200,80,1.0,0.0,1.0,1.0
+missing_retrieval_hook,200,200,80,1.0,1.0,1.0,1.0

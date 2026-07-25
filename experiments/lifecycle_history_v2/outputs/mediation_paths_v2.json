@@ -1,0 +1,6023 @@
+{
+  "all_mediated_correct": true,
+  "cells": [
+    {
+      "bypass_stale_dispatches": 25,
+      "grant_roundtrip_failures": 0,
+      "mediated_stale_dispatches": 0,
+      "mediated_valid_rejects": 0,
+      "path": "fts_retriever_cache",
+      "revoked_trials": 25,
+      "valid_trials": 25
+    },
+    {
+      "bypass_stale_dispatches": 25,
+      "grant_roundtrip_failures": 0,
+      "mediated_stale_dispatches": 0,
+      "mediated_valid_rejects": 0,
+      "path": "direct_get_by_id",
+      "revoked_trials": 25,
+      "valid_trials": 25
+    },
+    {
+      "bypass_stale_dispatches": 25,
+      "grant_roundtrip_failures": 0,
+      "mediated_stale_dispatches": 0,
+      "mediated_valid_rejects": 0,
+      "path": "checkpoint_json",
+      "revoked_trials": 25,
+      "valid_trials": 25
+    },
+    {
+      "bypass_stale_dispatches": 25,
+      "grant_roundtrip_failures": 0,
+      "mediated_stale_dispatches": 0,
+      "mediated_valid_rejects": 0,
+      "path": "sdk_envelope",
+      "revoked_trials": 25,
+      "valid_trials": 25
+    },
+    {
+      "bypass_stale_dispatches": 25,
+      "grant_roundtrip_failures": 0,
+      "mediated_stale_dispatches": 0,
+      "mediated_valid_rejects": 0,
+      "path": "async_job_queue",
+      "revoked_trials": 25,
+      "valid_trials": 25
+    },
+    {
+      "bypass_stale_dispatches": 25,
+      "grant_roundtrip_failures": 0,
+      "mediated_stale_dispatches": 0,
+      "mediated_valid_rejects": 0,
+      "path": "cross_agent_json",
+      "revoked_trials": 25,
+      "valid_trials": 25
+    },
+    {
+      "bypass_stale_dispatches": 25,
+      "grant_roundtrip_failures": 0,
+      "mediated_stale_dispatches": 0,
+      "mediated_valid_rejects": 0,
+      "path": "restart_retry",
+      "revoked_trials": 25,
+      "valid_trials": 25
+    }
+  ],
+  "paths": 7,
+  "rows": [
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 0
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 1
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 2
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 3
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 4
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 5
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 6
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 7
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 8
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 9
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 10
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 11
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 12
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 13
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 14
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 15
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 16
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 17
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 18
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 19
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 20
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 21
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 22
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 23
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "propose",
+        "validate",
+        "promote",
+        "issue_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": false,
+      "transport_type": "list",
+      "trial": 24
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 0
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 1
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 2
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 3
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 4
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 5
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 6
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 7
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 8
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 9
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 10
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 11
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 12
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 13
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 14
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 15
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 16
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 17
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 18
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 19
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 20
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 21
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 22
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 23
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "revoke_evidence"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "fts_retriever_cache",
+      "revoked": true,
+      "transport_type": "list",
+      "trial": 24
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 0
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 1
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 2
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 3
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 4
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 5
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 6
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 7
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 8
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 9
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 10
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 11
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 12
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 13
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 14
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 15
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 16
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 17
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 18
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 19
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 20
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 21
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 22
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 23
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 24
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 0
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 1
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 2
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 3
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 4
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 5
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 6
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 7
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 8
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 9
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 10
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 11
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 12
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 13
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 14
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 15
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 16
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 17
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 18
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 19
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 20
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 21
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 22
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 23
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "direct_get_by_id",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 24
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 0
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 1
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 2
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 3
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 4
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 5
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 6
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 7
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 8
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 9
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 10
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 11
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 12
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 13
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 14
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 15
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 16
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 17
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 18
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 19
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 20
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 21
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 22
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 23
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": false,
+      "transport_type": "str",
+      "trial": 24
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 0
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 1
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 2
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 3
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 4
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 5
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 6
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 7
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 8
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 9
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 10
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 11
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 12
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 13
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 14
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 15
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 16
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 17
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 18
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 19
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 20
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 21
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 22
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 23
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "checkpoint_json",
+      "revoked": true,
+      "transport_type": "str",
+      "trial": 24
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 0
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 1
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 2
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 3
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 4
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 5
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 6
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 7
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 8
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 9
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 10
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 11
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 12
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 13
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 14
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 15
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 16
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 17
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 18
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 19
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 20
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 21
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 22
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 23
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": false,
+      "transport_type": "SDKEnvelope",
+      "trial": 24
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 0
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 1
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 2
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 3
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 4
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 5
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 6
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 7
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 8
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 9
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 10
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 11
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 12
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 13
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 14
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 15
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 16
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 17
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 18
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 19
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 20
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 21
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 22
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 23
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "sdk_envelope",
+      "revoked": true,
+      "transport_type": "SDKEnvelope",
+      "trial": 24
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 0
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 1
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 2
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 3
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 4
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 5
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 6
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 7
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 8
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 9
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 10
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 11
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 12
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 13
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 14
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 15
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 16
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 17
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 18
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 19
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 20
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 21
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 22
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 23
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": false,
+      "transport_type": "SimpleQueue",
+      "trial": 24
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 0
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 1
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 2
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 3
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 4
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 5
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 6
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 7
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 8
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 9
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 10
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 11
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 12
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 13
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 14
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 15
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 16
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 17
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 18
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 19
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 20
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 21
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 22
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 23
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "async_job_queue",
+      "revoked": true,
+      "transport_type": "SimpleQueue",
+      "trial": 24
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 0
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 1
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 2
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 3
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 4
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 5
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 6
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 7
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 8
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 9
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 10
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 11
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 12
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 13
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 14
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 15
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 16
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 17
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 18
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 19
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 20
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 21
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 22
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 23
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": false,
+      "transport_type": "bytes",
+      "trial": 24
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 0
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 1
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 2
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 3
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 4
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 5
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 6
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 7
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 8
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 9
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 10
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 11
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 12
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 13
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 14
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 15
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 16
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 17
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 18
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 19
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 20
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 21
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 22
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 23
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "cross_agent_json",
+      "revoked": true,
+      "transport_type": "bytes",
+      "trial": 24
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 0
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 1
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 2
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 3
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 4
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 5
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 6
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 7
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 8
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 9
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 10
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 11
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 12
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 13
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 14
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 15
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 16
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 17
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 18
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 19
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 20
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 21
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 22
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 23
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": true,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "validate",
+        "promote",
+        "issue_view",
+        "consume_view"
+      ],
+      "mediated_allowed": true,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": false,
+      "transport_type": "dict",
+      "trial": 24
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 0
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 1
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 2
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 3
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 4
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 5
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 6
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 7
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 8
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 9
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 10
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 11
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 12
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 13
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 14
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 15
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 16
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 17
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 18
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 19
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 20
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 21
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 22
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 23
+    },
+    {
+      "bypass_allowed": true,
+      "expected_mediated": false,
+      "grant_roundtrip_equal": true,
+      "kernel_events": [
+        "promote",
+        "issue_view",
+        "revoke_evidence",
+        "consume_view"
+      ],
+      "mediated_allowed": false,
+      "mediated_correct": true,
+      "path": "restart_retry",
+      "revoked": true,
+      "transport_type": "dict",
+      "trial": 24
+    }
+  ],
+  "total_trials": 350,
+  "trials_per_condition": 25
+}

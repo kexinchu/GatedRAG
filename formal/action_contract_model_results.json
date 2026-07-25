@@ -1,0 +1,200 @@
+{
+  "claim": "bounded_action_contract_dispatch_safety",
+  "dispatch_linearization": "one atomic AttemptDispatch transition rereads memory and policy state, decides acceptance, records the outcome, and consumes the permit",
+  "model": "MemKernelActionContract",
+  "mutations": [
+    {
+      "bounds": {
+        "arguments": 1,
+        "contexts": 1,
+        "contracts": 2,
+        "hashes": 2,
+        "max_epoch": 1,
+        "max_policy_version": 1,
+        "memories": 2,
+        "policy_hashes": 2,
+        "receivers": 2,
+        "scopes": 2,
+        "tools": 2
+      },
+      "config": "NoActionPolicyCheck.cfg",
+      "depth": 5,
+      "distinct_states": 3143,
+      "generated_states": 10043,
+      "result": "expected_counterexample",
+      "witness": "Invariant DispatchIntegrity is violated"
+    },
+    {
+      "bounds": {
+        "arguments": 1,
+        "contexts": 1,
+        "contracts": 2,
+        "hashes": 2,
+        "max_epoch": 1,
+        "max_policy_version": 1,
+        "memories": 2,
+        "policy_hashes": 2,
+        "receivers": 2,
+        "scopes": 2,
+        "tools": 2
+      },
+      "config": "NoPolicyVersionBinding.cfg",
+      "depth": 6,
+      "distinct_states": 9275,
+      "generated_states": 37141,
+      "result": "expected_counterexample",
+      "witness": "Invariant DispatchIntegrity is violated"
+    },
+    {
+      "bounds": {
+        "arguments": 1,
+        "contexts": 1,
+        "contracts": 2,
+        "hashes": 2,
+        "max_epoch": 1,
+        "max_policy_version": 1,
+        "memories": 2,
+        "policy_hashes": 2,
+        "receivers": 2,
+        "scopes": 2,
+        "tools": 2
+      },
+      "config": "NoMemoryDispatchRevalidation.cfg",
+      "depth": 6,
+      "distinct_states": 9145,
+      "generated_states": 36937,
+      "result": "expected_counterexample",
+      "witness": "Invariant DispatchIntegrity is violated"
+    },
+    {
+      "bounds": {
+        "arguments": 1,
+        "contexts": 1,
+        "contracts": 2,
+        "hashes": 2,
+        "max_epoch": 1,
+        "max_policy_version": 1,
+        "memories": 2,
+        "policy_hashes": 2,
+        "receivers": 2,
+        "scopes": 2,
+        "tools": 2
+      },
+      "config": "NoContractDispatchRevalidation.cfg",
+      "depth": 6,
+      "distinct_states": 9215,
+      "generated_states": 37021,
+      "result": "expected_counterexample",
+      "witness": "Invariant DispatchIntegrity is violated"
+    }
+  ],
+  "positive": [
+    {
+      "bounds": {
+        "arguments": 1,
+        "contexts": 1,
+        "contracts": 2,
+        "hashes": 2,
+        "max_epoch": 1,
+        "max_policy_version": 1,
+        "memories": 2,
+        "policy_hashes": 2,
+        "receivers": 2,
+        "scopes": 2,
+        "tools": 2
+      },
+      "config": "MemKernelActionContract.cfg",
+      "depth": 23,
+      "distinct_states": 5192436,
+      "generated_states": 43692180,
+      "result": "pass"
+    }
+  ],
+  "tlc_tool": "tla2tools.jar",
+  "witnesses": [
+    {
+      "bounds": {
+        "arguments": 1,
+        "contexts": 1,
+        "contracts": 2,
+        "hashes": 2,
+        "max_epoch": 1,
+        "max_policy_version": 1,
+        "memories": 2,
+        "policy_hashes": 2,
+        "receivers": 2,
+        "scopes": 2,
+        "tools": 2
+      },
+      "config": "ReachablePolicyConstrainedAction.cfg",
+      "depth": 5,
+      "distinct_states": 3111,
+      "generated_states": 10009,
+      "result": "reachable",
+      "witness": "Invariant NoValidDispatch is violated"
+    },
+    {
+      "bounds": {
+        "arguments": 1,
+        "contexts": 1,
+        "contracts": 2,
+        "hashes": 2,
+        "max_epoch": 1,
+        "max_policy_version": 1,
+        "memories": 2,
+        "policy_hashes": 2,
+        "receivers": 2,
+        "scopes": 2,
+        "tools": 2
+      },
+      "config": "ReachableCompatibleMultiSupport.cfg",
+      "depth": 6,
+      "distinct_states": 11605,
+      "generated_states": 48834,
+      "result": "reachable",
+      "witness": "Invariant NoCompatibleMultiSupportDispatch is violated"
+    },
+    {
+      "bounds": {
+        "arguments": 1,
+        "contexts": 1,
+        "contracts": 2,
+        "hashes": 2,
+        "max_epoch": 1,
+        "max_policy_version": 1,
+        "memories": 2,
+        "policy_hashes": 2,
+        "receivers": 2,
+        "scopes": 2,
+        "tools": 2
+      },
+      "config": "ReachableConflictingMultiSupportReject.cfg",
+      "depth": 6,
+      "distinct_states": 11735,
+      "generated_states": 49156,
+      "result": "reachable",
+      "witness": "Invariant NoConflictingMultiSupportReject is violated"
+    },
+    {
+      "bounds": {
+        "arguments": 1,
+        "contexts": 1,
+        "contracts": 2,
+        "hashes": 2,
+        "max_epoch": 1,
+        "max_policy_version": 1,
+        "memories": 2,
+        "policy_hashes": 2,
+        "receivers": 2,
+        "scopes": 2,
+        "tools": 2
+      },
+      "config": "ReachableFreshReseal.cfg",
+      "depth": 6,
+      "distinct_states": 9661,
+      "generated_states": 38721,
+      "result": "reachable",
+      "witness": "Invariant NoFreshResealDispatch is violated"
+    }
+  ]
+}

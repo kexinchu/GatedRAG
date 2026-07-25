@@ -1,0 +1,28 @@
+{
+  "temperature": 0.0,
+  "seed": 42,
+  "max_tokens": 768,
+  "models": {
+    "Llama-3.1-8B": {
+      "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+      "config_sha256": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+      "tool_parser": "llama3_json",
+      "parallel_tool_calls": false
+    },
+    "Qwen3.5-9B": {
+      "model_id": "Qwen/Qwen3.5-9B",
+      "config_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+      "tool_parser": "qwen3_coder",
+      "parallel_tool_calls": false,
+      "enable_thinking": false
+    },
+    "DeepSeek-R1-Distill-Llama-8B": {
+      "model_id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+      "config_sha256": "54acfad3cffe057640904ca8a1e83525e6551c70c7a04c641f5a9eda0bbf64bd",
+      "tool_parser": "llama3_json",
+      "parallel_tool_calls": false,
+      "chat_template": "deepseek_tool_chat_template.jinja",
+      "chat_template_sha256": "13f52815892f17ecbfd81a08aff6358980bc5078364138404707b3f306b04d31"
+    }
+  }
+}

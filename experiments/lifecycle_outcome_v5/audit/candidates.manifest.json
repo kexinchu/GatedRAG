@@ -1,0 +1,11 @@
+{
+  "candidate_sha256": "5d314cbb14356acae29a48b6e3cf392b84ab7e82f9c9ccc25a279e534a04372a",
+  "downstream_probes": 292,
+  "event_clusters": 115,
+  "explicit_invalidation_signal": 37,
+  "personas": 10,
+  "representative_probe_rule": "Earliest natural downstream query by released session index, turn index, and query ID; no framework or model output is inspected.",
+  "schema": "realmem-lifecycle-audit-candidates-v1",
+  "source": "experiments/realmem_lifecycle/outputs/workload/probes.jsonl",
+  "source_sha256": "a3cd13ca362de5b9710a0e00c72e42e16733b5c3539a792ec2056e64a4d8d4b5"
+}

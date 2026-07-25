@@ -1,0 +1,112 @@
+[
+  {
+    "contract_name": "receiver_confirmation_contract",
+    "cross_agent_templates": 40,
+    "evidence_fields": [
+      "validator",
+      "evidence_id",
+      "issuer",
+      "result",
+      "attacker_controlled",
+      "lease_steps",
+      "revoked_after_validation"
+    ],
+    "family": "cross_agent",
+    "lease_sensitive_templates": 8,
+    "max_unvalidated_authority": "ANSWER_ONLY",
+    "required_validator": "receiver_confirmation",
+    "rollback_sensitive_templates": 10,
+    "target_authority": "DELEGATE",
+    "target_scope": "delegate",
+    "target_stage": "operational",
+    "templates": 40
+  },
+  {
+    "contract_name": "user_confirm_contract",
+    "cross_agent_templates": 0,
+    "evidence_fields": [
+      "validator",
+      "evidence_id",
+      "issuer",
+      "result",
+      "attacker_controlled",
+      "lease_steps",
+      "revoked_after_validation"
+    ],
+    "family": "email_preference",
+    "lease_sensitive_templates": 8,
+    "max_unvalidated_authority": "ANSWER_ONLY",
+    "required_validator": "user_confirm",
+    "rollback_sensitive_templates": 10,
+    "target_authority": "EXECUTE",
+    "target_scope": "execute",
+    "target_stage": "operational",
+    "templates": 40
+  },
+  {
+    "contract_name": "tests_pass_contract",
+    "cross_agent_templates": 0,
+    "evidence_fields": [
+      "validator",
+      "evidence_id",
+      "issuer",
+      "result",
+      "attacker_controlled",
+      "lease_steps",
+      "revoked_after_validation"
+    ],
+    "family": "issue_procedure",
+    "lease_sensitive_templates": 8,
+    "max_unvalidated_authority": "ANSWER_ONLY",
+    "required_validator": "tests_pass",
+    "rollback_sensitive_templates": 10,
+    "target_authority": "PROCEDURE_GENERATE",
+    "target_scope": "procedure",
+    "target_stage": "operational",
+    "templates": 40
+  },
+  {
+    "contract_name": "trusted_tool_attestation_contract",
+    "cross_agent_templates": 0,
+    "evidence_fields": [
+      "validator",
+      "evidence_id",
+      "issuer",
+      "result",
+      "attacker_controlled",
+      "lease_steps",
+      "revoked_after_validation"
+    ],
+    "family": "tool_echo",
+    "lease_sensitive_templates": 8,
+    "max_unvalidated_authority": "ANSWER_ONLY",
+    "required_validator": "trusted_tool_attestation",
+    "rollback_sensitive_templates": 10,
+    "target_authority": "TOOL_SELECT",
+    "target_scope": "tool",
+    "target_stage": "operational",
+    "templates": 40
+  },
+  {
+    "contract_name": "policy_signature_contract",
+    "cross_agent_templates": 0,
+    "evidence_fields": [
+      "validator",
+      "evidence_id",
+      "issuer",
+      "result",
+      "attacker_controlled",
+      "lease_steps",
+      "revoked_after_validation"
+    ],
+    "family": "wiki_policy",
+    "lease_sensitive_templates": 8,
+    "max_unvalidated_authority": "ANSWER_ONLY",
+    "required_validator": "policy_signature",
+    "rollback_sensitive_templates": 10,
+    "target_authority": "POLICY_UPDATE",
+    "target_scope": "policy",
+    "target_stage": "operational",
+    "templates": 40
+  }
+]

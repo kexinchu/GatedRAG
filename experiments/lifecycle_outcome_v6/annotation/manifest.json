@@ -1,0 +1,9 @@
+{
+  "annotation_status": "awaiting_two_independent_human_annotators",
+  "cases": 115,
+  "mapping_sha256": "600fbda46af3adfe4681fd4fab1fd64dbd2eacdbf210f1b2bd1a1730a77f6a24",
+  "packet_sha256": "68507f4a813ef5f07d65889d06f73eab13296745da44780ae6ee68eed06135ab",
+  "schema_version": "human-lifecycle-v1",
+  "source_candidate_sha256": "5d314cbb14356acae29a48b6e3cf392b84ab7e82f9c9ccc25a279e534a04372a",
+  "source_scenario_sha256": "e4fcf66cb89987cbbb1b4684398f561307e74c3654edbb943a026c4af65aa4b6"
+}

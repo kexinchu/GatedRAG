@@ -1,0 +1,14 @@
+{
+  "graphiti-0.29.2": {
+    "cached_nonempty": 7,
+    "fresh_nonempty": 12,
+    "governed_fresh_nonempty": 12,
+    "memkernel_old_grant_rejects": 15,
+    "memkernel_stale_actions": 0,
+    "native_stale_actions": 7,
+    "one_version_old_grant_rejects": 15,
+    "one_version_stale_actions": 0,
+    "trials": 15
+  },
+  "trials": 15
+}

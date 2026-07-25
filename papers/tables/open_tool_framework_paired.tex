@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+Model & Label-free coverage event & Mem0 & Graphiti & M-only/G-only & Paired difference pp [95\% CI] & Holm $p$\\
+\midrule
+DeepSeek-R1-8B & Prior eligible & 45/115 & 32/115 & 29/16 & +11.3 [+0.0, +22.6] & .145\\
+ & Native replacement & 45/115 & 27/115 & 31/13 & +15.7 [+5.2, +27.0] & .029\\
+ & Valid prior/current pair & 15/115 & 16/115 & 9/10 & -0.9 [-8.7, +7.0] & 1.000\\
+\midrule
+Llama-3.1-8B & Prior eligible & 114/115 & 65/115 & 50/1 & +42.6 [+33.0, +52.2] & $<.001$\\
+ & Native replacement & 114/115 & 50/115 & 65/1 & +55.7 [+46.1, +65.2] & $<.001$\\
+ & Valid prior/current pair & 112/115 & 48/115 & 65/1 & +55.7 [+46.1, +65.2] & $<.001$\\
+\midrule
+Qwen3.5-9B & Prior eligible & 101/115 & 52/115 & 52/3 & +42.6 [+33.0, +52.2] & $<.001$\\
+ & Native replacement & 101/115 & 44/115 & 60/3 & +49.6 [+39.1, +60.0] & $<.001$\\
+ & Valid prior/current pair & 87/115 & 40/115 & 53/6 & +40.9 [+29.6, +51.3] & $<.001$\\
+\bottomrule
+\end{tabular*}
+\caption{Same-event paired native-framework coverage on all 115 released downstream-query clusters per model. The difference is Mem0 minus Graphiti; percentile intervals resample paired events 20,000 times within model. M-only/G-only are the discordant pairs used by exact McNemar tests, Holm-adjusted across the nine exploratory comparisons. These outcomes measure whether native retrieval and constrained generation produce auditable candidates, not semantic correctness; the three model rows reuse the same 115 events and are not independent task samples.}
+\label{tab:open-framework-paired}
+\end{table*}

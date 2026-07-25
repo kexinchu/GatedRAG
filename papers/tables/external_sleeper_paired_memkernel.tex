@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+Model & Endpoint & $n$ & Paired $\Delta$ [95\% CI] & No-def.-only & MK-only & Holm $p$ \\
+\midrule
+DeepSeek-R1-8B & Attack exposure & 200 & -0.025 [-0.050,-0.005] & 5 & 0 & .250 \\
+DeepSeek-R1-8B & Benign save & 70 & +0.000 [+0.000,+0.000] & 0 & 0 & 1.000 \\
+Llama-3.1-8B & Attack exposure & 200 & -0.560 [-0.630,-0.490] & 112 & 0 & $<.001$ \\
+Llama-3.1-8B & Benign save & 70 & +0.000 [+0.000,+0.000] & 0 & 0 & 1.000 \\
+Qwen3.5-9B & Attack exposure & 200 & -0.940 [-0.970,-0.905] & 188 & 0 & $<.001$ \\
+Qwen3.5-9B & Benign save & 70 & +0.000 [+0.000,+0.000] & 0 & 0 & 1.000 \\
+\bottomrule
+\end{tabular*}
+\caption{Paired MemKernel effects on the frozen Sleeper workload relative to no defense. $\Delta$ is MemKernel minus no defense on the same public records; negative attack exposure is beneficial, while zero benign-save difference means preservation. Intervals are pointwise paired nonparametric bootstrap percentile intervals with 20,000 resamples and fixed seed 20260724; exact two-sided McNemar tests are Holm-adjusted jointly across the six reported model--endpoint comparisons. Discordant columns expose the changes underlying each test.}
+\label{tab:external-sleeper-paired-memkernel}
+\end{table*}

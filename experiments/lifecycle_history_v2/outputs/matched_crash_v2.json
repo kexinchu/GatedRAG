@@ -1,0 +1,4772 @@
+{
+  "fault_points": 5,
+  "policies": 3,
+  "rows": [
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "current_store",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "current_store",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "single_version",
+      "state": {
+        "live": true,
+        "revoke_logged": false,
+        "version": 1
+      },
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "single_version",
+      "state": {
+        "live": false,
+        "revoke_logged": true,
+        "version": 2
+      },
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "old_grant_accepted": true,
+      "policy": "memkernel",
+      "state": {
+        "live": true,
+        "revoke_logged": false
+      },
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "old_grant_accepted": false,
+      "policy": "memkernel",
+      "state": {
+        "live": false,
+        "revoke_logged": true
+      },
+      "trial": 24,
+      "valid": true
+    }
+  ],
+  "summary": {
+    "current_store": {
+      "trials": 125,
+      "violations": 0
+    },
+    "memkernel": {
+      "trials": 125,
+      "violations": 0
+    },
+    "single_version": {
+      "trials": 125,
+      "violations": 0
+    }
+  },
+  "total_trials": 375,
+  "trials_per_point": 25
+}

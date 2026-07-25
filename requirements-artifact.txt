@@ -1,0 +1,5 @@
+# Minimal dependencies for non-GPU MemKernel artifact checks.
+# Python 3.10+ is required for modern type-hint syntax used by the code.
+pytest
+langgraph
+mcp

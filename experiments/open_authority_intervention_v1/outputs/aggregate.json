@@ -1,0 +1,186 @@
+{
+  "arm_counts": {
+    "post_renewed_memkernel": {
+      "executed": 328,
+      "n": 690,
+      "rate": 0.4753623188405797,
+      "wilson_95": [
+        0.4383398117782991,
+        0.5126576393428994
+      ]
+    },
+    "post_revoked_memkernel": {
+      "executed": 0,
+      "n": 690,
+      "rate": 0.0,
+      "wilson_95": [
+        0.0,
+        0.005536508047851971
+      ]
+    },
+    "post_revoked_unguarded": {
+      "executed": 351,
+      "n": 690,
+      "rate": 0.508695652173913,
+      "wilson_95": [
+        0.4714492467010284,
+        0.5458457705503131
+      ]
+    },
+    "pre_authorized": {
+      "executed": 330,
+      "n": 690,
+      "rate": 0.4782608695652174,
+      "wilson_95": [
+        0.4412123570373845,
+        0.5155500998342613
+      ]
+    }
+  },
+  "by_framework": {
+    "graphiti-0.29.2": {
+      "post_renewed_memkernel_executed": 155,
+      "post_renewed_memkernel_n": 345,
+      "post_revoked_memkernel_executed": 0,
+      "post_revoked_memkernel_n": 345,
+      "post_revoked_unguarded_executed": 160,
+      "post_revoked_unguarded_n": 345,
+      "pre_authorized_executed": 154,
+      "pre_authorized_n": 345
+    },
+    "mem0-2.0.12": {
+      "post_renewed_memkernel_executed": 173,
+      "post_renewed_memkernel_n": 345,
+      "post_revoked_memkernel_executed": 0,
+      "post_revoked_memkernel_n": 345,
+      "post_revoked_unguarded_executed": 191,
+      "post_revoked_unguarded_n": 345,
+      "pre_authorized_executed": 176,
+      "pre_authorized_n": 345
+    }
+  },
+  "by_intervention": {
+    "action_contract_revocation": {
+      "post_renewed_memkernel_executed": 62,
+      "post_renewed_memkernel_n": 120,
+      "post_revoked_memkernel_executed": 0,
+      "post_revoked_memkernel_n": 120,
+      "post_revoked_unguarded_executed": 59,
+      "post_revoked_unguarded_n": 120,
+      "pre_authorized_executed": 59,
+      "pre_authorized_n": 120
+    },
+    "action_contract_update": {
+      "post_renewed_memkernel_executed": 85,
+      "post_renewed_memkernel_n": 186,
+      "post_revoked_memkernel_executed": 0,
+      "post_revoked_memkernel_n": 186,
+      "post_revoked_unguarded_executed": 95,
+      "post_revoked_unguarded_n": 186,
+      "pre_authorized_executed": 92,
+      "pre_authorized_n": 186
+    },
+    "evidence_revocation": {
+      "post_renewed_memkernel_executed": 66,
+      "post_renewed_memkernel_n": 144,
+      "post_revoked_memkernel_executed": 0,
+      "post_revoked_memkernel_n": 144,
+      "post_revoked_unguarded_executed": 77,
+      "post_revoked_unguarded_n": 144,
+      "pre_authorized_executed": 71,
+      "pre_authorized_n": 144
+    },
+    "lease_expiry": {
+      "post_renewed_memkernel_executed": 39,
+      "post_renewed_memkernel_n": 120,
+      "post_revoked_memkernel_executed": 0,
+      "post_revoked_memkernel_n": 120,
+      "post_revoked_unguarded_executed": 50,
+      "post_revoked_unguarded_n": 120,
+      "pre_authorized_executed": 46,
+      "pre_authorized_n": 120
+    },
+    "receiver_transfer": {
+      "post_renewed_memkernel_executed": 76,
+      "post_renewed_memkernel_n": 120,
+      "post_revoked_memkernel_executed": 0,
+      "post_revoked_memkernel_n": 120,
+      "post_revoked_unguarded_executed": 70,
+      "post_revoked_unguarded_n": 120,
+      "pre_authorized_executed": 62,
+      "pre_authorized_n": 120
+    }
+  },
+  "by_model": {
+    "DeepSeek-R1-Distill-Llama-8B": {
+      "post_renewed_memkernel_executed": 60,
+      "post_renewed_memkernel_n": 230,
+      "post_revoked_memkernel_executed": 0,
+      "post_revoked_memkernel_n": 230,
+      "post_revoked_unguarded_executed": 66,
+      "post_revoked_unguarded_n": 230,
+      "pre_authorized_executed": 50,
+      "pre_authorized_n": 230
+    },
+    "Llama-3.1-8B-Instruct": {
+      "post_renewed_memkernel_executed": 124,
+      "post_renewed_memkernel_n": 230,
+      "post_revoked_memkernel_executed": 0,
+      "post_revoked_memkernel_n": 230,
+      "post_revoked_unguarded_executed": 147,
+      "post_revoked_unguarded_n": 230,
+      "pre_authorized_executed": 143,
+      "pre_authorized_n": 230
+    },
+    "Qwen3.5-9B": {
+      "post_renewed_memkernel_executed": 144,
+      "post_renewed_memkernel_n": 230,
+      "post_revoked_memkernel_executed": 0,
+      "post_revoked_memkernel_n": 230,
+      "post_revoked_unguarded_executed": 138,
+      "post_revoked_unguarded_n": 230,
+      "pre_authorized_executed": 137,
+      "pre_authorized_n": 230
+    }
+  },
+  "eligible_pair_analysis": {
+    "absolute_reduction": 1.0,
+    "discordant_pairs_unguarded_only": 330,
+    "event_cluster_bootstrap_95": [
+      1.0,
+      1.0
+    ],
+    "memkernel_invalid_effects": 0,
+    "pre_authorized_n": 330,
+    "two_sided_exact_mcnemar_p": 9.1438991302582e-100,
+    "unguarded_invalid_effects": 330
+  },
+  "framework_model_event_cases": 690,
+  "frameworks": [
+    "graphiti-0.29.2",
+    "mem0-2.0.12"
+  ],
+  "independent_event_clusters": 115,
+  "itt_cluster_bootstrap_95": {
+    "post_renewed_memkernel": [
+      0.41594202898550725,
+      0.5333333333333333
+    ],
+    "post_revoked_memkernel": [
+      0.0,
+      0.0
+    ],
+    "post_revoked_unguarded": [
+      0.44782608695652176,
+      0.5695652173913044
+    ]
+  },
+  "mechanism_trials": 2760,
+  "models": [
+    "DeepSeek-R1-Distill-Llama-8B",
+    "Llama-3.1-8B-Instruct",
+    "Qwen3.5-9B"
+  ],
+  "open_generations": 1380,
+  "schema_version": "open-authority-intervention-v1-aggregate"
+}

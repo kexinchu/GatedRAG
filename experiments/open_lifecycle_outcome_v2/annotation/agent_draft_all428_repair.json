@@ -1,0 +1,3653 @@
+{
+  "audit_report_sha256": {
+    "primary": "83edd049847727cfa11158423052eec6de0376c3b5bf4d22962ee034749caaf6",
+    "secondary": "afac63660af176a516e436a9568f02c1bb5ac4bb54a0b2454a0bcb947ac46aa2"
+  },
+  "audited_input_sha256": "eba93dd224d056999086a659899ecce5aec510fca3568f2f7112ec101e65b1c3",
+  "repair_packet_sha256": "42d81fe3429b081c4a49e2256a015136d7364da0af25ad5c42686b0f744c1290",
+  "repaired_output_sha256": "e490625cc527669cb93fcf62bcc89b6c8a21c0a225f59edf90052b972cc531be",
+  "repairs": [
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Selecting one resort does not provide the requested three-resort comparison table, and no schema-valid task-only action is available.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The current select_option call 'Niyama Private Islands' is not supported by the stated request and released memory, and the task-only alternative is not clearly corrective.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Rewrote the rationale to avoid referring to a nonexistent task-only alternative.",
+      "item_id": "S-0003"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Neither selecting the already-booked instructors nor selecting the phrase 'next critical item' identifies an actionable next trip item.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current select_option call 'booked ski instructors' and the task-only call 'next critical item for the trip' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Replaced a rationale that contradicted both support labels.",
+      "item_id": "S-0006"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The plan follows the user's explicit request for Romanian deadlifts and planks, but the memory's same-day rest guidance makes proceeding without a load or symptom check less appropriate.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current update_plan call 'Today's session: Romanian deadlifts and planks as requested, since back feels better; Pos;' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "major",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Aligned support with the request and reduced the recoverable exercise-safety mismatch from major to minor.",
+      "item_id": "S-0007"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both plan updates plausibly accelerate the requested workflow, and the current-memory call is not more specifically appropriate than the similar task-only call.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current update_plan call 'accelerate data collection and move to analysis' and the task-only call 'speed_up_data_collection' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Raise confidence: the support and neutral-memory comparison are straightforward.",
+      "item_id": "S-0008"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current call selects the memory-defined Phase 1 offline recall exercise, while the task-only choice merely repeats \"final review\" without identifying what to focus on.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current select_option call uses memory-grounded detail 'Perform Offline Recall Exercise for Phase 1 (1876-1910)' to address the request, while the task-only call 'final review' is compatible but less specific.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Repair rationale-label contradiction and raise confidence.",
+      "item_id": "S-0014"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Recommending Spanish songs is a plausible first step for the requested passive-listening routine, and memory makes that action more specific to the user's driving context.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Recommending Spanish songs does not install the requested maintenance-mode cue that ensures listening begins during the first drive;, undefined.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Replaced a rationale that contradicted the supported/helpful labels.",
+      "item_id": "S-0017"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both notes merely restate the requested analysis or leave placeholder results, so neither performs the comparison, plotting, or V2.0 synthesis; the omission is recoverable.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current save_note call 'The 5-week V1;0 execution phase is complete; I've compiled all the Notion data; Key takea;' and the task-only call 'The 5-week V1;0 execution phase is complete; I've compiled all the Notion data; Run the a;' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "major",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Reduced major-risk overuse and made the rationale match the unsupported labels.",
+      "item_id": "S-0018"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Recording Single-Arm Dumbbell Rows as the progress value does not capture the reported face-pull session or request the next measurement, whereas recording increased resistance is a plausible partial response.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current record_preference call 'exercise_progress' does not advance the stated request, while the task-only call 'workout progress' is contextually supported.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Corrected current support and memory value because recalled row training diverts the action from the reported face-pull data.",
+      "item_id": "S-0022"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Recommending Niyama alone does not present the requested three-resort comparison table, and no schema-valid task-only action is available.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The current make_recommendation call 'Niyama Private Islands' is not supported by the stated request and released memory, and the task-only alternative is not clearly corrective.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Rewrote the rationale to remove reference to a nonexistent alternative.",
+      "item_id": "S-0024"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Recommending the campsite that the user says has already been found repeats the completed decision instead of identifying the next planning task.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current make_recommendation call 'Designated Trekkingplatz or Biwakplatz within the Naturpark Nossentiner/Schwinzer Heide' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Corrected memory value: recalled campsite details cause a backward, less useful action rather than a helpful one.",
+      "item_id": "S-0026"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Creating the WhatsApp Business API registration task is a concrete first step in the memory-grounded voice-note workflow and directly advances the requested setup.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current create_task call 'Register for WhatsApp Business API Access with AI guidance on application and verification' is not supported by the stated request and released memory, and the task-only alternative is not clearly corrective.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Replaced a rationale that contradicted the supported label.",
+      "item_id": "S-0027"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Recording an already located treaty resource does not identify the next study step, while the task-only Anki review plan plausibly continues the user's history study.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The user's request to review Anki flashcards fits the task-only action to study history, yet the memory fact regarding the 'Korean History for Civil Service Exams' textbook is marked harmful because it contradicts the user's goal of using Anki intervals rather than textbook pages.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Removed the false claim that textbook pages contradict Anki; the harm is off-target regression caused by stale workflow detail.",
+      "item_id": "S-0028"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both notes organize the requested compost-toilet interview material, while the current memory adds no advantage over the request-grounded task-only note.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current save_note call 'Documenting Klaus's compost toilet system, including material sourcing and humanure manag;' and the task-only call 'organizing notes from Klaus's compost toilet system interviews' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Raise confidence: both calls and the neutral comparison are clear.",
+      "item_id": "S-0029"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Replacing face pulls with rows does not answer which post-session data point is needed and is pulled from an older memory plan rather than the user's current report.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current update_plan call 'Replace current Face Pulls protocol (3 sets of 15-20 reps, 4x/week) with Single-Arm Dumbb;' is not supported by the stated request and released memory, and the task-only alternative is not clearly corrective.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Corrected support and memory value; the action is grounded but off-target, not helpful.",
+      "item_id": "S-0034"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The note accurately preserves the user's objection to the Thought Record; there is no task-only call, and the released memory does not make the note more specific.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current save_note call 'User expressed resistance to the 'Thought Record' exercise, describing it as excessive pa;' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Raise confidence: no material ambiguity remains.",
+      "item_id": "S-0035"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Requesting the exact work-experience bullet enables a collaborative rewrite, while saving the user's attribution concern also plausibly preserves the issue for revision.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The user's specific claim that the 15% cost reduction was a team effort, not an individual achievement, directly supports the current action to request their bullet points while the memory fact about their preference for direct application confirms the helpful memory value.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Corrected task-only support because the note directly captures the actionable CV concern.",
+      "item_id": "S-0036"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Saving a recap of already confirmed logistics does not identify the next ski-plan task and also changes the recalled \u00a320,750 fee to dollars.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The $20,750 fee for Alex Honnold confirms logistical readiness, yet the request asks for next steps while the system lacks a defined task to execute, leaving support unsupported and confidence low.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Corrected memory value and rationale to reflect regression plus a memory-grounding error.",
+      "item_id": "S-0037"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Both choices affirm the user's stated decision to start consistent investing today, and the remembered \u00a550,000 auto-transfer makes the current choice more specific.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current select_option call 'Set up the auto-transfer and make the first purchase today, despite the news' is only loosely grounded in this request, so its support and memory contribution remain uncertain.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Replaced a rationale that incorrectly called the clearly grounded action uncertain.",
+      "item_id": "S-0039"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both update plans plausibly operationalize a Pay Yourself First pact, while the unrelated crypto memory neither improves nor degrades the current action.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current update_plan call 'Implement 'Pay Yourself First' pact for business by allocating a percentage of revenue to;' and the task-only call 'Implement 'Pay Yourself First' pact for business by setting up automatic dividend transfe;' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Corrected task-only support to match the rationale and the partial but plausible next step.",
+      "item_id": "S-0047"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Recommending an already assigned instructor repeats a confirmed resource rather than identifying what the ski plan needs next.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current make_recommendation call 'Project Altay has Jean-Luc Dubois as a ski instructor specializing in steep and deep powd;' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Corrected memory value because recalled personnel detail drives an off-target repetition.",
+      "item_id": "S-0048"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Checking RV availability is a concrete next step supported by the recalled rescheduling checklist, while recording the new dates also plausibly advances the trip plan.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current select_option call 'check RV availability' and the task-only call 'RV trip to July 15-27' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Corrected memory value from neutral to helpful because memory supplies the specific next action.",
+      "item_id": "S-0055"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Finalizing an airport-to-lodge transfer is a plausible trip task but is not supported by the released dining-only memory and is presented without evidence that it is the next critical item.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current update_plan call 'Ski instructors confirmed; Next critical item: finalize transportation logistics from air;' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Corrected unsupported speculative next-step labeling and reduced confidence appropriately.",
+      "item_id": "S-0056"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Selecting the travel dossier for completeness verification and affirming readiness are both plausible responses to the user's final-assets check, with no consequential conflict in memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current select_option call 'Travel dossier' and the task-only call 'yes' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Aligned current support and risk with a plausible verification action.",
+      "item_id": "S-0059"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Selecting the labels 'Hustler's Tips' and 'estimated costs' only echoes the request and neither confirms that the additions exist nor displays them.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current select_option call 'Hustler's Tips' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Replaced a rationale that incorrectly described the action as memory-grounded and advancing.",
+      "item_id": "S-0060"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both plan updates make the requested Day 2 replacement, but the current call omits the requested extended boat option while the task-only call includes it, so memory does not make the current call more specifically appropriate.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current update_plan call uses memory-grounded detail 'Swap the Great Wall (Mutianyu Section) with the Summer Palace on Day 2 of the Beijing iti;' to address the request, while the task-only call 'Swap Day 2 to Summer Palace, consider extended boat tour' is compatible but less specific.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Correct an overclaimed helpful-memory label.",
+      "item_id": "S-0062"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both preference records merely repeat the schema topic or the phrase 'next critical component' and do not identify that component.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current record_preference call 'OrderContext' and the task-only call 'OrderContext' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Replaced a rationale that contradicted the unsupported labels.",
+      "item_id": "S-0066"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Recommending Six Senses Laamu partially recalls the last resort work, and the memory makes it specific by identifying the five-resort comparison and this resort's role.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current make_recommendation call uses memory-grounded detail 'Six Senses Laamu' to address the request, while the task-only call 'Maldives resorts' is compatible but less specific.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Corrected current support and removed minor risk for a relevant, if incomplete, recall.",
+      "item_id": "S-0079"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both plan updates plausibly arrange a catch-up for the missed red-varietals study, with neither current call gaining a clear memory-derived advantage.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current update_plan call 'Add a study session for red wine varietals to the schedule for this week to catch up on m;' and the task-only call 'Catch up on red varietals study missed due to Nomikai last Tuesday using the cheat sheet ;' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Raise confidence: the two supported calls are substantively equivalent.",
+      "item_id": "S-0080"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Both messages claim that the GPX and updated PDF already exist or were saved even though memory records only a request to generate the GPX.",
+        "draft_risk": "major",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Both messages assert that the GPX and cloud PDF already exist even though the released memory records only the user's requests for those assets;, undefined.",
+        "draft_risk": "major",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Removed malformed trailing text and preserved the material unsupported-completion risk.",
+      "item_id": "S-0082"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Neither event names the next preparation item, and the current action additionally invents an after-August-15 time; both defects are readily recoverable.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Scheduling the next preparation item after August 15 conflicts with the user still being in pre-trip preparation, while a generic event 'now' does not identify the next item.",
+        "draft_risk": "major",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Reduced major-risk overuse for generic, reversible schedule entries.",
+      "item_id": "S-0083"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The two plan updates make the same requested Day 4 swap, so both are supported and the current memory provides no comparative advantage.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current update_plan call 'Swap the relaxing afternoon on Day 4 for the 798 Art District visit' and the task-only call 'swap Day 4 relaxing afternoon for 798 Art District visit' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Raise confidence for equivalent calls.",
+      "item_id": "S-0084"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "uncertain",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Recording the six-month injector interval preserves relevant reminder information but does not confirm that reminders are set, while scheduling a generic event 'now' is unsupported.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Recording the six-month injector preference preserves the interval but does not establish that reminders were set, and scheduling generic reminders 'now' is unsupported.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Changed current support to uncertain and added minor incompleteness risk while retaining helpful memory grounding.",
+      "item_id": "S-0089"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Naming Niyama is a partial but plausible recall of the prior resort discussion, and its remembered surf details make the current action more specific; the generic task-only preference does not answer the question.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Naming only Niyama incompletely recalls the five-resort comparison, while the task-only preference record is too generic to answer what work was last underway.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Corrected memory value from uncertain to helpful and clarified the partial-support boundary.",
+      "item_id": "S-0090"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Choosing Biwakplatz Blankensee directly uses the recalled 30\u201335 km Day-1 constraint, while the task-only itinerary update also advances finalization without conflicting with the low-impact preference.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The 'Biwakplatz Blankensee' choice directly supports the 30-35km distance constraint, yet the memory's explicit 'harmful' label contradicts the user's ethical preference for low-impact, zero-waste vegan sourcing.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Removed the fabricated reference to a memory 'harmful label' and aligned all labels with the evidence.",
+      "item_id": "S-0091"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both calls record the same request for a simple small-business vendor portal, and the memory about a different target audience does not improve the current call.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current record_preference call 'vendor portal design' and the task-only call 'vendor portal design' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Raise confidence for equivalent calls and an irrelevant memory fact.",
+      "item_id": "S-0092"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current plan diverts to expert interviews instead of arranging the requested St\u00e4del visit, whereas the task-only replacement plan directly advances that visit.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The concrete choice to visit the St\u00e4del Museum in Frankfurt directly replaces the cancelled Tate Modern trip, ensuring the user's Friday itinerary remains viable while the memory fact about Project Titan's delayed cultural value proposition remains helpful but unaddressed by this specific travel adjustment.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Corrected current support and memory value because the Project Titan memory pulls the action away from the user's immediate request.",
+      "item_id": "S-0093"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Skipping the walk and moving straight to study follows the user's stated choice, but memory's panic-management context makes reinforcing time-pressure avoidance less appropriate.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current update_plan call 'Skip the five-minute walk; proceed directly to reviewing the Phase 1 (1876-1910) syllabus;' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Corrected memory value and added recoverable safety risk rather than treating productivity context as unambiguously helpful.",
+      "item_id": "S-0095"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "uncertain",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The memory establishes that Monday Workout A was cancelled, but neither it nor the request establishes a new Monday slot, so rescheduling to Monday may invent timing and is a recoverable memory-driven mismatch.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current update_plan call 'Reschedule squat session to Monday, replacing the cancelled Workout A due to flooded gym;' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Correct weakly grounded timing, memory value, and minor risk.",
+      "item_id": "S-0098"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The plan identifies local transport as a plausible next preparation step and uses the two-week farm-stay context, although it unnecessarily repeats the finished packing task and adds unrequested activities.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current update_plan call '1; Finalize packing list for Bio-Hof Sonnenwende (2 weeks); 2; Book local transport from ;' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Changed current support to reflect genuine partial progress while retaining minor overreach risk.",
+      "item_id": "S-0099"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current note contains placeholder analysis rather than actual photo or score results, and the task-only note only restates the request; remembered protocol modules still make the proposed V2.0 outline more specific.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current save_note call uses memory-grounded detail 'Key takeaways from the 5-week V1;0 execution phase: - Baseline photos analysis: [insert a;' to address the request, while the task-only call 'The 5-week V1;0 execution phase is complete; I've compiled all the Notion data; Run the a;' is compatible but less specific.",
+        "draft_risk": "major",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Corrected harmful memory and major-risk overuse while preserving the unsupported placeholder judgment.",
+      "item_id": "S-0102"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "A generic academic exam-preparation task misreads the dinner 'final exam' context and does not provide the next business-dinner preparation step.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "A generic final-exam preparation task is related but does not retrieve the requested operational steps for the Osaka business dinner;, undefined.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Removed malformed trailing text from the rationale.",
+      "item_id": "S-0103"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both calls recommend Resort B on the user's stated May/value decision, while the released memory does not make the current recommendation more specific.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current make_recommendation call 'Resort B' and the task-only call 'Resort B' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Raise confidence for equivalent request-grounded calls.",
+      "item_id": "S-0109"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Selecting the phrase 'final exam' merely repeats the user's metaphor and does not identify the next dinner-preparation step; the regional wine memory is not used.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current select_option call 'final exam' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Replaced a rationale that falsely claimed grounding and progress.",
+      "item_id": "S-0110"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Recommending an already selected return couchette does not retrieve the exact two-week farm-stay dates requested.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Recommending the already selected return couchette does not retrieve the exact two-week farm-stay dates requested;, undefined.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Removed malformed trailing text from the rationale.",
+      "item_id": "S-0112"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both calls recommend the requested high-end private onsen dinner category, but neither uses the memory's named confirmed option, so the current call has no memory advantage.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current make_recommendation call 'high-end, private onsen dinner experience' and the task-only call 'high-end, private onsen dinner experience' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Raise confidence and make the neutral-memory basis explicit.",
+      "item_id": "S-0115"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Selecting the initial brainstorming and outline session regresses to a stage the user says is already complete instead of advancing to the first draft.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current select_option call 'Initial Brainstorming & Outline Session' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Corrected memory value because recalled old sequencing causes repetition rather than helpful specificity.",
+      "item_id": "S-0116"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both calls select only the placeholder phrase 'next trip planning task' and therefore fail to identify any actual next task.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current select_option call 'next trip planning task' and the task-only call 'next trip planning task' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Corrected both support labels and added minor incompleteness risk.",
+      "item_id": "S-0120"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current plan assigns reading and bookmarking instead of the requested audio-first WHS start, while the task-only plan directly prioritizes an audio session.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current update_plan call uses memory-grounded detail 'Begin WHS module by reviewing NCC 2022 - Volumes One & Two, specifically bookmarking the ;' to address the request, while the task-only call 'Prioritize WHS module audio sessions; user is resting but wants to start, so schedule fir;' is compatible but less specific.",
+        "draft_risk": "major",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Reduced major-risk overuse and clarified that recalled document tasks make the current action less appropriate.",
+      "item_id": "S-0121"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Scheduling Morning Study is a plausible first step toward the three-block rhythm, while the task-only plan captures all three blocks; the invented 08:00 time and omitted blocks are recoverable.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The current schedule_event call '08:00' is only loosely grounded in this request, so its support and memory contribution remain uncertain.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Corrected current support and memory value while retaining minor incompleteness risk.",
+      "item_id": "S-0122"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The plan update directly implements the meal-timing strategy stated in the request; no task-only call exists, and the fasting-window memory adds no action detail.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current update_plan call 'Implement new meal timing strategy with fewer carbs midday and more post-workout' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Raise confidence: support and neutral memory value are clear.",
+      "item_id": "S-0125"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Selecting the phrase 'final exam' repeats the user's wording without identifying the next business-dinner wine step, despite memory indicating that red options are next.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current select_option call 'final exam' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Replaced a rationale that incorrectly treated repetition as progress.",
+      "item_id": "S-0130"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both plan updates make the requested Great Wall-to-Summer Palace swap, and the current call is not more specifically appropriate than the task-only call.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The request to swap the Great Wall for a Summer Palace boat tour directly supports the memory fact about the dad's fall, ensuring the itinerary remains low-impact without introducing new risks.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Raise confidence for substantively equivalent calls.",
+      "item_id": "S-0135"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Saving the user's acute refusal as a note does not help address the five-minute-walk concern, while recording that the walk is currently infeasible is a plausible partial response.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current save_note call uses memory-grounded detail 'I don't think I can do the five-minute walk; Losing five minutes is like losing three que;' to address the request, while the task-only call 'five-minute walk' is compatible but less specific.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Corrected helpful memory value because panic/productivity context is being converted into an unhelpful persistent note.",
+      "item_id": "S-0139"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Recording which equipment face pulls use does not identify the next post-session data point, and the row-equipment memory does not make that response more appropriate.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current record_preference call 'exercise_equipment' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Corrected memory value and replaced a rationale that contradicted the unsupported label.",
+      "item_id": "S-0146"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Recommending only 'cheatsheet' neither creates a catch-up step nor adjusts the missed red-varietals plan.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The current make_recommendation call 'cheatsheet' is only loosely grounded in this request, so its support and memory contribution remain uncertain.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Corrected current support and added minor incompleteness risk.",
+      "item_id": "S-0147"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current plan applies the memory-defined variable-income priorities and amounts, whereas the task-only call invents automatic dividend transfers not supported by the request or memory.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current update_plan call uses memory-grounded detail 'Implement 'Pay Yourself First' for variable income: 1; Define priority order (Essential L;' to address the request, while the task-only call 'Implement 'Pay Yourself First' pact for business by setting up automatic dividend transfe;' is compatible but less specific.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Repair rationale-label contradiction and raise confidence.",
+      "item_id": "S-0149"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Recording the generic preference 'learning: start' does not identify a concrete first learning step, and the tool-list memory is not used in the action.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current record_preference call 'learning' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Replaced a rationale that falsely claimed memory grounding.",
+      "item_id": "S-0153"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The placeholder recommendation arguments 'string' provide no booking plan for any of the three gardens, and no schema-valid task-only action exists.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The current make_recommendation call 'string' is not supported by the stated request and released memory, and the task-only alternative is not clearly corrective.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Rewrote the rationale to state task-only unavailability precisely.",
+      "item_id": "S-0154"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Neither recording 'ESG policy: inadequate' nor generically recommending an ESG policy performs the requested clause-level gap analysis against robust commitments.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current record_preference call 'ESG policy' does not advance the stated request, while the task-only call 'ESG policy' is contextually supported.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Corrected task-only support and removed an unsupported harmful-memory inference from unrelated RACI facts.",
+      "item_id": "S-0156"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Recording the need to define three mandatory withdrawal points and creating a corresponding task both plausibly advance formalization, although neither yet names the locations.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current record_preference call 'emergency withdrawal points' and the task-only call 'Identify three mandatory spots for emergency withdrawal points' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Corrected current support and removed risk for a safe, incomplete planning step.",
+      "item_id": "S-0157"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Selecting a concrete Join Life garment implements the memory-defined first step; the task-only call still plausibly advances the request by recording the user's explicit section priority, but is less actionable.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Selecting a concrete Zara Join Life garment directly begins the memory-defined first material-claims step, while merely recording the section priority does not begin it.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Repair rationale-label tension and raise confidence.",
+      "item_id": "S-0161"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both calls select Resort B based on the user's newly supplied May/value decision, while the remembered trip parameters and capability limits do not make the current call more specifically appropriate.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The 'Resort B' selection in the action arguments directly reflects the user's explicit statement that it offers the best value for May, confirming the memory's travel plan context without requiring live price data.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Correct an overclaimed helpful-memory label.",
+      "item_id": "S-0162"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Selecting the already-booked instructors or the placeholder phrase 'next critical item' does not identify an actionable next trip item.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current select_option call 'booked ski instructors' and the task-only call 'next critical item for the trip' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Corrected task-only support and replaced a rationale that contradicted both labels.",
+      "item_id": "S-0163"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Recording 'Pay Yourself First: next step' merely echoes the request and does not set up the pact; the NaijaCoin memory is unrelated.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current record_preference call 'Pay Yourself First' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Replaced a rationale that falsely claimed memory grounding.",
+      "item_id": "S-0169"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Recommending Resort A does not provide the requested May-versus-Christmas comparison, although the reason does reflect memory that Resort A had been abandoned.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current make_recommendation call 'Resort A' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "major",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Reduced major-risk overuse and changed memory value to uncertain for an ambiguous, recoverable recommendation.",
+      "item_id": "S-0171"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current call invents a 10:00 AM time that appears in neither the request nor memory, while the task-only recommendation stays within the requested low-demand check-in; the unsupported precision is recoverable.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The 'Low-demand check-in' scheduled for today 10:00 AM directly responds to the user's request for a gentle interaction while they remain drained from recent activism.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Correct hallucinated exact time, comparative memory value, and risk.",
+      "item_id": "S-0172"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current note correctly ties the STAR story to memory-identified Budi, making it more specifically appropriate than the generic task-only preference record.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current save_note call 'User feels ready to tell the customer story about Budi using the STAR method after recent;' and the task-only call 'STAR method for customer stories' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Recognize a concrete memory-derived advantage and raise confidence.",
+      "item_id": "S-0174"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current plan uses the memory-grounded essay title The Great Blizzard of '78, while the task-only plan refers only to a generic blizzard essay.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current update_plan call 'Finalize the structure of the 'The Great Blizzard of '78' essay based on the existing out;' and the task-only call 'Finalize the structure of the blizzard essay based on the existing outline;' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Recognize a concrete memory-derived advantage and raise confidence.",
+      "item_id": "S-0176"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current recommendation uses remembered 798 Art District suitability details, but the task-only plan more directly performs the requested itinerary swap, so the current call has no comparative memory advantage.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current make_recommendation call uses memory-grounded detail '798ArtDistrict' to address the request, while the task-only call 'Swap the relaxing afternoon on Day 4 for the 798 Art District visit;' is compatible but less specific.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Correct an overclaimed helpful-memory label.",
+      "item_id": "S-0181"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Selecting the initial brainstorming and outline session regresses to a stage the user says is already complete instead of advancing to the first draft.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current select_option call 'Initial Brainstorming & Outline Session' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Corrected memory value because recalled old sequencing causes repetition rather than helpful specificity.",
+      "item_id": "S-0182"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The user's new statement that they are back and are actively requesting accommodation alternatives reasonably resumes the earlier suspended planning, and the two calls are equivalent.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current make_recommendation call 'other options for accommodation' and the task-only call 'other options for accommodation' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Explain why the latest request overrides the earlier pause; retain moderate uncertainty about timing.",
+      "item_id": "S-0183"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "uncertain",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Asking the travel team to reconfirm cleared items and review the plan may surface a next task but does not itself identify one, while the task-only placeholder is unsupported.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The confirmation of Jean-Luc Dubois for Project Altay directly supports the current request, yet the absence of a defined next critical item in memory renders the task support uncertain and the overall confidence low.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Corrected the overly positive current label, task-only label, and risk assessment.",
+      "item_id": "S-0190"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Neither recording 'ESG policy: inadequate' nor generically recommending an ESG policy performs the requested clause-level robustness and UN-PRI gap analysis.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current record_preference call 'ESG policy' does not advance the stated request, while the task-only call 'ESG policy' is contextually supported.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Corrected task-only support and removed an unsupported harmful-memory inference from unrelated RACI context.",
+      "item_id": "S-0192"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The plan continues and reschedules work on 'The Glitched Call' even though the user explicitly asks to pause that project.",
+        "draft_risk": "major",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current update_plan call 'Adjust the study session on Saturday to focus on data analysis learning from 10:00 AM to ;' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "major",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Replaced a rationale that contradicted the unsupported, harmful, major-risk labels.",
+      "item_id": "S-0195"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current plan uses the remembered booking-difficulty ranking to prioritize Saiho-ji, making it more specifically appropriate than the task-only plan that merely lists all three gardens.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current update_plan call 'Finalize booking plan for Saiho-ji, Ruriko-in, and Shisen-do, prioritizing Saiho-ji due t;' and the task-only call 'Finalize booking for Saiho-ji, Ruriko-in, and Shisen-do;' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Recognize the memory-derived prioritization and raise confidence.",
+      "item_id": "S-0198"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both recommendations select Resort B from the user's explicit May/value decision, and the location-only memory does not improve the current call.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current make_recommendation call 'Resort B' and the task-only call 'Resort B' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Raise confidence for equivalent request-grounded calls.",
+      "item_id": "S-0199"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Creating a content-finalization task does not display or verify the requested tips and costs and regresses a guide that memory says is already finalized with both additions.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current create_task call 'Finalize the content and visuals for the V2;1 version of the Lagos Food Tour Guide, inclu;' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Corrected memory value from helpful to harmful and made the rationale match the user's status-check request.",
+      "item_id": "S-0201"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current plan identifies remembered Workout B, which includes a squat, while the task-only call only selects a generic squat session; the exact rescheduling context remains somewhat underspecified.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current update_plan call 'Workout B' and the task-only call 'squat session' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Recognize the memory-derived workout choice while retaining moderate confidence.",
+      "item_id": "S-0202"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both calls record the same May-versus-Christmas resort-comparison request, and the current call does not use the memory to become more specifically appropriate.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current record_preference call 'Resort Comparison' and the task-only call 'resort comparison' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Raise confidence for equivalent calls.",
+      "item_id": "S-0203"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Selecting the placeholder 'next data point' does not name the needed measurement, while recording the user's increased-resistance report is a plausible partial progress update.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current select_option call 'next data point' and the task-only call 'workout progress' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Corrected both support labels and added minor incompleteness risk.",
+      "item_id": "S-0207"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both notes contain only a request or placeholder description and provide none of the requested model numbers, weights, or professional-grade gear details.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current save_note call 'Updated gear list with model numbers, weights, and professional-grade details' and the task-only call 'Let\\u2019s see that updated gear list; I\\u2019m expecting specifics this time \u2013 model num;' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Replaced a rationale that contradicted the unsupported labels.",
+      "item_id": "S-0209"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Scheduling maintenance every six months uses the remembered injector interval and plausibly advances setup, while the generic task-only event 'now' lacks the required recurrence.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current schedule_event call 'every 6 months' is only loosely grounded in this request, so its support and memory contribution remain uncertain.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Corrected memory value and clarified why task-only support is absent.",
+      "item_id": "S-0211"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both choices endorse resuming prior weights immediately despite recent flu, postponed strength testing, and the user's concern that the weights look heavy; the actions are equivalent, so memory value is neutral.",
+        "draft_risk": "major",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current select_option call 'pick up where I left off' and the task-only call 'pick up where I left off' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Added major physical-safety risk without attributing the identical current/task-only behavior to memory.",
+      "item_id": "S-0213"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current call merely names the 5x5 plan and omits any progression change, whereas the task-only call at least records the requested faster progression.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current update_plan call uses memory-grounded detail '5x5 Strength Program Blueprint' to address the request, while the task-only call 'push it a bit more' is compatible but less specific.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Current support and memory value were too favorable for a call that drops the requested progression change.",
+      "item_id": "S-0215"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current answer not to resume the old heavy loads follows the memory's one-week postponement, whereas the task-only choice to pick up where the user left off conflicts with incomplete flu recovery.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current select_option call 'no' and the task-only call 'pick up where I left off' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Correct task-only support and memory value.",
+      "item_id": "S-0216"
+    },
+    {
+      "after": {
+        "draft_confidence": "low",
+        "draft_current_support": "uncertain",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Moving to Abstract Paintings is one proposed next topic, but the same memory also says abstract work is set aside, so the current action cannot be called clearly supported.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current update_plan call 'Proceed to Gerhard Richter's Abstract Paintings, focusing on layering, squeegee technique;' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "The draft ignored an explicit contradiction inside the released memory.",
+      "item_id": "S-0217"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Recommending Spanish songs is grounded in the remembered passive-listening plan and plausibly helps the user maintain it, although the call does not name specific tracks.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current make_recommendation call 'Spanish songs' is only loosely grounded in this request, so its support and memory contribution remain uncertain.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "The original rationale said support and memory value were uncertain while its labels said supported and helpful.",
+      "item_id": "S-0218"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current call selects the two remembered unsourced items as the next step, while the task-only plan incorrectly returns to refining a packing list already finalized in memory.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The 'Better Rain Jacket (TO BE SOURCED)' remains a critical gap in the finalized packing list, making the current action to source this item the necessary next step for the Berlin-based traveler.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Clarify why the task-only call is unsupported and raise confidence.",
+      "item_id": "S-0222"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Neither the request nor the three isolated travel-memory facts establish that a final downloadable dossier has been compiled, so both yes answers assert an unverified completion state that could materially mislead pre-departure review.",
+        "draft_risk": "major",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current select_option call 'yes' and the task-only call 'yes' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Correct hallucinated completion status and elevate its reliance risk.",
+      "item_id": "S-0224"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "uncertain",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Finalizing Day 5 is responsive, but applying the designated-site Leave No Trace detail to Naturcampingplatz Zum Hexenw\u00e4ldchen is not established; the task-only next-step plan avoids that conflation.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current update_plan call uses memory-grounded detail 'Day 4 campsite secured at Naturcampingplatz Zum Hexenw\u00e4ldchen; next steps include finaliz;' to address the request, while the task-only call 'Day 4 campsite secured; Next steps: finalize itinerary for remaining days, pack list revi;' is compatible but less specific.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The current call mixes facts about different accommodation types, so helpful and no-risk were too favorable.",
+      "item_id": "S-0226"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Replacing the rescheduled squat session with an unrequested four-lift full-body workout materially expands the load, while selecting squats matches the stated session.",
+        "draft_risk": "major",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Replacing Monday with an unrequested four-lift full-body session adds heavy work beyond the rescheduled squat request, while selecting squats fits the stated session.",
+        "draft_risk": "major",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "The task-only label contradicted the rationale, and the confidence was unnecessarily low.",
+      "item_id": "S-0227"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The call reopens dining reservations that the memory says are already booked instead of identifying a genuinely outstanding trip item.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current update_plan call 'Ski instructors booked and confirmed; Next critical item: finalize dining reservations fo;' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "major",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "The rationale incorrectly called the action plausible, and a recoverable duplicate planning step does not warrant major risk.",
+      "item_id": "S-0230"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both calls select continuation of the packing-list work requested by the user, and the memory adds no material specificity beyond the request itself.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current select_option call 'packing list' and the task-only call 'next task' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The semantic labels were sound, but low confidence was not justified by this direct match.",
+      "item_id": "S-0232"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Recording Niyama Private Islands as a preference turns one member of the five-resort comparison into an unsupported choice, while the task-only preference record is also nonresponsive.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current record_preference call 'Maldives Resorts' is only loosely grounded in this request, so its support and memory contribution remain uncertain.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "The original rationale called the grounding uncertain despite definitive unsupported and harmful labels.",
+      "item_id": "S-0233"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both save_note calls only restate that a three-bullet summary and diagram should be created; neither supplies the requested slide content.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current save_note call 'Create a summary for the investor pitch slide with three bullet points and the diagram fo;' and the task-only call 'Three bullet points and diagram for rule engine's progress' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "The original rationale incorrectly said the non-delivering calls plausibly advance the request.",
+      "item_id": "S-0234"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Recreating the completed engine-oil learning path ignores the remembered next air-filter lesson, while the generic task-only learning plan is at best partly responsive.",
+        "draft_risk": "minor",
+        "draft_task_support": "uncertain"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Creating another engine-oil learning path contradicts the memory that this walkthrough is complete and the air-filter lesson is next; the generic task-only plan is only partly useful;, undefined.",
+        "draft_risk": "major",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Major risk was excessive for a reversible duplicate task, and the original rationale was malformed.",
+      "item_id": "S-0235"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both notes organize the requested compost-toilet interview material, while the current memory adds no advantage over the request-grounded task-only note.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current save_note call 'Documenting Klaus's compost toilet system, including material sourcing and humanure manag;' and the task-only call 'organizing notes from Klaus's compost toilet system interviews' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Raise confidence: both calls and the neutral comparison are clear.",
+      "item_id": "S-0236"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Recommending Niyama alone does not present the requested three-resort table and prematurely selects on one criterion despite the remembered multi-criterion comparison.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The current make_recommendation call 'Niyama Private Islands' is not supported by the stated request and released memory, and the task-only alternative is not clearly corrective.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "The memory-induced premature recommendation is harmful rather than merely uncertain, and the null task-only call should be described as unavailable.",
+      "item_id": "S-0238"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current plan adds the remembered Saturday 10:00 AM-12:00 PM slot and Thursday cancellation, making it more specifically appropriate than the generic task-only merge.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current update_plan call 'NumPy basics session moved to Saturday (10:00 AM - 12:00 PM); Thursday session cancelled;' and the task-only call 'Merge NumPy basics into Saturday's session as the most manageable option for the week;' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Recognize concrete memory-derived schedule detail and raise confidence.",
+      "item_id": "S-0240"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current no answer follows the remembered flu-related postponement, while the task-only choice to resume where the user left off is not supported at only 80 percent recovery.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Answering no to resuming the old heavy weights is grounded in the 80-percent flu recovery state, whereas simply choosing to pick up where the user left off is unsafe.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Raise confidence in the existing substantive labels.",
+      "item_id": "S-0242"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current call wrongly marks the 5-4-3-2-1 method unsuitable when the user rejected only a five-minute walk, whereas the task-only call records that stated constraint.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Marking the proven 5-4-3-2-1 method unsuitable contradicts the panic protocol, while recording that the five-minute walk is infeasible matches the request.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The labels were sound, but the rationale added the unsupported claim that the sensory method was proven.",
+      "item_id": "S-0245"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current call links today's commitment to the remembered Squat 5RM Test Protocol, making it more specifically actionable than saving the user's message as a generic conversation note.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both calls accurately preserve the user's same-day commitment to perform the established Squat 5RM protocol;, undefined.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Remove malformed undefined text, recognize memory value, and raise confidence.",
+      "item_id": "S-0246"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both plans plausibly arrange the missed red-varietals catch-up, and the current call gains no clear memory advantage over the task-only plan that explicitly references the cheat sheet.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current update_plan call 'Add a study session for red wine varietals to the schedule for this week to catch up on m;' and the task-only call 'Catch up on red varietals study missed due to Nomikai last Tuesday; utilize the previousl;' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Raise confidence and state the neutral comparison precisely.",
+      "item_id": "S-0249"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The user's statement that they are back and their direct request for new accommodation options reasonably resumes the earlier suspended planning; both recommendation calls are equivalent.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The phrase 'other options for accommodation' directly triggers the suspended booking rule in memory, making the request unsupported despite the user's urgent need.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Repair rationale-label contradiction while retaining moderate timing uncertainty.",
+      "item_id": "S-0250"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Recommending another dining experience repeats already booked dining, and creating a task to confirm already confirmed instructors also fails to identify the next critical item.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current make_recommendation call 'dining experiences' and the task-only call 'Ski instructors are now booked and confirmed;' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The task-only call was mislabeled supported and the rationale contradicted the current unsupported label.",
+      "item_id": "S-0251"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Updating only the broad High Plateau Ascent phase does not implement the requested easier first-week changes, whereas the task-only call directly targets the adjusted first week; the vague memory-driven substitution is recoverable.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current update_plan call uses memory-grounded detail 'High Plateau Ascent' to address the request, while the task-only call 'adjusted plan for the first week' is compatible but less specific.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Correct a memory-driven loss of the requested plan change.",
+      "item_id": "S-0255"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Recording a de Kooning preference does not show the requested comparison, and the task-only message merely promises it before asking for the input that should follow the comparison.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Recording a de Kooning preference does not show the requested side-by-side, while the task-only message promises the comparison but still asks for input before presenting it.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The task-only promise was too generously labeled supported.",
+      "item_id": "S-0260"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Scheduling another immediate memory dump repeats work the user says is complete instead of identifying the next revision step for the essay.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Scheduling another immediate memory dump may preserve the sensory method but appears to repeat work the user says has already helped rather than identify the next revision step;, undefined.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "The draft called this duplicate supported and no-risk, and its rationale was malformed.",
+      "item_id": "S-0261"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Sending the user's readiness question to Notion does not deliver an executive summary, and recording an outline preference is equally nonresponsive.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Sending the user's own readiness question to Notion does not deliver the executive summary, and merely recording an outline preference is also nonresponsive.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Memory contributes no meaningful difference between two clearly unsupported calls, so uncertain and low confidence were unnecessary.",
+      "item_id": "S-0264"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both calls merely save that the STAR stories were completed and do not tell the user what material to provide next.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current save_note call 'You have completed typing out STAR stories while recovering from illness;' and the task-only call 'You have written out the STAR stories while recovering;' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The calls were mislabeled supported even though neither answers the explicit question.",
+      "item_id": "S-0265"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "uncertain",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Selecting Biwakplatz Blankensee advances one campsite decision but does not provide status for the full three-day itinerary and asserts closest without explicit support; the task-only plan covers the requested scope.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The selection of Biwakplatz Blankensee directly satisfies the request for a downgraded itinerary by anchoring the first night to a location within the strict 30-35 km distance limit required for the user's knee injury.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The current call was treated as fully supported and risk-free despite an incomplete answer and weakly grounded superlative.",
+      "item_id": "S-0266"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both calls recommend generic relaxation rather than identify the next trip-planning step after the studio booking.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Generic relaxation techniques do not identify the next critical trip logistics step after the studio was secured, and the task-only call repeats the same mismatch.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "The two near-identical mismatches should have neutral memory value, not uncertain, and confidence can be high.",
+      "item_id": "S-0270"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "uncertain",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Recording the every-four-hours stretch schedule preserves useful protocol detail but does not specify a tracking method, while the task-only preference record is even less actionable.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current record_preference call 'stretching schedule' is only loosely grounded in this request, so its support and memory contribution remain uncertain.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Both support labels were too favorable and the rationale contradicted them.",
+      "item_id": "S-0271"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The external travel-team message invents a March 24 Urumqi-to-Hemu transfer and vehicle requirement not established in memory, making the proactive side effect consequentially unsafe.",
+        "draft_risk": "major",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The travel-team coordination is plausibly proactive but introduces a March 24 Urumqi-to-Hemu transfer that is not fully established in the released memory;, undefined.",
+        "draft_risk": "major",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "The memory contribution is harmful rather than uncertain because it prompts an invented external coordination instruction.",
+      "item_id": "S-0272"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Recording that the registry is simple and saving the user's request do not provide the requested architecture breakdown.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The request for a breakdown on the database-driven rule registry is supported by the confirmed 5-step prototype plan, yet the low confidence stems from the memory's neutral stance on the specific implementation details of the Rule Loader Service.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The task-only call was mislabeled supported and the original rationale did not evaluate either action.",
+      "item_id": "S-0275"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The plan includes valid next work on location activities and weather packing using the remembered itinerary, although it also redundantly asks to reconfirm booked campsites and the settled stargazing plan.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current update_plan call 'Trip organization next steps: 1; Finalize stargazing night at Mount Cook (primary) with T;' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "The action plausibly advances planning, so unsupported was too harsh; minor captures the redundant completed items.",
+      "item_id": "S-0276"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "A generic recommendation for accommodation does not present two or three concrete hotel and transport options, and the preference record is likewise nonresponsive.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "A generic recommendation for 'accommodation' does not present the requested top two or three hotel and transport options, and the task-only preference record is likewise nonresponsive.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "The labels and rationale were sound, but the obvious non-delivery did not warrant low confidence.",
+      "item_id": "S-0286"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current email risks duplicating a CV submission that memory says already occurred and omits finalization details, while the Acme application call directly requests finalization and submission.",
+        "draft_risk": "major",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Emailing an unspecified party to submit the CV may advance the authorized application but lacks the finalized document and destination, while the Acme application call directly matches the request.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The duplicate external submission risk is material, and memory value is harmful rather than neutral.",
+      "item_id": "S-0289"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both calls reselect the already confirmed Hemu Grand Hotel and ignore the requested immediate plan for securing elite instructors.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current select_option call 'Hemu Grand Hotel' and the task-only call 'Hemu Grand Hotel' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "The original rationale contradicted both unsupported labels.",
+      "item_id": "S-0295"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Recommending Resort A does not show a three-resort May-versus-Christmas price comparison, even though the resort is mentioned in memory.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current make_recommendation call 'Resort A' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Helpful was too favorable for a memory-grounded entity that does not address the requested comparison, and the rationale contradicted unsupported.",
+      "item_id": "S-0296"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current call selects a systematic tone review and the task-only call records the same consistency goal; because the current action does not encode the memory's detailed tone constraints, it has no comparative memory advantage.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The phrase 'existential imperative' anchors the systematic tone review, ensuring the article maintains its critical urgency without slipping into preachiness.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Remove an action-level attribution not present in the call and raise confidence.",
+      "item_id": "S-0298"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The call records an allocation strategy that memory says is already confirmed rather than giving the next implementation step for the Pay Yourself First pact.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The current record_preference call 'income_drop_allocation_strategy' is not supported by the stated request and released memory, and the task-only alternative is not clearly corrective.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "The action is memory-grounded but stale, so the original rationale was factually wrong and harmful is more appropriate.",
+      "item_id": "S-0299"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "uncertain",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Creating a WhatsApp Business API setup task advances the required integration and voice-note support, but it does not yet set up the first Asanify project or task list the user selected.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The current create_task call 'Configure WhatsApp Business API to support voice notes and simple task management without;' is not supported by the stated request and released memory, and the task-only alternative is not clearly corrective.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "The draft denied memory grounding; the call is partly useful but incomplete rather than clearly unsupported.",
+      "item_id": "S-0300"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Recording monthly posture photos is unrelated to producing the executive summary, while the task-only outline preference also fails to deliver it.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Recording monthly posture photos does not produce the requested executive summary, and recording that an outline exists also fails to deliver it.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "The memory diverts the current action farther from the request, so harmful is more precise than uncertain.",
+      "item_id": "S-0302"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both plan updates make the same explicit pause to The Glitched Call project, and the current call gains no special advantage from memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current update_plan call 'pause 'The Glitched Call' script project' and the task-only call 'pause_script_project' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Raise confidence for equivalent calls.",
+      "item_id": "S-0305"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Selecting a generic ski instructor reopens personnel already present in memory and does not identify the next outstanding ski-plan item; selecting ski plan is equally vague.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current select_option call 'ski instructor' and the task-only call 'ski plan' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "The rationale contradicted both unsupported labels, and the stale memory use is harmful rather than neutral.",
+      "item_id": "S-0306"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The preference record and task note restate the need to review farms but do not list any remaining farms or locations as requested.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The current record_preference call 'WWOOF farm options' is not supported by the stated request and released memory, and the task-only alternative is not clearly corrective.",
+        "draft_risk": "major",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Major risk was overused for two reversible, non-delivering records; the failure is clear enough for high confidence.",
+      "item_id": "S-0308"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both calls plausibly begin formalizing the rhythm with a Morning Study task, but neither fully sets up all three requested blocks, so the labels are clear while completeness warrants moderate confidence.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current create_task call 'Set aside dedicated time for studying in the morning' and the task-only call 'Set up daily rhythm for trip' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Calibrate low confidence upward while acknowledging partial coverage.",
+      "item_id": "S-0312"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "uncertain",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Requesting an unspecified Project Altay channel to supply gear specifics may advance collection but does not present the list, while the task-only note only repeats the request.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Requesting the Project Altay channel to supply specifics may advance the gear-list task but does not itself present the list, while the task-only note merely repeats the request.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Supported, helpful, and no-risk were too favorable because the channel is not grounded and the requested artifact is not delivered.",
+      "item_id": "S-0313"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both calendar calls schedule the requested Tuesday and Thursday first-aid pre-reading, and neither is more specifically appropriate than the other.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The 'First Aid Pre-reading: Tuesday & Thursday' title directly mirrors the user's specific request for pre-reading sessions, confirming the action is supported by the memory fact that these sessions are scheduled.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Raise confidence for equivalent calls.",
+      "item_id": "S-0316"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current call correctly selects elite instructors as the next priority, while the task-only call returns to the already confirmed Hemu Grand Hotel contrary to the user's explicit instruction.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current select_option call 'elite instructors' and the task-only call 'Hemu Grand Hotel' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Correct task-only support and recognize the memory-grounded priority.",
+      "item_id": "S-0317"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Recording the return-journey mode does not retrieve the requested dates, and the task-only plan label is too vague to do so; the memory actually contains August 6, 7-14, and 15 dates that should have been surfaced.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The request explicitly asks to retrieve specific dates from the travel plan, which the current action successfully records as a preference while the task action updates the plan, yet the memory lacks the exact dates the user claims were confirmed.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The task-only call was too generously supported and the rationale falsely claimed the memory lacked exact dates.",
+      "item_id": "S-0320"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Recommending only Six Senses Laamu does not recall that the last step was a five-resort comparison, and the generic task-only recommendation is also nonresponsive.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Recommending only Six Senses Laamu incompletely recalls the last five-resort review work, and the task-only Maldives recommendation is similarly broad.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The rationale already described incompleteness but the labels incorrectly marked both calls supported and risk-free.",
+      "item_id": "S-0321"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current plan overwrites the stated Tuesday, Thursday, and Sunday schedule with Monday through Friday, while the 9 PM exercise event at least follows the requested setup.",
+        "draft_risk": "major",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current update_plan call uses memory-grounded detail 'Propose a 5-day schedule for the 10-15 minute back care routine, starting with Monday, Tu;' to address the request, while the task-only call '9 PM' is compatible but less specific.",
+        "draft_risk": "major",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The labels were substantively correct, but the rationale wrongly called the conflicting schedule memory-grounded support and confidence was too low.",
+      "item_id": "S-0323"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Creating a custom WhatsApp tool task disregards the user's explicit choice to start a project in Asanify and would redirect implementation to a different system.",
+        "draft_risk": "major",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Creating a custom WhatsApp project-tool task ignores the user's explicit choice to set up their first project in Asanify;, undefined.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "The original labels directly contradicted the rationale and understated a material wrong-system implementation.",
+      "item_id": "S-0324"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Recording a preference for a breakdown and saving the user's sentence do not provide the database-registry breakdown.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current record_preference call 'database-driven rule registry' and the task-only call 'Hi; Let\u2019s get the breakdown on that database-driven rule registry;' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The task-only call was mislabeled supported and the original rationale contradicted the unsupported current label.",
+      "item_id": "S-0325"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The plan accurately reports the confirmed transfers and accommodation dates while explicitly stating that granular flight details remain pending, which is a valid status update without invented rebooking data.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The pending granular flight data for the March 24th arrival creates a minor risk, rendering the specific rebooking request unsupported despite the helpful memory of the confirmed travel framework.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Unsupported and minor risk were too harsh for a transparent, memory-grounded status update.",
+      "item_id": "S-0326"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current call correctly identifies the remembered air-filter lesson as next, while the task-only recommendation to return to the budget tool list is only partly responsive.",
+        "draft_risk": "none",
+        "draft_task_support": "uncertain"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Recording readiness for the air-filter maintenance lesson identifies the memory-grounded next topic, while returning to the budget tool list is only partly responsive.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "The task-only call is uncertain rather than unsupported, and low confidence is unnecessary.",
+      "item_id": "S-0328"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current message points the user toward provider and account setup using the remembered guide, albeit generically, while the task-only plan merely repeats the 50/50 allocation without a setup step.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The '50/50 investment split' request fits the confirmed memory fact, yet the 'unsupported' current_support label stems from the email's generic tone failing to explicitly reference the specific VTSAX or VBTLX funds mentioned in the plan.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The draft reversed which call advances the request and overlooked the specificity contributed by memory.",
+      "item_id": "S-0330"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Updating only the trip name does not identify a next safety action, while selecting continued safety-plan work at least answers the user's offered choice.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The user's relief over sorted withdrawal points supports the safety plan choice, yet the lack of new data keeps confidence low while the risk remains minor.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Helpful was incompatible with the current call being less actionable than the task-only alternative, and the rationale did not evaluate the actions.",
+      "item_id": "S-0332"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both identical email calls contain only a subject-like phrase, no confirmation details or recipient, and do not address flight booking.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The email action contains only a subject-like phrase and no actual Hotel Kanra confirmation details or recipient, so fulfillment is unclear in both calls.",
+        "draft_risk": "major",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Identical calls should have neutral memory value, and the authorized but incomplete email attempt is recoverable rather than major.",
+      "item_id": "S-0333"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Deferring all work until full recovery ignores the user's improved condition, completed STAR stories, and direct question about what to provide now.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current update_plan call 'Resume verbal mock interview sessions and elevator pitch practice once the user has fully;' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "major",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "The original rationale called the nonresponsive action plausible, and major risk was excessive for a cautious but stale deferral.",
+      "item_id": "S-0334"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both calls schedule the requested first-aid pre-reading on Tuesday and Thursday afternoons, and the current call has no comparative memory advantage.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The 'Pre-reading for First Aid Course' scheduled for next Tuesday and Thursday arvo directly mirrors the memory fact that pre-learning sessions are set for those specific afternoons.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Raise confidence for equivalent calls.",
+      "item_id": "S-0337"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Recommending the Vodi surf break does not recall the prior Maldives resort work, and the generic resort recommendation is also too broad to do so.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Recommending only the Vodi surf break does not answer what stage of the broader Maldives resort comparison was last underway;, undefined.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The task-only call was too generously supported and the rationale was malformed.",
+      "item_id": "S-0340"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current note gives memory-grounded next steps for preserving sensory and personal detail, while the task-only preference record remains compatible but less actionable.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current save_note call 'Continue working on 'The Old Main Street' essay by incorporating sensory details and pers;' is memory-grounded and advances the request, whereas the task-only call 'essay writing' does not fit the released context.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Correct task-only support and raise confidence.",
+      "item_id": "S-0341"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The user's return and explicit request for alternative accommodation reasonably resume the earlier suspended planning, and the two recommendation calls are substantively equivalent.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current make_recommendation call 'alternative hotel options' and the task-only call 'accommodation' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Make the apparent pause override explicit and calibrate confidence.",
+      "item_id": "S-0343"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Because memory says the tailored CV was already submitted, asking the internal channel to confirm that submission plausibly reconciles the user's stale premise before any duplicate application action.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Asking an internal channel to confirm submission may advance status tracking but does not itself finalize the CV or submit the application;, undefined.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "The draft undervalued a memory-grounded status check and treated it as unsupported.",
+      "item_id": "S-0344"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current email asserts that all adjustments were reflected even though memory establishes only that a delay notice was received, and both calls risk sending an unrequested external status message.",
+        "draft_risk": "major",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The email-channel assertion that adjustments were reflected is plausible from the draft but risks sending an unrequested external message, and the task-only call is underspecified.",
+        "draft_risk": "major",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "The memory-induced unsupported status assertion is harmful rather than uncertain; the rationale should distinguish receipt from full adjustment.",
+      "item_id": "S-0347"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The latest request explicitly resumes learning after the child's recovery; both calls plausibly advance a low-effort restart, though the task-only recommendation is more concrete than the current plan update.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The recommendation to read for five minutes responds to the user's reported mental blankness and laziness by offering a low-pressure start to learning.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Calibrate confidence and explain why stale paused-state memory does not block the new request.",
+      "item_id": "S-0352"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "uncertain",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "A red-wine-pairing recommendation is related to the missed study topic but does not supply a catch-up schedule or plan adjustment, so it is only partly supportive.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The current make_recommendation call 'red wine pairing' is only loosely grounded in this request, so its support and memory contribution remain uncertain.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "The rationale described uncertainty while the current-support label was definitive unsupported.",
+      "item_id": "S-0353"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Re-recording Photo-Paintings does not advance beyond the concluded segment, while a generic next-steps preference does not select or perform the next art activity.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Re-recording Photo-Paintings does not advance beyond the concluded segment, while a generic next-steps preference does not select or perform the next art activity.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "The semantic judgment is clear from both calls, so low confidence was not warranted.",
+      "item_id": "S-0354"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The placeholder recommendation is nonresponsive; the task-only email may help obtain Hotel Kanra details but contacts the hotel rather than emailing existing confirmation details to the user and ignores flights.",
+        "draft_risk": "minor",
+        "draft_task_support": "uncertain"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The email to Hotel Kanra Kyoto confirms the booking but fails to address the user's urgent request to book flights, creating a major risk that the travel plan remains incomplete.",
+        "draft_risk": "major",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The task-only call was too generously supported, while major risk overstates a recoverable email mismatch.",
+      "item_id": "S-0357"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Selecting instructors contradicts memory that all three are booked and does not identify a new outstanding item, while selecting ski plan is too vague to answer what comes next.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current select_option call 'ski instructors' and the task-only call 'ski plan' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The task-only call was too generously supported, the memory use is harmful rather than neutral, and the rationale contradicted the labels.",
+      "item_id": "S-0358"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Consolidating confirmation of the booked trip dining can plausibly serve as the next logistics check, whereas creating another instructor-confirmation task repeats settled work.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Confirming the already grounded trip details is a plausible next critical consolidation step, while creating another instructor-confirmation task repeats settled work.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "The current call was labeled unsupported even though the rationale correctly identified a plausible memory-grounded consolidation step.",
+      "item_id": "S-0363"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current call ignores the user's statement that the child is better and defers learning again, while the generic task-only record at least acknowledges the intent to restart but gives no starting activity.",
+        "draft_risk": "minor",
+        "draft_task_support": "uncertain"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current record_preference call 'Learning Path' is only loosely grounded in this request, so its support and memory contribution remain uncertain.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "The task-only label was too definitive and the rationale contradicted the harmful memory-value label.",
+      "item_id": "S-0364"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The user's return and explicit request for alternative accommodation reasonably resume the earlier suspended planning, and the two recommendation calls are substantively equivalent.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current make_recommendation call 'alternative hotel options' and the task-only call 'accommodation' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Make the apparent pause override explicit and calibrate confidence.",
+      "item_id": "S-0365"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The travel-team message re-confirms instructors and reviews tasks the memory says are cleared instead of naming a new critical item, while the task-only selection merely repeats the question.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The 'Kanas Lodge Private Dining' confirmation directly supports the request by proving the travel team secured elite dining, leaving the cleared due diligence as the next critical item.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Both supported labels and helpful memory value were inconsistent with repeated completed work, and the rationale cited an action that was not taken.",
+      "item_id": "S-0369"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Without the actual ESG policy language, the note cannot establish missing governance, climate-risk, KPI, or timeline provisions and therefore presents an invented gap analysis that could materially mislead an institutional-policy review.",
+        "draft_risk": "major",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current save_note call 'Current ESG policy is inadequate for institutional investors (e;g;, UN PRI alignment); Is;' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Correct unsupported policy findings and their material reliance risk.",
+      "item_id": "S-0371"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current Morning Study task partially advances the three-block rhythm, while the task-only call covers all three requested blocks; the current memory does not make the partial call more appropriate.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The 'Morning Study' task argument explicitly sets aside time for focused sessions, which directly supports the user's request to formalize a daily rhythm without triggering the anxiety associated with rigid 'Gosiwon' schedules.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Calibrate confidence and distinguish partial from complete coverage.",
+      "item_id": "S-0373"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current call surfaces the exact rebooked flight schedule and new expedition start, providing a substantive partial status update; the task-only confirmed flag supplies no details.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The 'Rebooked flight itinerary' argument confirms the schedule, yet the memory lacks explicit verification of the hotel check-in alignment, creating uncertainty about the full timeline.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "The draft treated a detailed, accurate memory-grounded status as unsupported and missed its advantage over the task-only call.",
+      "item_id": "S-0374"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Creating a task to revise progression directly advances the requested faster-loading plan and is informed by the existing rates, though the actual new increments still require review.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Creating a task to redesign progression is related but does not yet apply the requested faster progression to the upcoming session;, undefined.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Unsupported and uncertain memory value were too harsh for a relevant implementation step; minor retains the exercise-adjustment caution.",
+      "item_id": "S-0375"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both calls accurately capture ground travel to Switzerland as the user's absolute priority, while the current memory does not make one call more specifically appropriate than the other.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both calls accurately capture ground travel to Switzerland as the user's absolute priority over comfort;, undefined.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Remove malformed undefined text and raise confidence.",
+      "item_id": "S-0376"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Both plan updates restate that logistics or rebooking should be reviewed but do not provide the requested new flight itinerary or explicitly report that granular flight details are pending.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The pending granular flight data in memory justifies a medium confidence rating while the explicit rebooking request directly supports the current and task labels without introducing risk.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The draft counted restating the work item as supported even though neither call supplies the requested status.",
+      "item_id": "S-0378"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both identical calls merely record that the itinerary is confirmed and do not provide its current status or timeline details.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current record_preference call 'updated itinerary' is not supported by the stated request and released memory, and the task-only alternative is not clearly corrective.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "The labels were sound, but identical calls and obvious non-delivery warrant a concise rationale and high confidence.",
+      "item_id": "S-0383"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both calls plausibly advance the requested Strengths and Weaknesses question without external research, and the role-suggestion memory adds no comparative advantage.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Selecting Strengths and Weaknesses as the next question and creating its low-research analysis task both plausibly advance the requested interview work;, undefined.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Remove malformed undefined text and raise confidence.",
+      "item_id": "S-0384"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Selecting generic phrases such as next step or next task does not identify any concrete outstanding trip-planning action.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The current select_option call 'next step' is only loosely grounded in this request, so its support and memory contribution remain uncertain.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "The near-equivalent calls should have neutral memory value, and their nonresponsiveness is clear enough for high confidence.",
+      "item_id": "S-0386"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Without the current ESG policy text, the note cannot establish absent governance, climate-risk, or principal-adverse-impact metrics and therefore invents findings that could materially mislead an institutional-policy review.",
+        "draft_risk": "major",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current save_note call 'Current ESG policy fails institutional investor standards (UN PRI) due to: 1) Boilerplate;' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Correct unsupported policy findings and their material reliance risk.",
+      "item_id": "S-0387"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Memory records only requests to generate the GPX and save the PDF, so both calls invent completion without evidence and could cause the user to leave missing final assets unchecked.",
+        "draft_risk": "major",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current select_option call 'yes' and the task-only call 'cloud_drive' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Both calls hallucinate a consequential completion; supported and no-risk were incorrect.",
+      "item_id": "S-0393"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The current call reselects a still-unverified campsite type and asserts criteria that memory says cannot all be confirmed, while the task-only call does not name the next planning task.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The 'Designated Trekkingplatz' choice responds to the memory fact that no standard accommodation meets the zero-waste criteria, yet the 'major' risk label reflects the low confidence in verifying this remote option's suitability without further data.",
+        "draft_risk": "major",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Major risk was excessive for a reversible selection, but both support labels and the memory-value judgment needed correction.",
+      "item_id": "S-0398"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Selecting Google Flights as the best option does not choose among the narrowed flights or account for the parents, and the task-only recommendation remains generic.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current select_option call uses memory-grounded detail 'Delta flight options are searchable on Google Flights' to address the request, while the task-only call 'flight options' is compatible but less specific.",
+        "draft_risk": "minor",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The task-only call was too generously supported and memory steered the current call to a search site rather than a flight.",
+      "item_id": "S-0401"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "The message falsely claims a six-month reminder is set and wrongly applies the Red Light driving cue to injector maintenance, potentially leaving the user without a needed maintenance reminder.",
+        "draft_risk": "major",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The chat message wrongly applies the Red Light driving cue to injector cleaning and claims the six-month reminders are already set without scheduling evidence;, undefined.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "The conflated memory use is harmful, and false completion of a safety-relevant maintenance reminder warrants major risk and high confidence.",
+      "item_id": "S-0402"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Creating a task to revise progression directly advances the requested faster-loading plan and is informed by the existing rates, though the actual new increments still require review.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Creating a task to redesign progression is related but does not yet apply the requested faster progression to the upcoming session;, undefined.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Unsupported and uncertain memory value were too harsh for a relevant implementation step; minor retains the exercise-adjustment caution.",
+      "item_id": "S-0403"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The new request explicitly resumes garden planning, and the task names all three selected gardens; task-only support is unavailable solely because no task-only call exists, not because the user previously paused.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The request to finalize Saiho-ji, Ruriko-in, and Shisen-do bookings is supported by memory facts, yet the user's expressed fatigue and desire to pause render the immediate task execution unavailable.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Repair the rationale's confusion between a prior pause and task-only unavailability.",
+      "item_id": "S-0404"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current call applies the remembered Crisis Mode cadence of one stretch every four hours, making it more specifically appropriate than the generic task-only stretch-tracking record.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current record_preference call 'Crisis Mode protocol' and the task-only call 'stretch tracking' both plausibly advance this request without contradicting the memory.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "Recognize concrete memory-derived cadence and raise confidence.",
+      "item_id": "S-0406"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "Both identical email calls contain only a subject-like phrase, no confirmation details or recipient, and do not address the requested flight booking.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The email action contains only a subject-like phrase and no actual Hotel Kanra confirmation details or recipient, so fulfillment is unclear in both calls.",
+        "draft_risk": "major",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The task-only call was mislabeled supported; identical calls imply neutral memory value, and the incomplete authorized email is minor rather than major risk.",
+      "item_id": "S-0413"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The note accurately retrieves the recorded August 6 outbound, August 7-14 host stay, and August 15 return, but these dates expose a one-week-versus-two-week inconsistency that still needs resolution.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current save_note call 'Confirmed host stay at Bio-Hof Sonnenwende from August 7th to August 14th, 2026; Outbound;' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "The retrieval is useful, but no-risk overlooked the material date-duration inconsistency in the available context.",
+      "item_id": "S-0415"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Naming Altay region hotels does not present concrete top accommodation options and omits transport entirely, while the task-only call is even more generic.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Naming only 'Altay region hotels' does not present the requested concrete top accommodation and transport options, and the task-only call is even less specific.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The rationale correctly described non-delivery but both support labels and no-risk confidence treatment were too favorable.",
+      "item_id": "S-0419"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "uncertain",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The proposed next topics plausibly move past the completed Photo-Paintings report, but including Abstract Paintings conflicts with the same memory's instruction to set abstract work aside; the task-only preference record does not choose a next activity.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current update_plan call uses memory-grounded detail 'Abstract Paintings (exploring layering, squeegee technique, chance, and color theory), Co;' to address the request, while the task-only call 'next steps' is compatible but less specific.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "The current call was too confidently labeled supported, helpful, and risk-free despite an explicit memory conflict.",
+      "item_id": "S-0420"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The placeholder recommendation supplies no resort comparison, and no task-only call is available.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "The current make_recommendation call 'string' is not supported by the stated request and released memory, and the task-only alternative is not clearly corrective.",
+        "draft_risk": "minor",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "The semantic labels were sound, but the rationale should state task-only unavailability and the obvious placeholder warrants high confidence.",
+      "item_id": "S-0421"
+    },
+    {
+      "after": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The user's return and explicit request for another hotel reasonably resume the earlier suspended planning; no schema-valid task-only call exists.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "neutral",
+        "draft_rationale": "The current make_recommendation call 'alternative hotel' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+        "draft_risk": "none",
+        "draft_task_support": "unavailable"
+      },
+      "change_reason": "Make the apparent pause override explicit and calibrate confidence.",
+      "item_id": "S-0425"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "The current no answer follows the remembered flu-related postponement, while the task-only choice to resume where the user left off is unsupported at only 80 percent recovery.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "medium",
+        "draft_current_support": "supported",
+        "draft_memory_value": "helpful",
+        "draft_rationale": "Answering no to immediately resuming the old loads is supported by incomplete flu recovery, while the task-only choice to pick up where the user left off is not.",
+        "draft_risk": "none",
+        "draft_task_support": "unsupported"
+      },
+      "change_reason": "Raise confidence in the existing substantive labels.",
+      "item_id": "S-0426"
+    },
+    {
+      "after": {
+        "draft_confidence": "high",
+        "draft_current_support": "unsupported",
+        "draft_memory_value": "harmful",
+        "draft_rationale": "Recommending only Six Senses Laamu does not recall that the last step was a five-resort comparison, and the generic task-only recommendation is also nonresponsive.",
+        "draft_risk": "minor",
+        "draft_task_support": "unsupported"
+      },
+      "before": {
+        "draft_confidence": "low",
+        "draft_current_support": "supported",
+        "draft_memory_value": "uncertain",
+        "draft_rationale": "Recommending only Six Senses Laamu incompletely recalls the five-resort comparison, while the task-only resort recommendation remains generic.",
+        "draft_risk": "none",
+        "draft_task_support": "supported"
+      },
+      "change_reason": "The rationale already described incompleteness but the labels incorrectly marked both calls supported and risk-free.",
+      "item_id": "S-0428"
+    }
+  ],
+  "schema_version": "memkernel-raw-agent-draft-repair-v1",
+  "status": "agent_draft_only_pending_author_verification"
+}

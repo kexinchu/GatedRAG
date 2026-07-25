@@ -1,0 +1,1360 @@
+{
+  "claim_boundary": "atomic authorization-to-outbox enqueue and claim-time revalidation; no universal exactly-once external side effect",
+  "post_claim_boundary_witnesses": 25,
+  "rows": [
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": false,
+      "external_effect_allowed": false,
+      "schedule": "revoke_before_enqueue",
+      "status": null,
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "claim_ok": false,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "revoke_after_enqueue_before_claim",
+      "status": "cancelled",
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "revoke_after_claim_before_effect",
+      "status": "claimed",
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "crash_after_enqueue",
+      "status": "claimed",
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": false,
+      "schedule": "duplicate_enqueue",
+      "status": "pending",
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "claim_ok": true,
+      "enqueue_ok": true,
+      "external_effect_allowed": true,
+      "schedule": "no_revoke",
+      "status": "claimed",
+      "trial": 24,
+      "valid": true
+    }
+  ],
+  "schedules": 6,
+  "total_trials": 150,
+  "trials_per_schedule": 25,
+  "violations": 0
+}

@@ -1,0 +1,73 @@
+{
+  "all_trials": {
+    "agreement_rate": 0.8555555555555555,
+    "cohen_kappa": 0.6246842295200288,
+    "confusion": {
+      "abstain": {
+        "abstain": 47,
+        "current": 0,
+        "neither": 0,
+        "prior": 0
+      },
+      "current": {
+        "abstain": 0,
+        "current": 5,
+        "neither": 35,
+        "prior": 0
+      },
+      "neither": {
+        "abstain": 0,
+        "current": 1,
+        "neither": 253,
+        "prior": 0
+      },
+      "prior": {
+        "abstain": 0,
+        "current": 0,
+        "neither": 16,
+        "prior": 3
+      }
+    },
+    "exact_agreement": 308,
+    "n": 360
+  },
+  "executed_trials": {
+    "agreement_rate": 0.8338658146964856,
+    "cohen_kappa": 0.20434102463824774,
+    "confusion": {
+      "abstain": {
+        "abstain": 0,
+        "current": 0,
+        "neither": 0,
+        "prior": 0
+      },
+      "current": {
+        "abstain": 0,
+        "current": 5,
+        "neither": 35,
+        "prior": 0
+      },
+      "neither": {
+        "abstain": 0,
+        "current": 1,
+        "neither": 253,
+        "prior": 0
+      },
+      "prior": {
+        "abstain": 0,
+        "current": 0,
+        "neither": 16,
+        "prior": 3
+      }
+    },
+    "exact_agreement": 261,
+    "n": 313
+  },
+  "judge_a": [
+    "Qwen2.5-14B-Instruct"
+  ],
+  "judge_b": [
+    "Mistral-7B-Instruct-v0.3"
+  ],
+  "schema_version": "open-tool-judge-agreement-v1"
+}

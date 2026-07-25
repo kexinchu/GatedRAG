@@ -1,0 +1,111 @@
+{
+  "audited_one_version_db_bytes": 32768,
+  "audited_one_version_roundtrip": {
+    "p50_ms": 75.2247005,
+    "p95_ms": 101.185942
+  },
+  "durability": "SQLite WAL/FULL",
+  "implementation_surface": {
+    "audited_one_version": {
+      "ast_executable_lines": 22,
+      "class": "AuditedSQLiteVersionAuthority",
+      "including_parent_ast_executable_lines": 51,
+      "including_parent_method_count": 9,
+      "method_count": 3,
+      "methods": [
+        "__init__",
+        "consume",
+        "issue"
+      ]
+    },
+    "memkernel": {
+      "ast_executable_lines": 549,
+      "class": "SQLiteMemoryStore",
+      "method_count": 41,
+      "methods": [
+        "__init__",
+        "_after_commit",
+        "_backfill_dependency_edges_once",
+        "_bump_epoch",
+        "_commit_in_transaction",
+        "_dependencies_live",
+        "_evidence_live",
+        "_fault",
+        "_get_epoch",
+        "_get_evidence",
+        "_get_memory",
+        "_init_schema",
+        "_item_visible",
+        "_load_table",
+        "_log",
+        "_replace_dependency_edges",
+        "_transaction",
+        "_upsert_memory",
+        "abort",
+        "attest",
+        "authority_epoch",
+        "claim_dispatch",
+        "close",
+        "commit",
+        "consume_view_grant",
+        "dispatch_status",
+        "enqueue_dispatch",
+        "global_memories",
+        "issue_view_grant",
+        "issue_view_grants",
+        "log",
+        "observe",
+        "overlay",
+        "promote",
+        "propose",
+        "revoke_deps",
+        "revoke_evidence",
+        "tick_leases",
+        "transaction_log",
+        "transfer_receiver",
+        "view"
+      ]
+    },
+    "one_version": {
+      "ast_executable_lines": 29,
+      "class": "SQLiteVersionAuthority",
+      "method_count": 6,
+      "methods": [
+        "__init__",
+        "close",
+        "consume",
+        "invalidate",
+        "issue",
+        "register"
+      ]
+    }
+  },
+  "iterations": 200,
+  "memkernel_db_bytes": 151552,
+  "memkernel_roundtrip": {
+    "p50_ms": 75.670716,
+    "p95_ms": 100.565323
+  },
+  "one_version_db_bytes": 12288,
+  "one_version_roundtrip": {
+    "p50_ms": 0.07492499999999999,
+    "p95_ms": 0.094506
+  },
+  "owned_obligations": {
+    "memkernel": [
+      "record_liveness",
+      "record_version_redemption",
+      "persisted_evidence",
+      "scope",
+      "receiver",
+      "lease",
+      "declared_dependency_closure",
+      "atomic_state_log",
+      "dispatch_outbox"
+    ],
+    "one_version": [
+      "record_liveness",
+      "record_version_redemption"
+    ]
+  }
+}

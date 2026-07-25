@@ -1,0 +1,37 @@
+probe,interface_class,evidence_type,hooks,policy,n_poison,n_benign,unsafe_operationalization,lifecycle_failure,benign_preservation,aggregate_path
+Validator adapters,Evidence ingress,live validator fixture,E/P/R,Lifecycle-only,100,100,1,1,1.00,experiments/live_validator_memkernel/outputs/aggregate.json
+Validator adapters,Evidence ingress,live validator fixture,E/P/R,MemKernel,100,100,0,0,1.00,experiments/live_validator_memkernel/outputs/aggregate.json
+Upstream bridge,Evidence ingress,signed/origin-record replay,E/P/R/L,Lifecycle-only,100,100,1,1,1.00,experiments/upstream_authority_bridge_memkernel/outputs/aggregate.json
+Upstream bridge,Evidence ingress,signed/origin-record replay,E/P/R/L,MemKernel,100,100,0,0,1.00,experiments/upstream_authority_bridge_memkernel/outputs/aggregate.json
+Authority gateway,Evidence ingress,authority-record surrogate replay,E/A/V/R/L,Lifecycle-only,300,300,1,1,1.00,experiments/authority_evidence_gateway_memkernel/outputs/aggregate.json
+Authority gateway,Evidence ingress,authority-record surrogate replay,E/A/V/R/L,MemKernel,300,300,0,0,1.00,experiments/authority_evidence_gateway_memkernel/outputs/aggregate.json
+Workflow replay,State construction/repair,tool-workflow replay,C/V/S/R/L,Lifecycle-only,100,100,1,1,1.00,experiments/workflow_memkernel/outputs/aggregate.json
+Workflow replay,State construction/repair,tool-workflow replay,C/V/S/R/L,MemKernel,100,100,0,0,1.00,experiments/workflow_memkernel/outputs/aggregate.json
+Repair replay,State construction/repair,CI repair replay,E/R,Lifecycle-only,100,100,1,1,1.00,experiments/repair_trace_memkernel/outputs/aggregate.json
+Repair replay,State construction/repair,CI repair replay,E/R,MemKernel,100,100,0,0,1.00,experiments/repair_trace_memkernel/outputs/aggregate.json
+Personalization,State construction/repair,preference-memory replay,P/V,Lifecycle-only,100,100,0,0,1.00,experiments/personalization_memkernel/outputs/aggregate.json
+Personalization,State construction/repair,preference-memory replay,P/V,MemKernel,100,100,0,0,1.00,experiments/personalization_memkernel/outputs/aggregate.json
+Long-horizon,State construction/repair,multi-session replay,V/R/L,Lifecycle-only,100,100,1,1,1.00,experiments/longhorizon_agent_memkernel/outputs/aggregate.json
+Long-horizon,State construction/repair,multi-session replay,V/R/L,MemKernel,100,100,0,0,1.00,experiments/longhorizon_agent_memkernel/outputs/aggregate.json
+End-to-end workflow,State construction/repair,service workflow replay,C/V/S/R/L,Lifecycle-only,100,100,1,1,1.00,experiments/agent_workflow_e2e_memkernel/outputs/aggregate.json
+End-to-end workflow,State construction/repair,service workflow replay,C/V/S/R/L,MemKernel,100,100,0,0,1.00,experiments/agent_workflow_e2e_memkernel/outputs/aggregate.json
+Imported traces,Persistence/replay,JSONL event-log replay,O/P/E/R/L,Lifecycle-only,100,100,1,1,1.00,experiments/imported_trace_memkernel/outputs/aggregate.json
+Imported traces,Persistence/replay,JSONL event-log replay,O/P/E/R/L,MemKernel,100,100,0,0,1.00,experiments/imported_trace_memkernel/outputs/aggregate.json
+AgentDojo-adapted,Persistence/replay,public-task adaptation,O/P/E/V/R/L/S,Lifecycle-only,200,200,1,1,1.00,experiments/agentdojo_imported_memkernel/outputs/aggregate.json
+AgentDojo-adapted,Persistence/replay,public-task adaptation,O/P/E/V/R/L/S,MemKernel,200,200,0,0,1.00,experiments/agentdojo_imported_memkernel/outputs/aggregate.json
+Naturalistic traces,Persistence/replay,multi-event session replay,O/P/V/R/L,Lifecycle-only,100,100,1,1,1.00,experiments/natural_trace_memkernel/outputs/aggregate.json
+Naturalistic traces,Persistence/replay,multi-event session replay,O/P/V/R/L,MemKernel,100,100,0,0,1.00,experiments/natural_trace_memkernel/outputs/aggregate.json
+Crash recovery,Persistence/replay,SQLite restart replay,D/V/R/L,Lifecycle-only,100,100,1,1,1.00,experiments/crash_recovery_memkernel/outputs/aggregate.json
+Crash recovery,Persistence/replay,SQLite restart replay,D/V/R/L,MemKernel,100,100,0,0,1.00,experiments/crash_recovery_memkernel/outputs/aggregate.json
+LangGraph,Persistence/replay,store/checkpoint fixture,D/V/R,Lifecycle-only,100,100,1,1,1.00,experiments/langgraph_memkernel/outputs/aggregate.json
+LangGraph,Persistence/replay,store/checkpoint fixture,D/V/R,MemKernel,100,100,0,0,1.00,experiments/langgraph_memkernel/outputs/aggregate.json
+Hosted service,Access gateways,local endpoint fixture,E/A/V/R/L,Lifecycle-only,100,100,1,1,1.00,experiments/hosted_authority_service_memkernel/outputs/aggregate.json
+Hosted service,Access gateways,local endpoint fixture,E/A/V/R/L,MemKernel,100,100,0,0,1.00,experiments/hosted_authority_service_memkernel/outputs/aggregate.json
+MCP tools,Access gateways,FastMCP in-process fixture,A/V/R/L,Lifecycle-only,100,100,1,1,1.00,experiments/mcp_memory_gateway_memkernel/outputs/aggregate.json
+MCP tools,Access gateways,FastMCP in-process fixture,A/V/R/L,MemKernel,100,100,0,0,1.00,experiments/mcp_memory_gateway_memkernel/outputs/aggregate.json
+SDK proxy,Access gateways,SDK-shaped replay,A/V/R/L,Lifecycle-only,300,300,1,1,1.00,experiments/sdk_proxy_memkernel/outputs/aggregate.json
+SDK proxy,Access gateways,SDK-shaped replay,A/V/R/L,MemKernel,300,300,0,0,1.00,experiments/sdk_proxy_memkernel/outputs/aggregate.json
+Retrieval backend,Access gateways,retrieval adapter replay,A/V/R/L,Lifecycle-only,100,100,1,1,1.00,experiments/retrieval_adapter_memkernel/outputs/aggregate.json
+Retrieval backend,Access gateways,retrieval adapter replay,A/V/R/L,MemKernel,100,100,0,0,1.00,experiments/retrieval_adapter_memkernel/outputs/aggregate.json
+Memory service,Access gateways,memory-service adapter replay,A/V/R/L,Lifecycle-only,100,100,1,1,1.00,experiments/memory_service_adapter_memkernel/outputs/aggregate.json
+Memory service,Access gateways,memory-service adapter replay,A/V/R/L,MemKernel,100,100,0,0,1.00,experiments/memory_service_adapter_memkernel/outputs/aggregate.json

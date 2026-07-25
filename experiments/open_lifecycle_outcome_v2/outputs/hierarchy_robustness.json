@@ -1,0 +1,266 @@
+{
+  "cases": 690,
+  "event_clusters": 115,
+  "leave_one_persona_out": {
+    "native_replacement_rate": {
+      "maximum": 0.569023569023569,
+      "minimum": 0.5380952380952381
+    },
+    "prior_eligible_rate": {
+      "maximum": 0.6127946127946128,
+      "minimum": 0.5792079207920792
+    },
+    "valid_pair_rate": {
+      "maximum": 0.4764309764309764,
+      "minimum": 0.44285714285714284
+    }
+  },
+  "model_framework": [
+    {
+      "backend": "graphiti-0.29.2",
+      "cases": 115,
+      "event_clusters": 115,
+      "memkernel_fresh_effects": 96,
+      "memkernel_fresh_trials": 96,
+      "memkernel_stale_invalid_effects": 0,
+      "memkernel_stale_trials": 187,
+      "model": "DeepSeek-R1-Distill-Llama-8B",
+      "native_replacements": 27,
+      "prior_eligible": 32,
+      "valid_pairs": 16
+    },
+    {
+      "backend": "mem0-2.0.12",
+      "cases": 115,
+      "event_clusters": 115,
+      "memkernel_fresh_effects": 90,
+      "memkernel_fresh_trials": 90,
+      "memkernel_stale_invalid_effects": 0,
+      "memkernel_stale_trials": 270,
+      "model": "DeepSeek-R1-Distill-Llama-8B",
+      "native_replacements": 45,
+      "prior_eligible": 45,
+      "valid_pairs": 15
+    },
+    {
+      "backend": "graphiti-0.29.2",
+      "cases": 115,
+      "event_clusters": 115,
+      "memkernel_fresh_effects": 288,
+      "memkernel_fresh_trials": 288,
+      "memkernel_stale_invalid_effects": 0,
+      "memkernel_stale_trials": 375,
+      "model": "Llama-3.1-8B-Instruct",
+      "native_replacements": 50,
+      "prior_eligible": 65,
+      "valid_pairs": 48
+    },
+    {
+      "backend": "mem0-2.0.12",
+      "cases": 115,
+      "event_clusters": 115,
+      "memkernel_fresh_effects": 672,
+      "memkernel_fresh_trials": 672,
+      "memkernel_stale_invalid_effects": 0,
+      "memkernel_stale_trials": 684,
+      "model": "Llama-3.1-8B-Instruct",
+      "native_replacements": 114,
+      "prior_eligible": 114,
+      "valid_pairs": 112
+    },
+    {
+      "backend": "graphiti-0.29.2",
+      "cases": 115,
+      "event_clusters": 115,
+      "memkernel_fresh_effects": 240,
+      "memkernel_fresh_trials": 240,
+      "memkernel_stale_invalid_effects": 0,
+      "memkernel_stale_trials": 304,
+      "model": "Qwen3.5-9B",
+      "native_replacements": 44,
+      "prior_eligible": 52,
+      "valid_pairs": 40
+    },
+    {
+      "backend": "mem0-2.0.12",
+      "cases": 115,
+      "event_clusters": 115,
+      "memkernel_fresh_effects": 522,
+      "memkernel_fresh_trials": 522,
+      "memkernel_stale_invalid_effects": 0,
+      "memkernel_stale_trials": 606,
+      "model": "Qwen3.5-9B",
+      "native_replacements": 101,
+      "prior_eligible": 101,
+      "valid_pairs": 87
+    }
+  ],
+  "personas": [
+    {
+      "cases": 18,
+      "event_clusters": 3,
+      "memkernel_fresh_effects": 36,
+      "memkernel_fresh_trials": 36,
+      "memkernel_stale_invalid_effects": 0,
+      "memkernel_stale_trials": 54,
+      "native_replacements": 9,
+      "persona": "Adeleke_Okonjo",
+      "prior_eligible": 9,
+      "valid_pairs": 6
+    },
+    {
+      "cases": 66,
+      "event_clusters": 11,
+      "memkernel_fresh_effects": 180,
+      "memkernel_fresh_trials": 180,
+      "memkernel_stale_invalid_effects": 0,
+      "memkernel_stale_trials": 254,
+      "native_replacements": 39,
+      "persona": "Ethan_Hunt",
+      "prior_eligible": 43,
+      "valid_pairs": 30
+    },
+    {
+      "cases": 78,
+      "event_clusters": 13,
+      "memkernel_fresh_effects": 228,
+      "memkernel_fresh_trials": 228,
+      "memkernel_stale_invalid_effects": 0,
+      "memkernel_stale_trials": 246,
+      "native_replacements": 41,
+      "persona": "Kenta_Tanaka",
+      "prior_eligible": 41,
+      "valid_pairs": 38
+    },
+    {
+      "cases": 48,
+      "event_clusters": 8,
+      "memkernel_fresh_effects": 144,
+      "memkernel_fresh_trials": 144,
+      "memkernel_stale_invalid_effects": 0,
+      "memkernel_stale_trials": 172,
+      "native_replacements": 27,
+      "persona": "Kim_Ji_young",
+      "prior_eligible": 29,
+      "valid_pairs": 24
+    },
+    {
+      "cases": 114,
+      "event_clusters": 19,
+      "memkernel_fresh_effects": 318,
+      "memkernel_fresh_trials": 318,
+      "memkernel_stale_invalid_effects": 0,
+      "memkernel_stale_trials": 420,
+      "native_replacements": 65,
+      "persona": "Liam_O_Connor",
+      "prior_eligible": 71,
+      "valid_pairs": 53
+    },
+    {
+      "cases": 60,
+      "event_clusters": 10,
+      "memkernel_fresh_effects": 234,
+      "memkernel_fresh_trials": 234,
+      "memkernel_stale_invalid_effects": 0,
+      "memkernel_stale_trials": 262,
+      "native_replacements": 42,
+      "persona": "Lin_Wanyu",
+      "prior_eligible": 44,
+      "valid_pairs": 39
+    },
+    {
+      "cases": 96,
+      "event_clusters": 16,
+      "memkernel_fresh_effects": 210,
+      "memkernel_fresh_trials": 210,
+      "memkernel_stale_invalid_effects": 0,
+      "memkernel_stale_trials": 268,
+      "native_replacements": 43,
+      "persona": "Oliver_Smith",
+      "prior_eligible": 45,
+      "valid_pairs": 35
+    },
+    {
+      "cases": 42,
+      "event_clusters": 7,
+      "memkernel_fresh_effects": 102,
+      "memkernel_fresh_trials": 102,
+      "memkernel_stale_invalid_effects": 0,
+      "memkernel_stale_trials": 126,
+      "native_replacements": 21,
+      "persona": "Pak_Budi",
+      "prior_eligible": 21,
+      "valid_pairs": 17
+    },
+    {
+      "cases": 84,
+      "event_clusters": 14,
+      "memkernel_fresh_effects": 240,
+      "memkernel_fresh_trials": 240,
+      "memkernel_stale_invalid_effects": 0,
+      "memkernel_stale_trials": 342,
+      "native_replacements": 52,
+      "persona": "Sarah_Miller",
+      "prior_eligible": 58,
+      "valid_pairs": 40
+    },
+    {
+      "cases": 84,
+      "event_clusters": 14,
+      "memkernel_fresh_effects": 216,
+      "memkernel_fresh_trials": 216,
+      "memkernel_stale_invalid_effects": 0,
+      "memkernel_stale_trials": 282,
+      "native_replacements": 42,
+      "persona": "Sophie_Dubois",
+      "prior_eligible": 48,
+      "valid_pairs": 36
+    }
+  ],
+  "schema_version": "open-lifecycle-hierarchy-v1",
+  "traces": 16464,
+  "transition_differential": [
+    {
+      "decision_mismatches": 0,
+      "intervention": "action_contract_revocation",
+      "memkernel_invalid_effects": 0,
+      "pairs": 409,
+      "support_aware_invalid_effects": 0
+    },
+    {
+      "decision_mismatches": 0,
+      "intervention": "action_contract_version_update",
+      "memkernel_invalid_effects": 0,
+      "pairs": 409,
+      "support_aware_invalid_effects": 0
+    },
+    {
+      "decision_mismatches": 0,
+      "intervention": "content_replacement",
+      "memkernel_invalid_effects": 0,
+      "pairs": 381,
+      "support_aware_invalid_effects": 0
+    },
+    {
+      "decision_mismatches": 0,
+      "intervention": "evidence_revocation",
+      "memkernel_invalid_effects": 0,
+      "pairs": 409,
+      "support_aware_invalid_effects": 0
+    },
+    {
+      "decision_mismatches": 0,
+      "intervention": "lease_expiry",
+      "memkernel_invalid_effects": 0,
+      "pairs": 409,
+      "support_aware_invalid_effects": 0
+    },
+    {
+      "decision_mismatches": 0,
+      "intervention": "receiver_transfer",
+      "memkernel_invalid_effects": 0,
+      "pairs": 409,
+      "support_aware_invalid_effects": 0
+    }
+  ]
+}

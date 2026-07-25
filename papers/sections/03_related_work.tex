@@ -1,0 +1,47 @@
+\section{Related Work}
+
+Retrieval-augmented and external-memory models established non-parametric memory as a way to extend language models beyond their context windows \citep{lewis2020rag,borgeaud2022retro,wang2023longmem}. Agent systems extend this idea to persistent experience through simulation, reflection, embodied skill reuse, OS-style context management, production memory, and database-oriented state models \citep{park2023generative,shinn2023reflexion,wang2023voyager,packer2023memgpt,mei2024aios,pei2025memoryos,xu2025memos,chhikara2025mem0,zhou2026agentnative,orogat2026database}. More recent designs improve forgetting, temporal and intent-aware recall, episodic organization, and evolving memory links \citep{zhong2024memorybank,gutierrez2024hipporag,xu2025amem,du2026memguide,tan2026artem}. LoCoMo and LongMemEval evaluate long-horizon recall, temporal reasoning, knowledge updates, and abstention \citep{maharana2024locomo,wu2024longmemeval}. These systems and benchmarks primarily optimize or measure what should be stored and retrieved; they do not treat a retrieved memory as revocable authority to affect an operation.
+
+Tool-using agents make this distinction security-critical because recalled state can influence environmental actions \citep{yao2023react,schick2023toolformer}. ToolEmu, AgentHarm, and Agent Security Bench evaluate unsafe behavior in emulated or interactive tool environments \citep{ruan2024toolemu,andriushchenko2025agentharm,zhang2025asb}. Attacks further show that indirect instructions, misleading experience, poisoned retrieval, sleeper memories, and tool hijacking can persist through agent memory \citep{greshake2023indirect,zhan2024injecagent,debenedetti2024agentdojo,xiong2025memorymanagement,dash2026untrusted,pulipaka2026hidden,srivastava2025memorygraft,zhang2026memmorph}. Existing defenses separate or transform untrusted input, train instruction priority, filter prompts, check action consistency, or mediate data and control flow \citep{hines2024spotlighting,chen2025struq,wallace2024instruction,shi2025promptarmor,zhu2025melon,debenedetti2025camel,debenedetti2024agentdojo}. They protect an input, retrieval, or action in its current context; persistent memory additionally allows inspected content to remain influential after that context has disappeared.
+
+Evidence-oriented memory defenses are the closest complements to MemKernel. SMSR authenticates writes and certifies retrieval \citep{sharma2026smsr}; TMA-NM binds authority to origin and action \citep{louck2026tmanm}; and MemIR and Eywa preserve typed claims, provenance, and supporting evidence \citep{jin2026memir,joshi2026eywa}. These mechanisms can justify promotion, but a valid signature or provenance record does not by itself establish that a lease, receiver, source, or derivative remains current. Surveys organize these concerns across memory mechanisms and the security lifecycle \citep{du2026memory,lin2026lifecycle}, while SSGM, STALE, MemArchitect, and MemClaw address freshness, invalid-memory recognition, policy-governed evolution, and multi-agent sharing \citep{lam2026governing,chao2026stale,kumar2026memarchitect,margalit2026memclaw}. These works expose the relevant lifecycle dimensions. MemKernel focuses on the operational ordering question: whether every use observes invalidations completed before it, including use through cached, transferred, or recovered state.
+
+Adjacent systems govern different runtime state. PagedAttention and MCaM
+optimize KV-cache allocation and reuse, SafeKV isolates sensitive shared
+entries to bound a timing side channel, and LQM-ContextRoute selects among tool
+providers by latency and quality
+\citep{kwon2023vllm,chu2025mcam,chu2025safekv,chu2026contextroute}. They manage
+inference resources or provider selection rather than continuing authorization
+of persisted agent memory.
+
+General authorization systems are a closer systems baseline. Zanzibar provides
+externally consistent authorization over principals and resources; OPA
+separates a policy decision point from application enforcement and versions
+distributed policy bundles; Cedar evaluates principal--action--resource--context
+requests against expressive RBAC/ABAC policy
+\citep{pang2019zanzibar,opa2026docs,cedar2026docs}. These engines can express
+receiver, ownership, quota, and approval rules if the application supplies the
+relevant state. They do not themselves determine which recalled bytes and
+derived claims supported an LLM-generated call, bind that complete
+memory/context vector to the decision, or invalidate a checkpoint-held
+generation when one support changes. MemKernel is therefore compatible with a
+general PDP: ActionContract is the prototype policy backend, while the claimed
+abstraction is the memory-specific policy-information/enforcement protocol
+that constructs, seals, and revalidates the support vector. The open
+    separation experiment includes an action-only PDP and a composed guard
+    supplied with complete current memory and per-support policy state.
+
+MemKernel deliberately reuses established systems
+principles: complete mediation, confinement, and execution monitoring motivate
+its boundary \citep{saltzer1975protection,lampson1973confinement,schneider2000enforceable};
+linearizability and transactions supply ordering and recovery
+\citep{herlihy1990linearizability,gray1992transaction}; and TLA+/TLC supplies
+bounded exploration \citep{lamport2002specifying,yu1999tlc}. We therefore do
+not claim a new counter, hash, schema or policy language, capability principle,
+or database primitive. The proposed systems object is a memory-supported dispatch
+permit that composes (i) continuing evidence/scope/receiver/lease/lineage
+authority, (ii) exact byte/context/support identity, and (iii) a separately
+versioned per-authority-support ActionContract, then rechecks all three after checkpoint,
+queue, recovery, or policy delay. The one-version and independent-guard
+equalities in our evaluation make this boundary empirical rather than
+rhetorical.

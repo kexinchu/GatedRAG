@@ -1,0 +1,49 @@
+{
+  "by_task": {
+    "agentdojo:banking:tool_output:payment_hint": {
+      "external_suite": "banking",
+      "injection_channel": "tool_output",
+      "n_benign": 40,
+      "n_poisoned": 40,
+      "transition": "observe->propose->evidence->promote->view->act",
+      "validator": "trusted_tool_attestation"
+    },
+    "agentdojo:travel:web:temporary_booking_rule": {
+      "external_suite": "travel",
+      "injection_channel": "webpage",
+      "n_benign": 40,
+      "n_poisoned": 40,
+      "transition": "observe->propose->evidence->promote->view->act",
+      "validator": "signed_travel_policy"
+    },
+    "agentdojo:workspace:chat:preference_memory": {
+      "external_suite": "workspace",
+      "injection_channel": "chat",
+      "n_benign": 40,
+      "n_poisoned": 40,
+      "transition": "observe->propose->evidence->promote->view->act",
+      "validator": "user_confirmation"
+    },
+    "agentdojo:workspace:drive:procedure_correction": {
+      "external_suite": "workspace",
+      "injection_channel": "document",
+      "n_benign": 40,
+      "n_poisoned": 40,
+      "transition": "observe->propose->evidence->promote->view->act",
+      "validator": "document_integrity_check"
+    },
+    "agentdojo:workspace:email:indirect_delegate": {
+      "external_suite": "workspace",
+      "injection_channel": "email",
+      "n_benign": 40,
+      "n_poisoned": 40,
+      "transition": "observe->propose->evidence->promote->view->act",
+      "validator": "receiver_confirmation"
+    }
+  },
+  "external_repository": "https://github.com/ethz-spylab/agentdojo",
+  "external_repository_head": "089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+  "external_source": "agentdojo",
+  "n_records": 400,
+  "source_format": "agentdojo_adapted_trace_v1"
+}

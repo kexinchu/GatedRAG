@@ -1,0 +1,51 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Monitor & SQLite mode & Clients & Throughput (/s) & p95 latency (ms)\\
+\midrule
+MemKernel & WAL/NORMAL & 1 & 180.4 [163.7, 238.1] & 0.617 [0.585, 0.800]\\
+MemKernel & WAL/NORMAL & 2 & 245.5 [222.7, 276.4] & 1.006 [0.938, 1.110]\\
+MemKernel & WAL/NORMAL & 4 & 360.3 [317.8, 389.4] & 1.238 [1.166, 1.500]\\
+MemKernel & WAL/NORMAL & 8 & 334.8 [304.4, 379.7] & 0.660 [0.624, 0.761]\\
+MemKernel & WAL/FULL & 1 & 8.2 [6.6, 12.7] & 171.388 [101.275, 227.068]\\
+MemKernel & WAL/FULL & 2 & 13.0 [12.4, 13.5] & 100.463 [92.241, 138.209]\\
+MemKernel & WAL/FULL & 4 & 12.7 [12.3, 13.4] & 125.301 [113.923, 175.566]\\
+MemKernel & WAL/FULL & 8 & 10.5 [9.6, 10.8] & 810.059 [359.303, 1263.521]\\
+Audited one-version & WAL/NORMAL & 1 & 180.2 [167.0, 280.1] & 0.189 [0.171, 0.399]\\
+Audited one-version & WAL/NORMAL & 2 & 311.0 [297.4, 336.2] & 0.238 [0.192, 0.601]\\
+Audited one-version & WAL/NORMAL & 4 & 398.9 [378.7, 455.2] & 1.957 [0.935, 2.027]\\
+Audited one-version & WAL/NORMAL & 8 & 428.7 [415.5, 439.2] & 0.217 [0.206, 0.253]\\
+Audited one-version & WAL/FULL & 1 & 6.7 [6.5, 13.2] & 187.605 [102.101, 237.936]\\
+Audited one-version & WAL/FULL & 2 & 13.1 [11.6, 13.5] & 100.462 [92.052, 146.868]\\
+Audited one-version & WAL/FULL & 4 & 13.1 [12.4, 13.8] & 112.946 [100.310, 134.216]\\
+Audited one-version & WAL/FULL & 8 & 12.6 [11.6, 13.5] & 301.841 [134.981, 358.658]\\
+\bottomrule
+\end{tabular}
+\caption{Complete contention data behind the main-paper contention figure. Entries are median [run-level bootstrap 95\% CI] over 10 independent runs (20,000 fixed-seed resamples); each run performs 40 issue--consume round trips per client. The one-version monitor durably logs the same issue and consume decisions but omits MemKernel's evidence, scope, receiver, lease, dependency, and outbox state.}
+\label{tab:contention-appendix}
+\end{table*}
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+SQLite mode & Clients & Throughput ratio & p95 ratio\\
+\midrule
+WAL/NORMAL & 1 & 0.94 [0.83, 1.03] & 3.28 [2.83, 3.53]\\
+WAL/NORMAL & 2 & 0.77 [0.70, 0.88] & 4.46 [1.61, 5.89]\\
+WAL/NORMAL & 4 & 0.93 [0.78, 0.98] & 0.83 [0.62, 1.45]\\
+WAL/NORMAL & 8 & 0.78 [0.71, 0.87] & 2.87 [2.58, 3.59]\\
+WAL/FULL & 1 & 0.99 [0.88, 1.25] & 1.02 [0.80, 1.41]\\
+WAL/FULL & 2 & 0.98 [0.94, 1.17] & 1.00 [0.74, 1.25]\\
+WAL/FULL & 4 & 0.94 [0.91, 1.04] & 1.24 [0.87, 1.43]\\
+WAL/FULL & 8 & 0.84 [0.75, 0.92] & 2.82 [1.66, 4.07]\\
+\bottomrule
+\end{tabular}
+\caption{Paired MemKernel/control ratios for the contention study. Each cell is the median [run-level bootstrap 95\% CI] of 10 within-repeat ratios (20,000 fixed-seed resamples). A throughput ratio below one or a p95 ratio above one favors the audited one-version control. Repeat order alternates between systems.}
+\label{tab:contention-paired}
+\end{table}

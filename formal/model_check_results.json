@@ -1,0 +1,63 @@
+{
+  "mutations": [
+    {
+      "config": "NoEpoch.cfg",
+      "result": "expected_counterexample",
+      "witness": "Invariant UsePointSoundness is violated"
+    },
+    {
+      "config": "NoReceiverEpoch.cfg",
+      "result": "expected_counterexample",
+      "witness": "Invariant UsePointSoundness is violated"
+    },
+    {
+      "config": "NoLeaseEpoch.cfg",
+      "result": "expected_counterexample",
+      "witness": "Invariant UsePointSoundness is violated"
+    },
+    {
+      "config": "NoEvidenceEpoch.cfg",
+      "result": "expected_counterexample",
+      "witness": "Invariant UsePointSoundness is violated"
+    },
+    {
+      "config": "NoCascade.cfg",
+      "result": "expected_counterexample",
+      "witness": "Invariant RevocationClosure is violated"
+    },
+    {
+      "config": "NonAtomicRecovery.cfg",
+      "result": "expected_counterexample",
+      "witness": "Invariant NoRecoveryResurrection is violated"
+    }
+  ],
+  "positive": [
+    {
+      "config": "MemKernelAuthority.cfg",
+      "depth": 19,
+      "distinct_states": 6468,
+      "generated_states": 25139,
+      "result": "pass"
+    },
+    {
+      "config": "ReceiverEpoch.cfg",
+      "depth": 25,
+      "distinct_states": 1048704,
+      "generated_states": 7218853,
+      "result": "pass"
+    }
+  ],
+  "tlc_tool": "tla2tools.jar",
+  "witnesses": [
+    {
+      "config": "ReachableValidDispatch.cfg",
+      "result": "reachable",
+      "witness": "Invariant NoSuccessfulDispatch is violated"
+    },
+    {
+      "config": "ReachableStaleReject.cfg",
+      "result": "reachable",
+      "witness": "Invariant NoStaleRejection is violated"
+    }
+  ]
+}

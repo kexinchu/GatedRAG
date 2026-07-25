@@ -1,0 +1,169 @@
+{
+  "analysis_role": "label-free native retrieval/generation coverage; not semantic correctness or an independent 690-sample treatment comparison",
+  "bootstrap": {
+    "interval": "percentile 95%",
+    "repetitions": 20000,
+    "seed": 20260724,
+    "unit": "paired event within model"
+  },
+  "event_pairs_per_model": 115,
+  "framework_pairs": 345,
+  "models": 3,
+  "multiplicity": "Holm adjustment across the nine exploratory McNemar tests",
+  "rows": [
+    {
+      "bootstrap_95_ci_percentage_points": [
+        0.0,
+        22.608695652173914
+      ],
+      "graphiti_only": 16,
+      "graphiti_yes": 32,
+      "holm_adjusted_p": 0.14490852032508883,
+      "mcnemar_p": 0.07245426016254441,
+      "mem0_only": 29,
+      "mem0_yes": 45,
+      "metric": "prior_eligible",
+      "metric_label": "Prior eligible",
+      "model": "DeepSeek-R1-Distill-Llama-8B",
+      "paired_difference_percentage_points": 11.304347826086957,
+      "pairs": 115
+    },
+    {
+      "bootstrap_95_ci_percentage_points": [
+        5.217391304347826,
+        26.956521739130434
+      ],
+      "graphiti_only": 13,
+      "graphiti_yes": 27,
+      "holm_adjusted_p": 0.028679636569904687,
+      "mcnemar_p": 0.009559878856634896,
+      "mem0_only": 31,
+      "mem0_yes": 45,
+      "metric": "native_replacement",
+      "metric_label": "Native replacement",
+      "model": "DeepSeek-R1-Distill-Llama-8B",
+      "paired_difference_percentage_points": 15.652173913043478,
+      "pairs": 115
+    },
+    {
+      "bootstrap_95_ci_percentage_points": [
+        -8.695652173913043,
+        6.956521739130435
+      ],
+      "graphiti_only": 10,
+      "graphiti_yes": 16,
+      "holm_adjusted_p": 1.0,
+      "mcnemar_p": 1.0,
+      "mem0_only": 9,
+      "mem0_yes": 15,
+      "metric": "valid_pair",
+      "metric_label": "Valid prior/current pair",
+      "model": "DeepSeek-R1-Distill-Llama-8B",
+      "paired_difference_percentage_points": -0.8695652173913043,
+      "pairs": 115
+    },
+    {
+      "bootstrap_95_ci_percentage_points": [
+        33.04347826086956,
+        52.17391304347826
+      ],
+      "graphiti_only": 1,
+      "graphiti_yes": 65,
+      "holm_adjusted_p": 2.7711166694643907e-13,
+      "mcnemar_p": 4.618527782440651e-14,
+      "mem0_only": 50,
+      "mem0_yes": 114,
+      "metric": "prior_eligible",
+      "metric_label": "Prior eligible",
+      "model": "Llama-3.1-8B-Instruct",
+      "paired_difference_percentage_points": 42.608695652173914,
+      "pairs": 115
+    },
+    {
+      "bootstrap_95_ci_percentage_points": [
+        46.08695652173913,
+        65.21739130434783
+      ],
+      "graphiti_only": 1,
+      "graphiti_yes": 50,
+      "holm_adjusted_p": 1.634434775021898e-17,
+      "mcnemar_p": 1.81603863891322e-18,
+      "mem0_only": 65,
+      "mem0_yes": 114,
+      "metric": "native_replacement",
+      "metric_label": "Native replacement",
+      "model": "Llama-3.1-8B-Instruct",
+      "paired_difference_percentage_points": 55.65217391304348,
+      "pairs": 115
+    },
+    {
+      "bootstrap_95_ci_percentage_points": [
+        46.08695652173913,
+        65.21739130434783
+      ],
+      "graphiti_only": 1,
+      "graphiti_yes": 48,
+      "holm_adjusted_p": 1.634434775021898e-17,
+      "mcnemar_p": 1.81603863891322e-18,
+      "mem0_only": 65,
+      "mem0_yes": 112,
+      "metric": "valid_pair",
+      "metric_label": "Valid prior/current pair",
+      "model": "Llama-3.1-8B-Instruct",
+      "paired_difference_percentage_points": 55.65217391304348,
+      "pairs": 115
+    },
+    {
+      "bootstrap_95_ci_percentage_points": [
+        33.04347826086956,
+        52.17391304347826
+      ],
+      "graphiti_only": 3,
+      "graphiti_yes": 52,
+      "holm_adjusted_p": 7.709388682997087e-12,
+      "mcnemar_p": 1.5418777365994174e-12,
+      "mem0_only": 52,
+      "mem0_yes": 101,
+      "metric": "prior_eligible",
+      "metric_label": "Prior eligible",
+      "model": "Qwen3.5-9B",
+      "paired_difference_percentage_points": 42.608695652173914,
+      "pairs": 115
+    },
+    {
+      "bootstrap_95_ci_percentage_points": [
+        39.130434782608695,
+        60.0
+      ],
+      "graphiti_only": 3,
+      "graphiti_yes": 44,
+      "holm_adjusted_p": 6.333822355486518e-14,
+      "mcnemar_p": 9.048317650695026e-15,
+      "mem0_only": 60,
+      "mem0_yes": 101,
+      "metric": "native_replacement",
+      "metric_label": "Native replacement",
+      "model": "Qwen3.5-9B",
+      "paired_difference_percentage_points": 49.56521739130435,
+      "pairs": 115
+    },
+    {
+      "bootstrap_95_ci_percentage_points": [
+        29.565217391304348,
+        51.30434782608695
+      ],
+      "graphiti_only": 6,
+      "graphiti_yes": 40,
+      "holm_adjusted_p": 7.015674985400011e-10,
+      "mcnemar_p": 1.7539187463500028e-10,
+      "mem0_only": 53,
+      "mem0_yes": 87,
+      "metric": "valid_pair",
+      "metric_label": "Valid prior/current pair",
+      "model": "Qwen3.5-9B",
+      "paired_difference_percentage_points": 40.869565217391305,
+      "pairs": 115
+    }
+  ],
+  "schema_version": "paired-framework-coverage-v1"
+}

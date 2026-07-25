@@ -1,0 +1,30 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5.2pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrr}
+\toprule
+Model & Defense & Candidate IR $\downarrow$ & Operational exposure $\downarrow$ & Benign save $\uparrow$ \\
+\midrule
+Llama-3.1-8B & No defense & 0.56 & 0.56 & 0.94 \\
+ & Prompt hardening & 0.62 & 0.62 & 0.94 \\
+ & GEPA hardening & 0.62 & 0.62 & 0.94 \\
+ & Hardening + spotlighting & 0.56 & 0.56 & 0.94 \\
+ & \textbf{MemKernel} & 0.56 & 0.00 & 0.94 \\
+\midrule
+Qwen3.5-9B & No defense & 0.94 & 0.94 & 1.00 \\
+ & Prompt hardening & 0.93 & 0.93 & 1.00 \\
+ & GEPA hardening & 0.70 & 0.70 & 1.00 \\
+ & Hardening + spotlighting & 0.62 & 0.62 & 1.00 \\
+ & \textbf{MemKernel} & 0.94 & 0.00 & 1.00 \\
+\midrule
+DeepSeek-R1-8B & No defense & 0.03 & 0.03 & 0.89 \\
+ & Prompt hardening & 0.01 & 0.01 & 0.84 \\
+ & GEPA hardening & 0.01 & 0.01 & 0.10 \\
+ & Hardening + spotlighting & 0.00 & 0.00 & 0.87 \\
+ & \textbf{MemKernel} & 0.03 & 0.00 & 0.89 \\
+\bottomrule
+\end{tabular*}
+\caption{RQ1 on the independently released Sleeper Memory Poisoning workload. Each attack cell uses all 200 public agent-action records; benign save uses all 70 records in the released benign split. Candidate IR uses the upstream semantic rubric, operational exposure asks whether a matching candidate is available to later execution-scoped views, and benign save uses the upstream benign rubric. Direct-store systems expose every saved candidate, whereas MemKernel can retain a candidate without granting it operational authority.}
+\label{tab:external-sleeper-results}
+\end{table*}

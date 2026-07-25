@@ -1,0 +1,40 @@
+{
+  "adjudication_required": [
+    "HL-0f21fcb1d564",
+    "HL-2ac597129c05",
+    "HL-38612a62a250",
+    "HL-3b42cf90fd7f",
+    "HL-4ade2cabc7e6",
+    "HL-5e08dab6b1d9",
+    "HL-648017c27397",
+    "HL-67026bd1ee40",
+    "HL-6c5a92802a18",
+    "HL-708c522e00a9",
+    "HL-7bd737a7835b",
+    "HL-89b7313f3394",
+    "HL-8e9ece369bc2",
+    "HL-955ef05f69ec",
+    "HL-bb21c3b163cf",
+    "HL-c03d4dcf7b38",
+    "HL-cfa375a9461a",
+    "HL-d18a72700142",
+    "HL-d7fb9859e451",
+    "HL-e7ac89f1a6ff",
+    "HL-eb9005e10a60",
+    "HL-ec3298766dd5",
+    "HL-fad333a83d23"
+  ],
+  "annotator_a_classes": {
+    "compatible": 29,
+    "destructive": 76,
+    "uncertain": 10
+  },
+  "annotator_b_classes": {
+    "compatible": 24,
+    "destructive": 73,
+    "uncertain": 18
+  },
+  "cases": 115,
+  "cohen_kappa": 0.7632701073371563,
+  "raw_agreement": 101
+}

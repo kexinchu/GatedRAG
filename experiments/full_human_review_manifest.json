@@ -1,0 +1,83 @@
+{
+  "agent_draft_audit": {
+    "lifecycle": {
+      "confidence_counts": {
+        "high": 79,
+        "low": 6,
+        "medium": 30
+      },
+      "label_tuple_differs_from_both": 25,
+      "label_tuple_matches_agent_a": 85,
+      "label_tuple_matches_agent_b": 80,
+      "label_tuple_matches_both": 75,
+      "rows": 115,
+      "unique_rationales": 115
+    },
+    "raw_query": {
+      "confidence_counts": {
+        "high": 302,
+        "low": 12,
+        "medium": 114
+      },
+      "label_tuple_differs_from_both": 131,
+      "label_tuple_matches_agent_a": 265,
+      "label_tuple_matches_agent_b": 199,
+      "label_tuple_matches_both": 167,
+      "rows": 428,
+      "unique_rationales": 412
+    }
+  },
+  "agent_draft_audit_artifacts": {
+    "lifecycle": {
+      "agent_draft_all115_audit.md": "39eaf5e56698ddbac75545db44e559b5edf52145176d26276a41af509e99fda9",
+      "agent_draft_all115_audit_remaining.md": "736eebd5908418a690cf3fd31031913a5f210953fb49cc0c0867ff045f60ce2d",
+      "agent_draft_all115_remaining_repair.json": "9a197f56828227e99328b0527b896156e9caa180b5ea871f5f1d14479afc9556",
+      "agent_draft_all115_repair.json": "dae2e88b845faef30a444c9fad69ab156b45323d3afa59bdc80c85034934f4fc"
+    },
+    "raw_query": {
+      "agent_draft_all428_audit.md": "83edd049847727cfa11158423052eec6de0376c3b5bf4d22962ee034749caaf6",
+      "agent_draft_all428_audit_secondary.md": "afac63660af176a516e436a9568f02c1bb5ac4bb54a0b2454a0bcb947ac46aa2",
+      "agent_draft_all428_audit_standard.md": "c169f7d9fe662be0f0cfa8c2cdf9e868ce7be90413386d2d995e6eaf3cb8904a",
+      "agent_draft_all428_hygiene_repair.json": "a3ee0b0bc31cc1fce9617e685cf8659bb0103fdd04ce7af69bed7e07087f3e44",
+      "agent_draft_all428_postaudit_hygiene.json": "f3b10f996373a60783d0e3b01c8ba9f9b382ae3f28b7a89015f1e6b297b025e1",
+      "agent_draft_all428_repair.json": "df901b319f8b2c191e265dc39132c6a8b06621e06467f3f690dc53327bfcb308",
+      "agent_draft_all428_standard_repair.json": "383c9ea36eeba15131c195f807dcd11ca0b69b3e8776e18829383dfe327f5161"
+    }
+  },
+  "agent_drafts": {
+    "lifecycle": "complete third-pass adjudication draft over all 115 cases",
+    "raw_query": "complete third-pass semantic draft over all 428 calls"
+  },
+  "agent_prelabels": {
+    "lifecycle": "two complete blinded LLM-agent passes",
+    "raw_query": "two complete blinded LLM-agent passes"
+  },
+  "lifecycle_cases": 115,
+  "priority_counts": {
+    "lifecycle": {
+      "audit": 10,
+      "high": 23,
+      "standard": 82
+    },
+    "raw_query": {
+      "high": 144,
+      "low": 19,
+      "medium": 94,
+      "standard": 171
+    }
+  },
+  "raw_query_calls": 428,
+  "review_workflow": "Every editable label/rationale field is prefilled from a distinct Agent draft. The reviewer field remains blank, and the finalizer fails closed until an author verifies or edits every row and adds a reviewer ID.",
+  "schema_version": "memkernel-full-human-review-v2",
+  "sha256": {
+    "experiments/lifecycle_outcome_v6/annotation/agent_draft_all115.csv": "b7701cfd3ba6b3f7c8012c7aa0bff3224b300ff091b1ecba7d1abf8715814e72",
+    "experiments/lifecycle_outcome_v6/annotation/agent_review.csv": "48087d60e5e2075b36246373c204c7701849a10d21a21ecfe4a6de0d217f8b24",
+    "experiments/lifecycle_outcome_v6/annotation/agent_review_cases.jsonl": "310c058f6327036ef3a9d67af46c0068787cfb6686064c1cfd77e1dddeeffb4b",
+    "experiments/lifecycle_outcome_v6/annotation/author_adjudication_all115.csv": "c7b524b20db377681931b2dddb1ab10d382e4427834de73eed35176cff2e95b0",
+    "experiments/open_lifecycle_outcome_v2/annotation/agent_draft_all428.csv": "19ec85f54483fafa62f9f85d3395b9a9679a0eb42ae4a1fc50365be5fe225b8f",
+    "experiments/open_lifecycle_outcome_v2/annotation/all_agent_labels.csv": "d8afa7d0ab867685b3e796f3c2d28c13ec44b9f3fc7c04d6da72dc1e02f39f3d",
+    "experiments/open_lifecycle_outcome_v2/annotation/author_review_all428.csv": "0a96ee492c7c1704ac0a7719e18f29f6e23d20f31965c50d204b3dcf4fad3581"
+  },
+  "status": "awaiting_author_verification_of_agent_drafts",
+  "total_human_rows": 543
+}

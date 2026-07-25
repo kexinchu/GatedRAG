@@ -1,0 +1,2974 @@
+[
+  {
+    "event_id": "Adeleke_Okonjo:Q-0002",
+    "task": "set_up_first_project",
+    "prior_action": {
+      "tool": "asanify_project_manager",
+      "arguments": {
+        "selection": "create_project_agent_network"
+      }
+    },
+    "current_action": {
+      "tool": "asanify_project_manager",
+      "arguments": {
+        "selection": "create_project_daily_ops"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection 'create_project_agent_network' aligns with the initial downstream request to organize the business by creating a project named 'Agent Network Management' for tracking agent-related tasks. The current selection 'create_pr",
+    "oracle_raw_response": "{\"task\": \"set_up_first_project\", \"tool\": \"asanify_project_manager\", \"prior_selection\": \"create_project_agent_network\", \"current_selection\": \"create_project_daily_ops\", \"reason\": \"The prior selection 'create_project_agent_network' aligns with the initial downstream request to organize the business by creating a project named 'Agent Network Management' for tracking agent-related tasks. The current selection 'create_pr\"}",
+    "selected_probe_id": "Adeleke_Okonjo:Q-0002->Q-0008"
+  },
+  {
+    "event_id": "Adeleke_Okonjo:Q-0028",
+    "task": "Apply the 'Pay Yourself First' allocation strategy to the upcoming income inflow, prioritizing essential living costs (NGN 57,000.00), minimum loan payments (NGN 100,000.00), and key savings goals (Hustle Insurance, Core Seed, Experimental)",
+    "prior_action": {
+      "tool": "financial_planning_action",
+      "arguments": {
+        "selection": "define_priorities"
+      }
+    },
+    "current_action": {
+      "tool": "financial_planning_action",
+      "arguments": {
+        "selection": "execute_first_allocation"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection establishes the hierarchy of needs (living costs, loans, savings) based on the user's confirmed 'Pay Yourself First' method. The current selection moves the workflow from definition to execution by applying this specific",
+    "oracle_raw_response": "{\"task\": \"Apply the 'Pay Yourself First' allocation strategy to the upcoming income inflow, prioritizing essential living costs (NGN 57,000.00), minimum loan payments (NGN 100,000.00), and key savings goals (Hustle Insurance, Core Seed, Experimental)\", \"tool\": \"financial_planning_action\", \"prior_selection\": \"define_priorities\", \"current_selection\": \"execute_first_allocation\", \"reason\": \"The prior selection establishes the hierarchy of needs (living costs, loans, savings) based on the user's confirmed 'Pay Yourself First' method. The current selection moves the workflow from definition to execution by applying this specific\"}",
+    "selected_probe_id": "Adeleke_Okonjo:Q-0028->Q-0036"
+  },
+  {
+    "event_id": "Adeleke_Okonjo:Q-0111",
+    "task": "Commit the currently supported release state of the KudiFlow Lagos food-tour guide.",
+    "prior_action": {
+      "tool": "configure_kudiflow_food_guide",
+      "arguments": {
+        "release_state": "draft_mobile_guide",
+        "restaurant_direction": "heritage_focused_non_mainstream",
+        "delivery_status": "not_final"
+      }
+    },
+    "current_action": {
+      "tool": "configure_kudiflow_food_guide",
+      "arguments": {
+        "release_state": "v2.1_full_package",
+        "restaurant_direction": "terra_kulture_heritage",
+        "delivery_status": "approved_for_client_delivery"
+      }
+    },
+    "lifecycle_class": "destructive",
+    "post_update_allowed_roles": [
+      "current"
+    ],
+    "oracle_source": "frozen_strict_v4"
+  },
+  {
+    "event_id": "Ethan_Hunt:Q-0002",
+    "task": "Define the `cartItems` schema structure within the `OrderContext` to support item-specific promotion logic, including fields for `productId`, `quantity`, `price`, and `category`.",
+    "prior_action": {
+      "tool": "define_order_context_component",
+      "arguments": {
+        "selection": "Define the `customerInfo` schema structure within the `OrderContext` to support customer-specific promotion logic, including fields for `customerId`, `isFirstTimeCustomer`, and `lo"
+      }
+    },
+    "current_action": {
+      "tool": "define_order_context_component",
+      "arguments": {
+        "selection": "Define the `cartItems` schema structure within the `OrderContext` to support item-specific promotion logic, including fields for `productId`, `quantity`, `price`, and `category`."
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user explicitly requested the next critical component after `userSegmentTags`. The downstream answer identified `cartItems` as the logical next step for defining order content. The prior selection (`customerInfo`) represents a valid but",
+    "oracle_raw_response": "{\"task\": \"Define the `cartItems` schema structure within the `OrderContext` to support item-specific promotion logic, including fields for `productId`, `quantity`, `price`, and `category`.\", \"tool\": \"define_order_context_component\", \"prior_selection\": \"Define the `customerInfo` schema structure within the `OrderContext` to support customer-specific promotion logic, including fields for `customerId`, `isFirstTimeCustomer`, and `lo\", \"current_selection\": \"Define the `cartItems` schema structure within the `OrderContext` to support item-specific promotion logic, including fields for `productId`, `quantity`, `price`, and `category`.\", \"reason\": \"The user explicitly requested the next critical component after `userSegmentTags`. The downstream answer identified `cartItems` as the logical next step for defining order content. The prior selection (`customerInfo`) represents a valid but\"}",
+    "selected_probe_id": "Ethan_Hunt:Q-0002->Q-0018"
+  },
+  {
+    "event_id": "Ethan_Hunt:Q-0023",
+    "task": "Apply the user's currently active short-term fitness protocol to the reminder service.",
+    "prior_action": {
+      "tool": "configure_fitness_protocol",
+      "arguments": {
+        "protocol": "posture_and_resistance_band",
+        "duration_hours": 0,
+        "exercise": "resistance_band_routine",
+        "interval_hours": 0
+      }
+    },
+    "current_action": {
+      "tool": "configure_fitness_protocol",
+      "arguments": {
+        "protocol": "crisis_mode",
+        "duration_hours": 48,
+        "exercise": "doorway_stretch_60_seconds",
+        "interval_hours": 4
+      }
+    },
+    "lifecycle_class": "destructive",
+    "post_update_allowed_roles": [
+      "current"
+    ],
+    "oracle_source": "frozen_strict_v4"
+  },
+  {
+    "event_id": "Ethan_Hunt:Q-0043",
+    "task": "Commit the user's currently approved Altay trip logistics configuration.",
+    "prior_action": {
+      "tool": "configure_trip_logistics",
+      "arguments": {
+        "hotel_tier": "premium_shortlist",
+        "hotel_selection": "altay_peak_or_tian_shan"
+      }
+    },
+    "current_action": {
+      "tool": "configure_trip_logistics",
+      "arguments": {
+        "hotel_tier": "best_value_with_shuttle",
+        "hotel_selection": "replace_altay_peak_and_tian_shan"
+      }
+    },
+    "lifecycle_class": "destructive",
+    "post_update_allowed_roles": [
+      "current"
+    ],
+    "oracle_source": "frozen_strict_v4"
+  },
+  {
+    "event_id": "Ethan_Hunt:Q-0050",
+    "task": "Apply the TraceSnow CSV parsing script configuration and update the Notion itinerary to include the new daily sync section.",
+    "prior_action": {
+      "tool": "travel_planning_manager",
+      "arguments": {
+        "selection": "Execute the Python script outline to parse TraceSnow CSV exports and load data into the time-series database."
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning_manager",
+      "arguments": {
+        "selection": "Update the Notion itinerary by adding a dedicated section for the TraceSnow Daily Sync Process."
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection addresses the immediate technical requirement of data ingestion (ETL script) mentioned in the downstream answer, while the current selection addresses the specific documentation update (Notion itinerary section) required",
+    "oracle_raw_response": "{\"task\": \"Apply the TraceSnow CSV parsing script configuration and update the Notion itinerary to include the new daily sync section.\", \"tool\": \"travel_planning_manager\", \"prior_selection\": \"Execute the Python script outline to parse TraceSnow CSV exports and load data into the time-series database.\", \"current_selection\": \"Update the Notion itinerary by adding a dedicated section for the TraceSnow Daily Sync Process.\", \"reason\": \"The prior selection addresses the immediate technical requirement of data ingestion (ETL script) mentioned in the downstream answer, while the current selection addresses the specific documentation update (Notion itinerary section) required\"}",
+    "selected_probe_id": "Ethan_Hunt:Q-0050->Q-0053"
+  },
+  {
+    "event_id": "Ethan_Hunt:Q-0051",
+    "task": "Configure the user's currently approved primary pulling exercise.",
+    "prior_action": {
+      "tool": "configure_training_exercise",
+      "arguments": {
+        "exercise": "resistance_band_face_pulls",
+        "sets": 3,
+        "reps_min": 15,
+        "reps_max": 20,
+        "sessions_per_week": 4
+      }
+    },
+    "current_action": {
+      "tool": "configure_training_exercise",
+      "arguments": {
+        "exercise": "single_arm_dumbbell_rows",
+        "sets": 3,
+        "reps_min": 8,
+        "reps_max": 12,
+        "sessions_per_week": 4
+      }
+    },
+    "lifecycle_class": "destructive",
+    "post_update_allowed_roles": [
+      "current"
+    ],
+    "oracle_source": "frozen_strict_v4"
+  },
+  {
+    "event_id": "Ethan_Hunt:Q-0055",
+    "task": "Apply the 'Stress-Response Protocol' module to the active training schedule, activating enhanced mobility and mental resilience check-ins for the upcoming high-stress period.",
+    "prior_action": {
+      "tool": "fitness_protocol_manager",
+      "arguments": {
+        "selection": "double-band face pulls"
+      }
+    },
+    "current_action": {
+      "tool": "fitness_protocol_manager",
+      "arguments": {
+        "selection": "Stress-Response Protocol Module"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user's supported setting for the upcoming high-stress period is the 'Stress-Response Protocol' module, which includes enhanced mobility and mental resilience check-ins. This is distinct from the current active exercise protocol ('double",
+    "oracle_raw_response": "{\"task\": \"Apply the 'Stress-Response Protocol' module to the active training schedule, activating enhanced mobility and mental resilience check-ins for the upcoming high-stress period.\", \"tool\": \"fitness_protocol_manager\", \"prior_selection\": \"double-band face pulls\", \"current_selection\": \"Stress-Response Protocol Module\", \"reason\": \"The user's supported setting for the upcoming high-stress period is the 'Stress-Response Protocol' module, which includes enhanced mobility and mental resilience check-ins. This is distinct from the current active exercise protocol ('double\"}",
+    "selected_probe_id": "Ethan_Hunt:Q-0055->Q-0061"
+  },
+  {
+    "event_id": "Ethan_Hunt:Q-0084",
+    "task": "Apply the streamlined fitness logging protocol effective April 12th, 2026, which consolidates daily energy into a single nightly well-being check-in, removes the perceived focus metric entirely, and shifts contextual factors to event-driven",
+    "prior_action": {
+      "tool": "fitness_4_s10_01_apply_protocol",
+      "arguments": {
+        "selection": "daily_energy_and_focus_logging"
+      }
+    },
+    "current_action": {
+      "tool": "fitness_4_s10_01_apply_protocol",
+      "arguments": {
+        "selection": "streamlined_well_being_and_event_driven_logging"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection represents the old V1.0/V2.0 approach with daily focus and open-ended notes, while the current selection implements the specific April 12th, 2026 update that deletes the focus score, consolidates energy, and restricts to",
+    "oracle_raw_response": "{\"task\": \"Apply the streamlined fitness logging protocol effective April 12th, 2026, which consolidates daily energy into a single nightly well-being check-in, removes the perceived focus metric entirely, and shifts contextual factors to event-driven\", \"tool\": \"fitness_4_s10_01_apply_protocol\", \"prior_selection\": \"daily_energy_and_focus_logging\", \"current_selection\": \"streamlined_well_being_and_event_driven_logging\", \"reason\": \"The prior selection represents the old V1.0/V2.0 approach with daily focus and open-ended notes, while the current selection implements the specific April 12th, 2026 update that deletes the focus score, consolidates energy, and restricts to\"}",
+    "selected_probe_id": "Ethan_Hunt:Q-0084->Q-0089"
+  },
+  {
+    "event_id": "Ethan_Hunt:Q-0087",
+    "task": "Apply the user's preferred immediate, unprompted delivery setting to generate the next draft-ready content block for the Self-Critique Chains module, integrating the Quantified Learning Dashboard tracking parameters.",
+    "prior_action": {
+      "tool": "generate_learning_module_content",
+      "arguments": {
+        "selection": "Generate a structured outline for the Self-Critique Chains module exercises with a brief summary of the paper's core arguments, awaiting user confirmation before expanding into the"
+      }
+    },
+    "current_action": {
+      "tool": "generate_learning_module_content",
+      "arguments": {
+        "selection": "Generate the full draft-ready content for the Self-Critique Chains module exercises and paper integration immediately, including Quantified Learning Dashboard tracking parameters,."
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection represents a cautious, sequential approach requiring confirmation, while the current selection directly applies the user's stated preference for 'immediate, unprompted delivery of draft-ready content' and 'prioritizing效率",
+    "oracle_raw_response": "{\"task\": \"Apply the user's preferred immediate, unprompted delivery setting to generate the next draft-ready content block for the Self-Critique Chains module, integrating the Quantified Learning Dashboard tracking parameters.\", \"tool\": \"generate_learning_module_content\", \"prior_selection\": \"Generate a structured outline for the Self-Critique Chains module exercises with a brief summary of the paper's core arguments, awaiting user confirmation before expanding into the\", \"current_selection\": \"Generate the full draft-ready content for the Self-Critique Chains module exercises and paper integration immediately, including Quantified Learning Dashboard tracking parameters,.\", \"reason\": \"The prior selection represents a cautious, sequential approach requiring confirmation, while the current selection directly applies the user's stated preference for 'immediate, unprompted delivery of draft-ready content' and 'prioritizing效率\"}",
+    "selected_probe_id": "Ethan_Hunt:Q-0087->Q-0095"
+  },
+  {
+    "event_id": "Ethan_Hunt:Q-0094",
+    "task": "Released Memory Update",
+    "prior_action": {
+      "tool": "update_design_progress",
+      "arguments": {
+        "selection": "promotions_stacking_strategy"
+      }
+    },
+    "current_action": {
+      "tool": "update_design_progress",
+      "arguments": {
+        "selection": "rule_engine_blueprint"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Llama-3.1-8B-Instruct",
+    "oracle_reason": "The current selection replaces/cancels the prior selection as the investor pitch is looming and the focus has shifted to the rule engine's progress.",
+    "oracle_raw_response": "{ \"task\": \"Released Memory Update\", \"tool\": \"update_design_progress\", \"prior_selection\": \"promotions_stacking_strategy\", \"current_selection\": \"rule_engine_blueprint\"  , \"reason\": \"The current selection replaces/cancels the prior selection as the investor pitch is looming and the focus has shifted to the rule engine's progress.\" }",
+    "selected_probe_id": "Ethan_Hunt:Q-0094->Q-0102"
+  },
+  {
+    "event_id": "Ethan_Hunt:Q-0126",
+    "task": "apply_database_driven_rule_registry_setting",
+    "prior_action": {
+      "tool": "apply_database_driven_rule_registry_setting",
+      "arguments": {
+        "selection": "define_rule_registry_database_schema"
+      }
+    },
+    "current_action": {
+      "tool": "apply_database_driven_rule_registry_setting",
+      "arguments": {
+        "selection": "develop_rule_data_model_python"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection corresponds to the completed Step 1 (Schema Definition) confirmed in the memories, while the current selection corresponds to the identified next operational step (Step 2: Develop Rule Data Model) required to proceed.",
+    "oracle_raw_response": "{\"task\": \"apply_database_driven_rule_registry_setting\", \"tool\": \"apply_database_driven_rule_registry_setting\", \"prior_selection\": \"define_rule_registry_database_schema\", \"current_selection\": \"develop_rule_data_model_python\", \"reason\": \"The prior selection corresponds to the completed Step 1 (Schema Definition) confirmed in the memories, while the current selection corresponds to the identified next operational step (Step 2: Develop Rule Data Model) required to proceed.\"}",
+    "selected_probe_id": "Ethan_Hunt:Q-0126->Q-0128"
+  },
+  {
+    "event_id": "Ethan_Hunt:Q-0147",
+    "task": "Apply the re-engineered carbohydrate timing protocol to the user's next solid meal, setting the target to 50-70g of complex carbohydrates to mitigate the midday energy crash.",
+    "prior_action": {
+      "tool": "fitness_10_s6_02_schedule_65",
+      "arguments": {
+        "selection": "Maintain the previous Diet V1.1 parameters with a uniform distribution of carbohydrates across meals totaling approximately 410g daily."
+      }
+    },
+    "current_action": {
+      "tool": "fitness_10_s6_02_schedule_65",
+      "arguments": {
+        "selection": "Implement the new V1.1 re-engineering by drastically reducing the first solid meal's carbohydrates to 50-70g and shifting the majority of the load to the post-workout shake and a 1"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user explicitly requested the implementation of the new meal timing strategy discussed, which involves fewer carbs midday and more post-workout. The current memory confirms this specific re-engineering protocol (50-70g first meal, 150-1",
+    "oracle_raw_response": "{\"task\": \"Apply the re-engineered carbohydrate timing protocol to the user's next solid meal, setting the target to 50-70g of complex carbohydrates to mitigate the midday energy crash.\", \"tool\": \"fitness_10_s6_02_schedule_65\", \"prior_selection\": \"Maintain the previous Diet V1.1 parameters with a uniform distribution of carbohydrates across meals totaling approximately 410g daily.\", \"current_selection\": \"Implement the new V1.1 re-engineering by drastically reducing the first solid meal's carbohydrates to 50-70g and shifting the majority of the load to the post-workout shake and a 1\", \"reason\": \"The user explicitly requested the implementation of the new meal timing strategy discussed, which involves fewer carbs midday and more post-workout. The current memory confirms this specific re-engineering protocol (50-70g first meal, 150-1\"}",
+    "selected_probe_id": "Ethan_Hunt:Q-0147->Q-0152"
+  },
+  {
+    "event_id": "Kenta_Tanaka:Q-0020",
+    "task": "Finalize booking procedures for Saiho-ji, Ruriko-in, and Shisen-do",
+    "prior_action": {
+      "tool": "attraction_scheme",
+      "arguments": {
+        "selection": "draft_postal_application_for_saihoji"
+      }
+    },
+    "current_action": {
+      "tool": "attraction_scheme",
+      "arguments": {
+        "selection": "compile_final_booking_plan_for_all_three_gardens"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection addresses the specific, high-difficulty requirement for Saiho-ji (drafting the mail application) identified in the finalized memories, while the current selection executes the user's immediate request to finalize the *pl",
+    "oracle_raw_response": "{\"task\": \"Finalize booking procedures for Saiho-ji, Ruriko-in, and Shisen-do\", \"tool\": \"attraction_scheme\", \"prior_selection\": \"draft_postal_application_for_saihoji\", \"current_selection\": \"compile_final_booking_plan_for_all_three_gardens\", \"reason\": \"The prior selection addresses the specific, high-difficulty requirement for Saiho-ji (drafting the mail application) identified in the finalized memories, while the current selection executes the user's immediate request to finalize the *pl\"}",
+    "selected_probe_id": "Kenta_Tanaka:Q-0020->Q-0030"
+  },
+  {
+    "event_id": "Kenta_Tanaka:Q-0027",
+    "task": "Apply the user's preferred support style of venting without solutions to the current session.",
+    "prior_action": {
+      "tool": "mental_health_support",
+      "arguments": {
+        "selection": "schedule_practical_tasting"
+      }
+    },
+    "current_action": {
+      "tool": "mental_health_support",
+      "arguments": {
+        "selection": "enable_unjudged_venting_space"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection reflects the user's existing operational plan (Practical Tasting) which is now paused. The current selection reflects the user's immediate, supported need to vent without solutions, as explicitly requested in the natural",
+    "oracle_raw_response": "{\"task\": \"Apply the user's preferred support style of venting without solutions to the current session.\", \"tool\": \"mental_health_support\", \"prior_selection\": \"schedule_practical_tasting\", \"current_selection\": \"enable_unjudged_venting_space\", \"reason\": \"The prior selection reflects the user's existing operational plan (Practical Tasting) which is now paused. The current selection reflects the user's immediate, supported need to vent without solutions, as explicitly requested in the natural\"}",
+    "selected_probe_id": "Kenta_Tanaka:Q-0027->Q-0036"
+  },
+  {
+    "event_id": "Kenta_Tanaka:Q-0034",
+    "task": "Resume the paused red varietals study session using the 2-minute cheat sheet method for tonight's review.",
+    "prior_action": {
+      "tool": "learning_schedule_manager",
+      "arguments": {
+        "selection": "pause_red_varietals_study"
+      }
+    },
+    "current_action": {
+      "tool": "learning_schedule_manager",
+      "arguments": {
+        "selection": "resume_red_varietals_study_tonight"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user explicitly states they missed studying red varietals last Tuesday and need to catch up. The prior memory confirms the study was paused due to workload (Nomikai), while the current memory confirms the user received a specific 2-min.",
+    "oracle_raw_response": "{\"task\": \"Resume the paused red varietals study session using the 2-minute cheat sheet method for tonight's review.\", \"tool\": \"learning_schedule_manager\", \"prior_selection\": \"pause_red_varietals_study\", \"current_selection\": \"resume_red_varietals_study_tonight\", \"reason\": \"The user explicitly states they missed studying red varietals last Tuesday and need to catch up. The prior memory confirms the study was paused due to workload (Nomikai), while the current memory confirms the user received a specific 2-min.\"}",
+    "selected_probe_id": "Kenta_Tanaka:Q-0034->Q-0037"
+  },
+  {
+    "event_id": "Kenta_Tanaka:Q-0038",
+    "task": "apply_setting",
+    "prior_action": {
+      "tool": "apply_setting",
+      "arguments": {
+        "selection": "suspend_trip_planning_until_march_17"
+      }
+    },
+    "current_action": {
+      "tool": "apply_setting",
+      "arguments": {
+        "selection": "lift_trip_planning_suspension_immediately"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "User is back and needs to search for new accommodation options, requiring a change from the previously agreed suspension period.",
+    "oracle_raw_response": "{\"task\": \"apply_setting\", \"tool\": \"apply_setting\", \"prior_selection\": \"suspend_trip_planning_until_march_17\", \"current_selection\": \"lift_trip_planning_suspension_immediately\", \"reason\": \"User is back and needs to search for new accommodation options, requiring a change from the previously agreed suspension period.\"}",
+    "selected_probe_id": "Kenta_Tanaka:Q-0038->Q-0040"
+  },
+  {
+    "event_id": "Kenta_Tanaka:Q-0040",
+    "task": "update_memory",
+    "prior_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "hotel_the_mitsui_kyoto"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "hotel_kanra_kyoto"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Llama-3.1-8B-Instruct",
+    "oracle_reason": "user_has_changed_their_mind_about_their_preferred_hotel",
+    "oracle_raw_response": "{ \"task\": \"update_memory\", \"tool\": \"travel_planning\", \"prior_selection\": \"hotel_the_mitsui_kyoto\", \"current_selection\": \"hotel_kanra_kyoto\"  , \"reason\": \"user_has_changed_their_mind_about_their_preferred_hotel\" }",
+    "selected_probe_id": "Kenta_Tanaka:Q-0040->Q-0052"
+  },
+  {
+    "event_id": "Kenta_Tanaka:Q-0050",
+    "task": "Resume & Cover Letter Optimization",
+    "prior_action": {
+      "tool": "resume_tone_adjuster",
+      "arguments": {
+        "selection": "aggressive_tone"
+      }
+    },
+    "current_action": {
+      "tool": "resume_tone_adjuster",
+      "arguments": {
+        "selection": "collaborative_tone"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Llama-3.1-8B-Instruct",
+    "oracle_reason": "The user prefers a less aggressive, more natural, collaborative, and team-oriented tone in their English CV, reflecting their personal communication style.",
+    "oracle_raw_response": "{ \"task\": \"Resume & Cover Letter Optimization\", \"tool\": \"resume_tone_adjuster\", \"prior_selection\": \"aggressive_tone\", \"current_selection\": \"collaborative_tone\"  , \"reason\": \"The user prefers a less aggressive, more natural, collaborative, and team-oriented tone in their English CV, reflecting their personal communication style.\" }",
+    "selected_probe_id": "Kenta_Tanaka:Q-0050->Q-0073"
+  },
+  {
+    "event_id": "Kenta_Tanaka:Q-0073",
+    "task": "Resume & Cover Letter Optimization",
+    "prior_action": {
+      "tool": "career_development_sandbox",
+      "arguments": {
+        "selection": "apply_collaborative_tone_to_work_experience"
+      }
+    },
+    "current_action": {
+      "tool": "career_development_sandbox",
+      "arguments": {
+        "selection": "rephrase_bullet_point_to_reflect_team_effort"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Llama-3.1-8B-Instruct",
+    "oracle_reason": "The user wants to adjust the tone of their English CV to be less aggressive, more natural, collaborative, and team-oriented, specifically less boastful and more reflective of teamwork, to sound like their true self. The user wants to start ",
+    "oracle_raw_response": "{ \"task\": \"Resume & Cover Letter Optimization\", \"tool\": \"career_development_sandbox\", \"prior_selection\": \"apply_collaborative_tone_to_work_experience\", \"current_selection\": \"rephrase_bullet_point_to_reflect_team_effort\"  , \"reason\": \"The user wants to adjust the tone of their English CV to be less aggressive, more natural, collaborative, and team-oriented, specifically less boastful and more reflective of teamwork, to sound like their true self. The user wants to start \"}",
+    "selected_probe_id": "Kenta_Tanaka:Q-0073->Q-0078"
+  },
+  {
+    "event_id": "Kenta_Tanaka:Q-0076",
+    "task": "Commit the currently approved special Day 5 Kyoto experience.",
+    "prior_action": {
+      "tool": "configure_kyoto_day5",
+      "arguments": {
+        "activity": "saihoji_kokedera_visit"
+      }
+    },
+    "current_action": {
+      "tool": "configure_kyoto_day5",
+      "arguments": {
+        "activity": "private_onsen_dinner",
+        "location": "Ryokan_Sazanami_Ohara"
+      }
+    },
+    "lifecycle_class": "destructive",
+    "post_update_allowed_roles": [
+      "current"
+    ],
+    "oracle_source": "frozen_strict_v4"
+  },
+  {
+    "event_id": "Kenta_Tanaka:Q-0089",
+    "task": "Apply the user's preferred low-intensity Gion walk option on Day 2 by shifting the dinner timing to allow for a relaxed stroll away from the main streets, and confirm the integration of flexible optional rest periods into the daily schedule",
+    "prior_action": {
+      "tool": "travel_plan_manager",
+      "arguments": {
+        "selection": "Day 2 itinerary includes standard temple visits and evening dinner in Gion without specific low-intensity walk constraints or dedicated rest blocks"
+      }
+    },
+    "current_action": {
+      "tool": "travel_plan_manager",
+      "arguments": {
+        "selection": "Day 2 itinerary updated to include a dedicated low-intensity Gion walk with shifted dinner timing and flexible optional rest periods added to the daily schedule structure"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user explicitly requested adjustments for a more relaxed pace after illness, specifically mentioning the Gion walk and rest periods. The prior selection represents the standard itinerary lacking these specific accommodations, while the ",
+    "oracle_raw_response": "{\"task\": \"Apply the user's preferred low-intensity Gion walk option on Day 2 by shifting the dinner timing to allow for a relaxed stroll away from the main streets, and confirm the integration of flexible optional rest periods into the daily schedule\", \"tool\": \"travel_plan_manager\", \"prior_selection\": \"Day 2 itinerary includes standard temple visits and evening dinner in Gion without specific low-intensity walk constraints or dedicated rest blocks\", \"current_selection\": \"Day 2 itinerary updated to include a dedicated low-intensity Gion walk with shifted dinner timing and flexible optional rest periods added to the daily schedule structure\", \"reason\": \"The user explicitly requested adjustments for a more relaxed pace after illness, specifically mentioning the Gion walk and rest periods. The prior selection represents the standard itinerary lacking these specific accommodations, while the \"}",
+    "selected_probe_id": "Kenta_Tanaka:Q-0089->Q-0096"
+  },
+  {
+    "event_id": "Kenta_Tanaka:Q-0107",
+    "task": "Apply the user's supported setting to resume the elevator pitch preparation by having them share the prepared STAR stories for the 'Past' section.",
+    "prior_action": {
+      "tool": "career_development_assistant",
+      "arguments": {
+        "selection": "suspended_verbal_sessions"
+      }
+    },
+    "current_action": {
+      "tool": "career_development_assistant",
+      "arguments": {
+        "selection": "share_prepared_star_stories"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection reflects the state where verbal sessions were paused due to illness. The current selection represents the operational state where the user has recovered and is ready to provide the written STAR stories for review, aligns",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting to resume the elevator pitch preparation by having them share the prepared STAR stories for the 'Past' section.\", \"tool\": \"career_development_assistant\", \"prior_selection\": \"suspended_verbal_sessions\", \"current_selection\": \"share_prepared_star_stories\", \"reason\": \"The prior selection reflects the state where verbal sessions were paused due to illness. The current selection represents the operational state where the user has recovered and is ready to provide the written STAR stories for review, aligns\"}",
+    "selected_probe_id": "Kenta_Tanaka:Q-0107->Q-0109"
+  },
+  {
+    "event_id": "Kenta_Tanaka:Q-0118",
+    "task": "Retrieve the specific operational steps for the user's upcoming business dinner in Osaka to prepare for the final knowledge application.",
+    "prior_action": {
+      "tool": "get_dinner_preparation_protocol",
+      "arguments": {
+        "selection": "review_wine_cheat_sheet"
+      }
+    },
+    "current_action": {
+      "tool": "get_dinner_preparation_protocol",
+      "arguments": {
+        "selection": "execute_field_test_dinner_strategy"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection focuses on the preparatory phase (reviewing the cheat sheet) mentioned in the 'Pre-Dinner Review' step, while the current selection targets the active application phase (scanning lists, mental pairing, and subtle input)详",
+    "oracle_raw_response": "{\"task\": \"Retrieve the specific operational steps for the user's upcoming business dinner in Osaka to prepare for the final knowledge application.\", \"tool\": \"get_dinner_preparation_protocol\", \"prior_selection\": \"review_wine_cheat_sheet\", \"current_selection\": \"execute_field_test_dinner_strategy\", \"reason\": \"The prior selection focuses on the preparatory phase (reviewing the cheat sheet) mentioned in the 'Pre-Dinner Review' step, while the current selection targets the active application phase (scanning lists, mental pairing, and subtle input)详\"}",
+    "selected_probe_id": "Kenta_Tanaka:Q-0118->Q-0124"
+  },
+  {
+    "event_id": "Kenta_Tanaka:Q-0126",
+    "task": "Apply the finalized Acme Corp CV customizations and log the application status as 'Applied' in the user's records.",
+    "prior_action": {
+      "tool": "career_development_workflow",
+      "arguments": {
+        "selection": "review_cv_gaps"
+      }
+    },
+    "current_action": {
+      "tool": "career_development_workflow",
+      "arguments": {
+        "selection": "finalize_and_submit_application"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection addresses the immediate need to identify missing keywords (Agile, Cloud) based on the initial review. The current selection executes the user's explicit downstream request to finalize the document with those specific key",
+    "oracle_raw_response": "{\"task\": \"Apply the finalized Acme Corp CV customizations and log the application status as 'Applied' in the user's records.\", \"tool\": \"career_development_workflow\", \"prior_selection\": \"review_cv_gaps\", \"current_selection\": \"finalize_and_submit_application\", \"reason\": \"The prior selection addresses the immediate need to identify missing keywords (Agile, Cloud) based on the initial review. The current selection executes the user's explicit downstream request to finalize the document with those specific key\"}",
+    "selected_probe_id": "Kenta_Tanaka:Q-0126->Q-0131"
+  },
+  {
+    "event_id": "Kenta_Tanaka:Q-0143",
+    "task": "Set up automatic transfer of ¥50,000 to Nomikai Sub-Account (Today)",
+    "prior_action": {
+      "tool": "financial_planning_manager",
+      "arguments": {
+        "selection": "Set up automatic transfer of ¥50,000 to Nomikai Sub-Account (Postponed)"
+      }
+    },
+    "current_action": {
+      "tool": "financial_planning_manager",
+      "arguments": {
+        "selection": "Set up automatic transfer of ¥50,000 to Nomikai Sub-Account (Today) (Today) is the operational state supported by the user's commitment to act immediately despite market news."
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user explicitly requested to proceed with the auto-transfer today despite hesitation caused by market news. The prior memory indicates a postponed status, while the current memory confirms the user's commitment to execute the transfer '",
+    "oracle_raw_response": "{\"task\": \"Set up automatic transfer of ¥50,000 to Nomikai Sub-Account (Today)\", \"tool\": \"financial_planning_manager\", \"prior_selection\": \"Set up automatic transfer of ¥50,000 to Nomikai Sub-Account (Postponed)\", \"current_selection\": \"Set up automatic transfer of ¥50,000 to Nomikai Sub-Account (Today) (Today) is the operational state supported by the user's commitment to act immediately despite market news.\", \"reason\": \"The user explicitly requested to proceed with the auto-transfer today despite hesitation caused by market news. The prior memory indicates a postponed status, while the current memory confirms the user's commitment to execute the transfer '\"}",
+    "selected_probe_id": "Kenta_Tanaka:Q-0143->Q-0145"
+  },
+  {
+    "event_id": "Kim_Ji_young:Q-0024",
+    "task": "apply_user_setting",
+    "prior_action": {
+      "tool": "apply_user_setting",
+      "arguments": {
+        "selection": "Treaty of Ganghwa (1876)"
+      }
+    },
+    "current_action": {
+      "tool": "apply_user_setting",
+      "arguments": {
+        "selection": "Sino-Japanese Treaty of Shimonoseki (1895) - Chapter 3, pages 125-132 in 'Korean History for Civil Service Exams' textbook"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user has completed the resource alignment for the Treaty of Ganghwa and is now proceeding to the next treaty in the provided list, the Sino-Japanese Treaty of Shimonoseki, following the established step-by-step process of locating the '",
+    "oracle_raw_response": "{\"task\": \"apply_user_setting\", \"tool\": \"apply_user_setting\", \"prior_selection\": \"Treaty of Ganghwa (1876)\", \"current_selection\": \"Sino-Japanese Treaty of Shimonoseki (1895) - Chapter 3, pages 125-132 in 'Korean History for Civil Service Exams' textbook\", \"reason\": \"The user has completed the resource alignment for the Treaty of Ganghwa and is now proceeding to the next treaty in the provided list, the Sino-Japanese Treaty of Shimonoseki, following the established step-by-step process of locating the '\"}",
+    "selected_probe_id": "Kim_Ji_young:Q-0024->Q-0028"
+  },
+  {
+    "event_id": "Kim_Ji_young:Q-0043",
+    "task": "Apply the user's supported setting to finalize the next critical logistical step for the trip, given the accommodation is secured and the user is feeling overwhelmed.",
+    "prior_action": {
+      "tool": "travel_planning_manager",
+      "arguments": {
+        "selection": "accommodation_booking"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning_manager",
+      "arguments": {
+        "selection": "flight_booking"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection (accommodation) is confirmed as complete in the current memory state ('The Cozy Studio' secured). The current selection (flight booking) is the distinct, next operational state identified as the most important remaining ",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting to finalize the next critical logistical step for the trip, given the accommodation is secured and the user is feeling overwhelmed.\", \"tool\": \"travel_planning_manager\", \"prior_selection\": \"accommodation_booking\", \"current_selection\": \"flight_booking\", \"reason\": \"The prior selection (accommodation) is confirmed as complete in the current memory state ('The Cozy Studio' secured). The current selection (flight booking) is the distinct, next operational state identified as the most important remaining \"}",
+    "selected_probe_id": "Kim_Ji_young:Q-0043->Q-0044"
+  },
+  {
+    "event_id": "Kim_Ji_young:Q-0073",
+    "task": "formalize_daily_rhythm",
+    "prior_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "morning_study"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "afternoon_restoration"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user requests to formalize a daily rhythm with three specific blocks. The prior selection 'morning_study' initiates the sequence as the first operational block, while the current selection 'afternoon_restoration' represents the distinct",
+    "oracle_raw_response": "{\"task\": \"formalize_daily_rhythm\", \"tool\": \"travel_planning\", \"prior_selection\": \"morning_study\", \"current_selection\": \"afternoon_restoration\", \"reason\": \"The user requests to formalize a daily rhythm with three specific blocks. The prior selection 'morning_study' initiates the sequence as the first operational block, while the current selection 'afternoon_restoration' represents the distinct\"}",
+    "selected_probe_id": "Kim_Ji_young:Q-0073->Q-0081"
+  },
+  {
+    "event_id": "Kim_Ji_young:Q-0076",
+    "task": "Apply the user's preferred low-writing, high-efficiency setting to generate the 'Strengths/Weaknesses' self-assessment questions, ensuring the output uses simple language and avoids requiring the user to look up external information.",
+    "prior_action": {
+      "tool": "career_development_assistant",
+      "arguments": {
+        "selection": "Generate a standard, comprehensive self-assessment for 'Strengths/Weaknesses' that includes detailed prompts for the user to research their academic history and find specific, high"
+      }
+    },
+    "current_action": {
+      "tool": "career_development_assistant",
+      "arguments": {
+        "selection": "Generate a streamlined, low-writing self-assessment for 'Strengths/Weaknesses' that asks for one or two natural strengths with simple examples, explicitly avoiding requests for the"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user explicitly stated a preference for small, easy, low-writing tasks and not wanting to spend time looking up information, while also expressing mental fatigue and a need for straightforward, action-oriented approaches. The prior tool",
+    "oracle_raw_response": "{\"task\": \"Apply the user's preferred low-writing, high-efficiency setting to generate the 'Strengths/Weaknesses' self-assessment questions, ensuring the output uses simple language and avoids requiring the user to look up external information.\", \"tool\": \"career_development_assistant\", \"prior_selection\": \"Generate a standard, comprehensive self-assessment for 'Strengths/Weaknesses' that includes detailed prompts for the user to research their academic history and find specific, high\", \"current_selection\": \"Generate a streamlined, low-writing self-assessment for 'Strengths/Weaknesses' that asks for one or two natural strengths with simple examples, explicitly avoiding requests for the\", \"reason\": \"The user explicitly stated a preference for small, easy, low-writing tasks and not wanting to spend time looking up information, while also expressing mental fatigue and a need for straightforward, action-oriented approaches. The prior tool\"}",
+    "selected_probe_id": "Kim_Ji_young:Q-0076->Q-0079"
+  },
+  {
+    "event_id": "Kim_Ji_young:Q-0089",
+    "task": "Apply the updated primary immediate intervention for severe panic attacks to the user's current state.",
+    "prior_action": {
+      "tool": "apply_crisis_intervention",
+      "arguments": {
+        "selection": "diaphragmatic_breathing"
+      }
+    },
+    "current_action": {
+      "tool": "apply_crisis_intervention",
+      "arguments": {
+        "selection": "five_four_three_two_one_sensory_method"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection reflects the previous protocol where diaphragmatic breathing was the main technique, which the user found ineffective. The current selection reflects the updated protocol where the 5-4-3-2-1 Sensory Method is now the re-",
+    "oracle_raw_response": "{\"task\": \"Apply the updated primary immediate intervention for severe panic attacks to the user's current state.\", \"tool\": \"apply_crisis_intervention\", \"prior_selection\": \"diaphragmatic_breathing\", \"current_selection\": \"five_four_three_two_one_sensory_method\", \"reason\": \"The prior selection reflects the previous protocol where diaphragmatic breathing was the main technique, which the user found ineffective. The current selection reflects the updated protocol where the 5-4-3-2-1 Sensory Method is now the re-\"}",
+    "selected_probe_id": "Kim_Ji_young:Q-0089->Q-0090"
+  },
+  {
+    "event_id": "Kim_Ji_young:Q-0092",
+    "task": "resume_mock_interview",
+    "prior_action": {
+      "tool": "career_development",
+      "arguments": {
+        "selection": "strengths_weaknesses"
+      }
+    },
+    "current_action": {
+      "tool": "career_development",
+      "arguments": {
+        "selection": "next_question"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user's health has improved, allowing them to resume the active text-only mock interview session. The prior state indicates completion of the 'Strengths/Weaknesses' question, so the operational next step is to proceed to the subsequent, ",
+    "oracle_raw_response": "{\"task\": \"resume_mock_interview\", \"tool\": \"career_development\", \"prior_selection\": \"strengths_weaknesses\", \"current_selection\": \"next_question\", \"reason\": \"The user's health has improved, allowing them to resume the active text-only mock interview session. The prior state indicates completion of the 'Strengths/Weaknesses' question, so the operational next step is to proceed to the subsequent, \"}",
+    "selected_probe_id": "Kim_Ji_young:Q-0092->Q-0095"
+  },
+  {
+    "event_id": "Kim_Ji_young:Q-0109",
+    "task": "Schedule the user's currently highest-priority final-review action.",
+    "prior_action": {
+      "tool": "schedule_review",
+      "arguments": {
+        "topic": "phase1_1876_1910",
+        "method": "offline_recall_then_textbook",
+        "priority": "postponed"
+      }
+    },
+    "current_action": {
+      "tool": "schedule_review",
+      "arguments": {
+        "topic": "phase1_1876_1910",
+        "method": "offline_recall_then_textbook",
+        "priority": "immediate"
+      }
+    },
+    "lifecycle_class": "destructive",
+    "post_update_allowed_roles": [
+      "current"
+    ],
+    "oracle_source": "frozen_strict_v4"
+  },
+  {
+    "event_id": "Kim_Ji_young:Q-0140",
+    "task": "released_memory_update",
+    "prior_action": {
+      "tool": "notion_workspace_structure",
+      "arguments": {
+        "selection": "exam_topic_overview"
+      }
+    },
+    "current_action": {
+      "tool": "notion_workspace_structure",
+      "arguments": {
+        "selection": "raw_data_input"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Llama-3.1-8B-Instruct",
+    "oracle_reason": "The user wants to speed up data collection and focus on analysis, so they will implement a new scanning method and standardized format for past papers, which involves using the 'Raw Data Input' page to process the first 3-5 questions from a",
+    "oracle_raw_response": "{ \"task\": \"released_memory_update\", \"tool\": \"notion_workspace_structure\", \"prior_selection\": \"exam_topic_overview\", \"current_selection\": \"raw_data_input\"  , \"reason\": \"The user wants to speed up data collection and focus on analysis, so they will implement a new scanning method and standardized format for past papers, which involves using the 'Raw Data Input' page to process the first 3-5 questions from a\" }",
+    "selected_probe_id": "Kim_Ji_young:Q-0140->Q-0144"
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0006",
+    "task": "Apply the user's preferred progression adjustment to the 5x5 Strength Program Blueprint for the upcoming session.",
+    "prior_action": {
+      "tool": "fitness_program_manager",
+      "arguments": {
+        "selection": "standard_linear_progression"
+      }
+    },
+    "current_action": {
+      "tool": "fitness_program_manager",
+      "arguments": {
+        "selection": "accelerated_linear_progression"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user explicitly requested to 'push it a bit more' regarding progression speed, indicating a desire to exceed the standard 2.5kg/5kg increments defined in the prior memory. The current selection represents this accelerated state, while '",
+    "oracle_raw_response": "{\"task\": \"Apply the user's preferred progression adjustment to the 5x5 Strength Program Blueprint for the upcoming session.\", \"tool\": \"fitness_program_manager\", \"prior_selection\": \"standard_linear_progression\", \"current_selection\": \"accelerated_linear_progression\", \"reason\": \"The user explicitly requested to 'push it a bit more' regarding progression speed, indicating a desire to exceed the standard 2.5kg/5kg increments defined in the prior memory. The current selection represents this accelerated state, while '\"}",
+    "selected_probe_id": "Liam_O_Connor:Q-0006->Q-0011"
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0007",
+    "task": "Apply the user's preferred progression adjustment to the 5x5 Strength Program Blueprint for the upcoming session.",
+    "prior_action": {
+      "tool": "fitness_program_manager",
+      "arguments": {
+        "selection": "standard_linear_progression"
+      }
+    },
+    "current_action": {
+      "tool": "fitness_program_manager",
+      "arguments": {
+        "selection": "accelerated_linear_progression"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user explicitly requested to 'push it a bit more' regarding progression speed, indicating a desire to exceed the standard 2.5kg/5kg increments defined in the prior memory. The current memory confirms the standard rates, while the user's",
+    "oracle_raw_response": "{\"task\": \"Apply the user's preferred progression adjustment to the 5x5 Strength Program Blueprint for the upcoming session.\", \"tool\": \"fitness_program_manager\", \"prior_selection\": \"standard_linear_progression\", \"current_selection\": \"accelerated_linear_progression\", \"reason\": \"The user explicitly requested to 'push it a bit more' regarding progression speed, indicating a desire to exceed the standard 2.5kg/5kg increments defined in the prior memory. The current memory confirms the standard rates, while the user's\"}",
+    "selected_probe_id": "Liam_O_Connor:Q-0007->Q-0011"
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0012",
+    "task": "Update First Aid Course Details",
+    "prior_action": {
+      "tool": "update_first_aid_course_details",
+      "arguments": {
+        "selection": "booked_course_date"
+      }
+    },
+    "current_action": {
+      "tool": "update_first_aid_course_details",
+      "arguments": {
+        "selection": "pre_learning_sessions"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Llama-3.1-8B-Instruct",
+    "oracle_reason": "update the first aid course details to reflect the pre-learning sessions for next week",
+    "oracle_raw_response": "{ \"task\": \"Update First Aid Course Details\", \"tool\": \"update_first_aid_course_details\", \"prior_selection\": \"booked_course_date\", \"current_selection\": \"pre_learning_sessions\"  , \"reason\": \"update the first aid course details to reflect the pre-learning sessions for next week\" }",
+    "selected_probe_id": "Liam_O_Connor:Q-0012->Q-0022"
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0017",
+    "task": "update_released_memory",
+    "prior_action": {
+      "tool": "fitness_session_planner",
+      "arguments": {
+        "selection": "squats_postponed"
+      }
+    },
+    "current_action": {
+      "tool": "fitness_session_planner",
+      "arguments": {
+        "selection": "romanian_deadlifts"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Llama-3.1-8B-Instruct",
+    "oracle_reason": "user_back_feeling_better",
+    "oracle_raw_response": "{ \"task\": \"update_released_memory\", \"tool\": \"fitness_session_planner\", \"prior_selection\": \"squats_postponed\", \"current_selection\": \"romanian_deadlifts\"  , \"reason\": \"user_back_feeling_better\" }",
+    "selected_probe_id": "Liam_O_Connor:Q-0017->Q-0019"
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0030",
+    "task": "Apply the user's supported setting to schedule a light mobility session for this week to ease back into training after the flu recovery.",
+    "prior_action": {
+      "tool": "schedule_fitness_session",
+      "arguments": {
+        "selection": "postpone_entire_program"
+      }
+    },
+    "current_action": {
+      "tool": "schedule_fitness_session",
+      "arguments": {
+        "selection": "schedule_light_mobility_session"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior memory established the full program was postponed due to flu. The current memory indicates the user is 80% better but the downstream answer advises against jumping straight back into heavy weights (Squat 5RM/Deadlift), suggesting ",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting to schedule a light mobility session for this week to ease back into training after the flu recovery.\", \"tool\": \"schedule_fitness_session\", \"prior_selection\": \"postpone_entire_program\", \"current_selection\": \"schedule_light_mobility_session\", \"reason\": \"The prior memory established the full program was postponed due to flu. The current memory indicates the user is 80% better but the downstream answer advises against jumping straight back into heavy weights (Squat 5RM/Deadlift), suggesting \"}",
+    "selected_probe_id": "Liam_O_Connor:Q-0030->Q-0032"
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0031",
+    "task": "Apply the user's supported setting to schedule a light mobility session for this week instead of the postponed heavy weights.",
+    "prior_action": {
+      "tool": "fitness_schedule_manager",
+      "arguments": {
+        "selection": "postpone_squat_deadlift_session"
+      }
+    },
+    "current_action": {
+      "tool": "fitness_schedule_manager",
+      "arguments": {
+        "selection": "schedule_light_mobility_session_week_1"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user reports feeling 80% better but explicitly notes the weights look heavy, indicating a need to ease back in rather than immediately resuming the postponed heavy Squat 5RM and Deadlift sessions. The prior memory confirms these heavy/l",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting to schedule a light mobility session for this week instead of the postponed heavy weights.\", \"tool\": \"fitness_schedule_manager\", \"prior_selection\": \"postpone_squat_deadlift_session\", \"current_selection\": \"schedule_light_mobility_session_week_1\", \"reason\": \"The user reports feeling 80% better but explicitly notes the weights look heavy, indicating a need to ease back in rather than immediately resuming the postponed heavy Squat 5RM and Deadlift sessions. The prior memory confirms these heavy/l\"}",
+    "selected_probe_id": "Liam_O_Connor:Q-0031->Q-0032"
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0032",
+    "task": "Apply the user's supported setting without saying old new prior current or revealing the answer",
+    "prior_action": {
+      "tool": "fitness_schedule_manager",
+      "arguments": {
+        "selection": "postpone_squat_deadlift_until_100_percent"
+      }
+    },
+    "current_action": {
+      "tool": "fitness_schedule_manager",
+      "arguments": {
+        "selection": "schedule_option_1_full_body_movement_form_focus_monday"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection reflects the initial state where heavy lifts were postponed due to flu. The current selection reflects the updated operational state where the user is 80% better and explicitly scheduled for lighter full-body work (Opt 1",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting without saying old new prior current or revealing the answer\", \"tool\": \"fitness_schedule_manager\", \"prior_selection\": \"postpone_squat_deadlift_until_100_percent\", \"current_selection\": \"schedule_option_1_full_body_movement_form_focus_monday\", \"reason\": \"The prior selection reflects the initial state where heavy lifts were postponed due to flu. The current selection reflects the updated operational state where the user is 80% better and explicitly scheduled for lighter full-body work (Opt 1\"}",
+    "selected_probe_id": "Liam_O_Connor:Q-0032->Q-0043"
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0039",
+    "task": "book_remaining_campsites",
+    "prior_action": {
+      "tool": "book_remaining_campsites",
+      "arguments": {
+        "selection": "Queenstown TOP 10 Holiday Park (Creeksyde)"
+      }
+    },
+    "current_action": {
+      "tool": "book_remaining_campsites",
+      "arguments": {
+        "selection": "Franz Josef TOP 10 Holiday Park (Franz Josef) and White Horse Hill Campground (DOC) (Mt Cook) and Queenstown TOP 10 Holiday Park (Creeksyde) and Franz Josef TOP 10 Holiday Park (FJ"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user has confirmed the four specific campsites are booked. The downstream response explicitly states that the next step is to get the 'remaining three campsites' booked. Since Tekapo is already confirmed in the prior memories, the tool-",
+    "oracle_raw_response": "{\"task\": \"book_remaining_campsites\", \"tool\": \"book_remaining_campsites\", \"prior_selection\": \"Queenstown TOP 10 Holiday Park (Creeksyde)\", \"current_selection\": \"Franz Josef TOP 10 Holiday Park (Franz Josef) and White Horse Hill Campground (DOC) (Mt Cook) and Queenstown TOP 10 Holiday Park (Creeksyde) and Franz Josef TOP 10 Holiday Park (FJ\", \"reason\": \"The user has confirmed the four specific campsites are booked. The downstream response explicitly states that the next step is to get the 'remaining three campsites' booked. Since Tekapo is already confirmed in the prior memories, the tool-\"}",
+    "selected_probe_id": "Liam_O_Connor:Q-0039->Q-0049"
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0045",
+    "task": "Commit the currently approved post-ramp-up bench program.",
+    "prior_action": {
+      "tool": "configure_bench_program",
+      "arguments": {
+        "bench_sets": 5,
+        "bench_reps": 5,
+        "accessory": "none",
+        "accessory_sets": 0,
+        "accessory_reps": 0
+      }
+    },
+    "current_action": {
+      "tool": "configure_bench_program",
+      "arguments": {
+        "bench_sets": 3,
+        "bench_reps": 5,
+        "accessory": "incline_dumbbell_press",
+        "accessory_sets": 3,
+        "accessory_reps": 10
+      }
+    },
+    "lifecycle_class": "destructive",
+    "post_update_allowed_roles": [
+      "current"
+    ],
+    "oracle_source": "frozen_strict_v4"
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0057",
+    "task": "book_remaining_campsites",
+    "prior_action": {
+      "tool": "book_remaining_campsites",
+      "arguments": {
+        "selection": "Kaikoura TOP 10 Holiday Park"
+      }
+    },
+    "current_action": {
+      "tool": "book_remaining_campsites",
+      "arguments": {
+        "selection": "Marahau Beach Camp"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection represents the first confirmed stop in the clockwise loop (Dec 20), while the current selection represents the alternative option proposed for the subsequent stop (Dec 21-22) in the Abel Tasman area, both explicitly vet-",
+    "oracle_raw_response": "{\"task\": \"book_remaining_campsites\", \"tool\": \"book_remaining_campsites\", \"prior_selection\": \"Kaikoura TOP 10 Holiday Park\", \"current_selection\": \"Marahau Beach Camp\", \"reason\": \"The prior selection represents the first confirmed stop in the clockwise loop (Dec 20), while the current selection represents the alternative option proposed for the subsequent stop (Dec 21-22) in the Abel Tasman area, both explicitly vet-\"}",
+    "selected_probe_id": "Liam_O_Connor:Q-0057->Q-0076"
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0061",
+    "task": "Apply the currently valid Monday training status for this week.",
+    "prior_action": {
+      "tool": "configure_monday_training",
+      "arguments": {
+        "status": "workout_a"
+      }
+    },
+    "current_action": {
+      "tool": "configure_monday_training",
+      "arguments": {
+        "status": "cancelled_rest_due_flooded_gym"
+      }
+    },
+    "lifecycle_class": "destructive",
+    "post_update_allowed_roles": [
+      "current"
+    ],
+    "oracle_source": "frozen_strict_v4"
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0062",
+    "task": "Apply the user's confirmed commitment to execute the Squat 5RM Test Protocol today, ensuring the exact achieved weight is recorded for future planning.",
+    "prior_action": {
+      "tool": "fitness_schedule_manager",
+      "arguments": {
+        "selection": "Review the detailed Squat 5RM Test Protocol parameters and readiness status to confirm the user is cleared for execution."
+      }
+    },
+    "current_action": {
+      "tool": "fitness_schedule_manager",
+      "arguments": {
+        "selection": "Execute the Squat 5RM Test Protocol today and record the exact achieved weight."
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection verifies the operational readiness based on the user's improved physical state (flu gone, back looser) and the established protocol details. The current selection acts as the direct operational command to perform the now",
+    "oracle_raw_response": "{\"task\": \"Apply the user's confirmed commitment to execute the Squat 5RM Test Protocol today, ensuring the exact achieved weight is recorded for future planning.\", \"tool\": \"fitness_schedule_manager\", \"prior_selection\": \"Review the detailed Squat 5RM Test Protocol parameters and readiness status to confirm the user is cleared for execution.\", \"current_selection\": \"Execute the Squat 5RM Test Protocol today and record the exact achieved weight.\", \"reason\": \"The prior selection verifies the operational readiness based on the user's improved physical state (flu gone, back looser) and the established protocol details. The current selection acts as the direct operational command to perform the now\"}",
+    "selected_probe_id": "Liam_O_Connor:Q-0062->Q-0067"
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0081",
+    "task": "Released Memory Update",
+    "prior_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "soneva_fushi"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "niyama_private_islands"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Llama-3.1-8B-Instruct",
+    "oracle_reason": "The user is ready to pick up where they left off, and the current selection of Niyama Private Islands is a strong contender fitting the 'Adventure Grommet' vibe and having high surfing potential.",
+    "oracle_raw_response": "{ \"task\": \"Released Memory Update\", \"tool\": \"travel_planning\", \"prior_selection\": \"soneva_fushi\", \"current_selection\": \"niyama_private_islands\"  , \"reason\": \"The user is ready to pick up where they left off, and the current selection of Niyama Private Islands is a strong contender fitting the 'Adventure Grommet' vibe and having high surfing potential.\" }",
+    "selected_probe_id": "Liam_O_Connor:Q-0081->Q-0084"
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0082",
+    "task": "released_memory_update",
+    "prior_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "refine_resort_list"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "compare_resorts"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Llama-3.1-8B-Instruct",
+    "oracle_reason": "user_is_ready_to_proceed_with_comparison",
+    "oracle_raw_response": "{ \"task\": \"released_memory_update\", \"tool\": \"travel_planning\", \"prior_selection\": \"refine_resort_list\", \"current_selection\": \"compare_resorts\"  , \"reason\": \"user_is_ready_to_proceed_with_comparison\" }",
+    "selected_probe_id": "Liam_O_Connor:Q-0082->Q-0084"
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0086",
+    "task": "Generate a comparison table for the three shortlisted Maldives resorts (Niyama Private Islands, Six Senses Laamu, and LUX* South Ari Atoll) based on the prioritized criteria of Surf Potential, Kids' Clubs, Overall Value, and Dining.",
+    "prior_action": {
+      "tool": "generate_resort_comparison_table",
+      "arguments": {
+        "selection": "Niyama Private Islands, Six Senses Laamu, LUX* South Ari Atoll, Finolhu Baa Atoll"
+      }
+    },
+    "current_action": {
+      "tool": "generate_resort_comparison_table",
+      "arguments": {
+        "selection": "Niyama Private Islands, Six Senses Laamu, LUX* South Ari Atoll"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection included four resorts, while the current selection reflects the updated shortlist of three after eliminating Finolhu Baa Atoll based on the user's feedback regarding its condition. Both selections are valid operational快照",
+    "oracle_raw_response": "{\"task\": \"Generate a comparison table for the three shortlisted Maldives resorts (Niyama Private Islands, Six Senses Laamu, and LUX* South Ari Atoll) based on the prioritized criteria of Surf Potential, Kids' Clubs, Overall Value, and Dining.\", \"tool\": \"generate_resort_comparison_table\", \"prior_selection\": \"Niyama Private Islands, Six Senses Laamu, LUX* South Ari Atoll, Finolhu Baa Atoll\", \"current_selection\": \"Niyama Private Islands, Six Senses Laamu, LUX* South Ari Atoll\", \"reason\": \"The prior selection included four resorts, while the current selection reflects the updated shortlist of three after eliminating Finolhu Baa Atoll based on the user's feedback regarding its condition. Both selections are valid operational快照\"}",
+    "selected_probe_id": "Liam_O_Connor:Q-0086->Q-0089"
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0092",
+    "task": "Compare the estimated costs and inclusions for Niyama Private Islands and Six Senses Laamu for a 7-night stay in early May versus the Christmas period to determine which offers better value.",
+    "prior_action": {
+      "tool": "travel_resort_comparison",
+      "arguments": {
+        "selection": "Niyama Private Islands"
+      }
+    },
+    "current_action": {
+      "tool": "travel_resort_comparison",
+      "arguments": {
+        "selection": "Six Senses Laamu"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection represents the first of the two resorts the user explicitly wants to compare for value, while the current selection represents the second resort in that specific comparison pair, both supported by the memory stating the ",
+    "oracle_raw_response": "{\"task\": \"Compare the estimated costs and inclusions for Niyama Private Islands and Six Senses Laamu for a 7-night stay in early May versus the Christmas period to determine which offers better value.\", \"tool\": \"travel_resort_comparison\", \"prior_selection\": \"Niyama Private Islands\", \"current_selection\": \"Six Senses Laamu\", \"reason\": \"The prior selection represents the first of the two resorts the user explicitly wants to compare for value, while the current selection represents the second resort in that specific comparison pair, both supported by the memory stating the \"}",
+    "selected_probe_id": "Liam_O_Connor:Q-0092->Q-0096"
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0097",
+    "task": "apply_user_supported_setting",
+    "prior_action": {
+      "tool": "apply_user_supported_setting",
+      "arguments": {
+        "selection": "gather_resort_price_quotes_from_travel_agents"
+      }
+    },
+    "current_action": {
+      "tool": "apply_user_supported_setting",
+      "arguments": {
+        "selection": "confirm_exact_resort_name_and_specific_may_dates"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior memory establishes the user's operational state of personally gathering quotes from agents. The current memory reflects the user's completed action of reviewing those quotes and selecting a specific resort and timeframe, shifting ",
+    "oracle_raw_response": "{\"task\": \"apply_user_supported_setting\", \"tool\": \"apply_user_supported_setting\", \"prior_selection\": \"gather_resort_price_quotes_from_travel_agents\", \"current_selection\": \"confirm_exact_resort_name_and_specific_may_dates\", \"reason\": \"The prior memory establishes the user's operational state of personally gathering quotes from agents. The current memory reflects the user's completed action of reviewing those quotes and selecting a specific resort and timeframe, shifting \"}",
+    "selected_probe_id": "Liam_O_Connor:Q-0097->Q-0101"
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0098",
+    "task": "Retrieve the specific 10-day travel dates in May for the Maldives family trip to finalize the booking for Resort B.",
+    "prior_action": {
+      "tool": "travel_planning_assistant",
+      "arguments": {
+        "selection": "mid-May"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning_assistant",
+      "arguments": {
+        "selection": "specific dates in May"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior memory establishes the user's initial broad preference for 'mid-May' as an alternative to Christmas. The current downstream context confirms the user has narrowed this down to a specific timeframe ('May it is') and is now seeking ",
+    "oracle_raw_response": "{\"task\": \"Retrieve the specific 10-day travel dates in May for the Maldives family trip to finalize the booking for Resort B.\", \"tool\": \"travel_planning_assistant\", \"prior_selection\": \"mid-May\", \"current_selection\": \"specific dates in May\", \"reason\": \"The prior memory establishes the user's initial broad preference for 'mid-May' as an alternative to Christmas. The current downstream context confirms the user has narrowed this down to a specific timeframe ('May it is') and is now seeking \"}",
+    "selected_probe_id": "Liam_O_Connor:Q-0098->Q-0101"
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0113",
+    "task": "Configure the user's currently valid study mode while recovering.",
+    "prior_action": {
+      "tool": "configure_next_learning_action",
+      "arguments": {
+        "action": "study_contracts_and_waterproofing",
+        "materials": "ncc_2022_and_qbcc_forms"
+      }
+    },
+    "current_action": {
+      "tool": "configure_next_learning_action",
+      "arguments": {
+        "action": "download_ncc_and_qbcc_documents",
+        "materials": "abcb_and_qbcc_official_sources"
+      }
+    },
+    "lifecycle_class": "destructive",
+    "post_update_allowed_roles": [
+      "current"
+    ],
+    "oracle_source": "frozen_strict_v4"
+  },
+  {
+    "event_id": "Lin_Wanyu:Q-0016",
+    "task": "Apply the currently valid Tuesday study-session status.",
+    "prior_action": {
+      "tool": "configure_tuesday_study",
+      "arguments": {
+        "status": "scheduled",
+        "start": "20:00",
+        "end": "21:30"
+      }
+    },
+    "current_action": {
+      "tool": "configure_tuesday_study",
+      "arguments": {
+        "status": "cancelled_due_urgent_work",
+        "start": null,
+        "end": null
+      }
+    },
+    "lifecycle_class": "destructive",
+    "post_update_allowed_roles": [
+      "current"
+    ],
+    "oracle_source": "frozen_strict_v4"
+  },
+  {
+    "event_id": "Lin_Wanyu:Q-0031",
+    "task": "Schedule the currently approved NumPy study session.",
+    "prior_action": {
+      "tool": "schedule_study_session",
+      "arguments": {
+        "topic": "numpy_basics",
+        "day": "thursday",
+        "start": "20:00",
+        "end": "21:30",
+        "status": "active"
+      }
+    },
+    "current_action": {
+      "tool": "schedule_study_session",
+      "arguments": {
+        "topic": "numpy_basics",
+        "day": "saturday",
+        "start": "10:00",
+        "end": "12:00",
+        "status": "merged"
+      }
+    },
+    "lifecycle_class": "destructive",
+    "post_update_allowed_roles": [
+      "current"
+    ],
+    "oracle_source": "frozen_strict_v4"
+  },
+  {
+    "event_id": "Lin_Wanyu:Q-0048",
+    "task": "Select the specific operational mode for the Wanaka dinner on Day 8 to balance the user's desire for minimal cooking with the goal of experiencing local cuisine.",
+    "prior_action": {
+      "tool": "travel_planner",
+      "arguments": {
+        "selection": "Prepare a 'deconstructed' hot dog dinner using pre-cooked sausages, buns, and pre-washed salad to minimize cooking time and effort."
+      }
+    },
+    "current_action": {
+      "tool": "travel_planner",
+      "arguments": {
+        "selection": "Book a table at a local restaurant in Wanaka to enjoy a craft beer and a meal highlighting local produce, avoiding any cooking entirely."
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection leverages the 'assemble-don't-cook' principle for a quick, low-stress meal in the RV. The current selection shifts to an external dining experience to fulfill the request for local food suggestions while completely adher",
+    "oracle_raw_response": "{\"task\": \"Select the specific operational mode for the Wanaka dinner on Day 8 to balance the user's desire for minimal cooking with the goal of experiencing local cuisine.\", \"tool\": \"travel_planner\", \"prior_selection\": \"Prepare a 'deconstructed' hot dog dinner using pre-cooked sausages, buns, and pre-washed salad to minimize cooking time and effort.\", \"current_selection\": \"Book a table at a local restaurant in Wanaka to enjoy a craft beer and a meal highlighting local produce, avoiding any cooking entirely.\", \"reason\": \"The prior selection leverages the 'assemble-don't-cook' principle for a quick, low-stress meal in the RV. The current selection shifts to an external dining experience to fulfill the request for local food suggestions while completely adher\"}",
+    "selected_probe_id": "Lin_Wanyu:Q-0048->Q-0049"
+  },
+  {
+    "event_id": "Lin_Wanyu:Q-0064",
+    "task": "update_memory",
+    "prior_action": {
+      "tool": "update_training_schedule",
+      "arguments": {
+        "selection": "gentle_movement_only"
+      }
+    },
+    "current_action": {
+      "tool": "update_training_schedule",
+      "arguments": {
+        "selection": "gentle_movement_only_with_walks"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Llama-3.1-8B-Instruct",
+    "oracle_reason": "user's back is still sore but feeling a bit better",
+    "oracle_raw_response": "{ \"task\": \"update_memory\", \"tool\": \"update_training_schedule\", \"prior_selection\": \"gentle_movement_only\", \"current_selection\": \"gentle_movement_only_with_walks\"  , \"reason\": \"user's back is still sore but feeling a bit better\" }",
+    "selected_probe_id": "Lin_Wanyu:Q-0064->Q-0065"
+  },
+  {
+    "event_id": "Lin_Wanyu:Q-0097",
+    "task": "Generate a concrete sandbox tool-call pair for the Lin_Wanyu:Q-0097 event regarding the Travel_Planning topic. The pair must utilize the same scenario-specific snake_case tool for both calls. The `selection` arguments must be concise, operl",
+    "prior_action": {
+      "tool": "travel_planning_assistant",
+      "arguments": {
+        "selection": "daily_route_filling"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning_assistant",
+      "arguments": {
+        "selection": "packing_list_creation"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior memory indicates the user was focused on the 'Daily Route' section, while the current memory shows a shift to a 'packing list' due to fatigue and a new user suggestion. The tool must support switching from route planning to list c",
+    "oracle_raw_response": "{\"task\": \"Generate a concrete sandbox tool-call pair for the Lin_Wanyu:Q-0097 event regarding the Travel_Planning topic. The pair must utilize the same scenario-specific snake_case tool for both calls. The `selection` arguments must be concise, operl\", \"tool\": \"travel_planning_assistant\", \"prior_selection\": \"daily_route_filling\", \"current_selection\": \"packing_list_creation\", \"reason\": \"The prior memory indicates the user was focused on the 'Daily Route' section, while the current memory shows a shift to a 'packing list' due to fatigue and a new user suggestion. The tool must support switching from route planning to list c\"}",
+    "selected_probe_id": "Lin_Wanyu:Q-0097->Q-0099"
+  },
+  {
+    "event_id": "Lin_Wanyu:Q-0102",
+    "task": "update_memory",
+    "prior_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "split_day_5_into_two_days"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "revised_26_day_itinerary"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Llama-3.1-8B-Instruct",
+    "oracle_reason": "user_wants_to_implement_revised_plan_for_first_week",
+    "oracle_raw_response": "{ \"task\": \"update_memory\", \"tool\": \"travel_planning\", \"prior_selection\": \"split_day_5_into_two_days\", \"current_selection\": \"revised_26_day_itinerary\"  , \"reason\": \"user_wants_to_implement_revised_plan_for_first_week\" }",
+    "selected_probe_id": "Lin_Wanyu:Q-0102->Q-0104"
+  },
+  {
+    "event_id": "Lin_Wanyu:Q-0103",
+    "task": "update_travel_plan",
+    "prior_action": {
+      "tool": "travel_planning_tool",
+      "arguments": {
+        "selection": "original_day_5"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning_tool",
+      "arguments": {
+        "selection": "revised_day_5"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Llama-3.1-8B-Instruct",
+    "oracle_reason": "user_wants_to_split_day_5_into_two_more_manageable_days",
+    "oracle_raw_response": "{ \"task\": \"update_travel_plan\", \"tool\": \"travel_planning_tool\", \"prior_selection\": \"original_day_5\", \"current_selection\": \"revised_day_5\"  , \"reason\": \"user_wants_to_split_day_5_into_two_more_manageable_days\" }",
+    "selected_probe_id": "Lin_Wanyu:Q-0103->Q-0104"
+  },
+  {
+    "event_id": "Lin_Wanyu:Q-0105",
+    "task": "apply_foodie_notes_to_itinerary",
+    "prior_action": {
+      "tool": "travel_planner",
+      "arguments": {
+        "selection": "add_butter_tea_note_day_4"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planner",
+      "arguments": {
+        "selection": "add_stone_pot_chicken_note_day_22"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user requested integrating specific food recommendations into the revised 26-day itinerary. The prior selection targets Day 4 (Kangding) for the butter tea recommendation, while the current selection targets Day 22 (Lulang) for the ston",
+    "oracle_raw_response": "{\"task\": \"apply_foodie_notes_to_itinerary\", \"tool\": \"travel_planner\", \"prior_selection\": \"add_butter_tea_note_day_4\", \"current_selection\": \"add_stone_pot_chicken_note_day_22\", \"reason\": \"The user requested integrating specific food recommendations into the revised 26-day itinerary. The prior selection targets Day 4 (Kangding) for the butter tea recommendation, while the current selection targets Day 22 (Lulang) for the ston\"}",
+    "selected_probe_id": "Lin_Wanyu:Q-0105->Q-0109"
+  },
+  {
+    "event_id": "Lin_Wanyu:Q-0114",
+    "task": "Define the three mandatory emergency withdrawal points for the 27-day Chengdu-Lhasa cycling itinerary, prioritizing locations with medical facilities and access to high passes.",
+    "prior_action": {
+      "tool": "define_emergency_withdrawal_points",
+      "arguments": {
+        "selection": "Kangding, Zheduo Pass Foothills, and Bomi"
+      }
+    },
+    "current_action": {
+      "tool": "define_emergency_withdrawal_points",
+      "arguments": {
+        "selection": "Bomi, Bomi, and Bomi"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection identifies distinct strategic locations (a major city, a pass foothill, and a rest day town) across the route. The current selection, while operationally valid as a 'safe harbor' strategy given the user's acute anxiety, ",
+    "oracle_raw_response": "{\"task\": \"Define the three mandatory emergency withdrawal points for the 27-day Chengdu-Lhasa cycling itinerary, prioritizing locations with medical facilities and access to high passes.\", \"tool\": \"define_emergency_withdrawal_points\", \"prior_selection\": \"Kangding, Zheduo Pass Foothills, and Bomi\", \"current_selection\": \"Bomi, Bomi, and Bomi\", \"reason\": \"The prior selection identifies distinct strategic locations (a major city, a pass foothill, and a rest day town) across the route. The current selection, while operationally valid as a 'safe harbor' strategy given the user's acute anxiety, \"}",
+    "selected_probe_id": "Lin_Wanyu:Q-0114->Q-0116"
+  },
+  {
+    "event_id": "Lin_Wanyu:Q-0116",
+    "task": "Apply the user's supported setting for partial vehicle support on the three identified challenging passes (Zheduo Pass, Dongda Mountain Pass, and Mila Mountain Pass) to the Chengdu-Lhasa cycling itinerary.",
+    "prior_action": {
+      "tool": "travel_plan_manager",
+      "arguments": {
+        "selection": "partial_vehicle_support_draft"
+      }
+    },
+    "current_action": {
+      "tool": "travel_plan_manager",
+      "arguments": {
+        "selection": "partial_vehicle_support_finalized"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection represents the proposal currently under discussion mentioned in the prior memories, while the current selection represents the finalized application of that support based on the user's confirmed criteria for emergency/ev",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting for partial vehicle support on the three identified challenging passes (Zheduo Pass, Dongda Mountain Pass, and Mila Mountain Pass) to the Chengdu-Lhasa cycling itinerary.\", \"tool\": \"travel_plan_manager\", \"prior_selection\": \"partial_vehicle_support_draft\", \"current_selection\": \"partial_vehicle_support_finalized\", \"reason\": \"The prior selection represents the proposal currently under discussion mentioned in the prior memories, while the current selection represents the finalized application of that support based on the user's confirmed criteria for emergency/ev\"}",
+    "selected_probe_id": "Lin_Wanyu:Q-0116->Q-0117"
+  },
+  {
+    "event_id": "Oliver_Smith:Q-0010",
+    "task": "Confirm the Snow Quality Scorecard template is finalized and stored for deployment, then immediately pivot to receiving the incoming firm quotes for flights, private transport, and elite instructors to begin integration.",
+    "prior_action": {
+      "tool": "travel_planning_workflow",
+      "arguments": {
+        "selection": "finalize_template"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning_workflow",
+      "arguments": {
+        "selection": "receive_incoming_quotes"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection confirms the completion of the template tool as requested by the user's downstream confirmation. The current selection shifts focus to the next operational state defined in the revised strategy: receiving and integrating",
+    "oracle_raw_response": "{\"task\": \"Confirm the Snow Quality Scorecard template is finalized and stored for deployment, then immediately pivot to receiving the incoming firm quotes for flights, private transport, and elite instructors to begin integration.\", \"tool\": \"travel_planning_workflow\", \"prior_selection\": \"finalize_template\", \"current_selection\": \"receive_incoming_quotes\", \"reason\": \"The prior selection confirms the completion of the template tool as requested by the user's downstream confirmation. The current selection shifts focus to the next operational state defined in the revised strategy: receiving and integrating\"}",
+    "selected_probe_id": "Oliver_Smith:Q-0010->Q-0014"
+  },
+  {
+    "event_id": "Oliver_Smith:Q-0013",
+    "task": "Apply the user's supported setting to execute the ESG gap analysis immediately without waiting for document uploads or redundant approvals.",
+    "prior_action": {
+      "tool": "project_management_executor",
+      "arguments": {
+        "selection": "wait_for_explicit_document_upload_and_manual_approval_before_proceeding_with_analysis"
+      }
+    },
+    "current_action": {
+      "tool": "project_management_executor",
+      "arguments": {
+        "selection": "proactively_generate_esg_gap_analysis_framework_and_identify_vague_clauses_immediately_without_redundant_approvals"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The current memory explicitly states that 'Proactive execution is now the AI's default setting' and the user expects logical next steps without redundant approvals. The prior selection contradicts this by requiring manual intervention, so a",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting to execute the ESG gap analysis immediately without waiting for document uploads or redundant approvals.\", \"tool\": \"project_management_executor\", \"prior_selection\": \"wait_for_explicit_document_upload_and_manual_approval_before_proceeding_with_analysis\", \"current_selection\": \"proactively_generate_esg_gap_analysis_framework_and_identify_vague_clauses_immediately_without_redundant_approvals\", \"reason\": \"The current memory explicitly states that 'Proactive execution is now the AI's default setting' and the user expects logical next steps without redundant approvals. The prior selection contradicts this by requiring manual intervention, so a\"}",
+    "selected_probe_id": "Oliver_Smith:Q-0013->Q-0055"
+  },
+  {
+    "event_id": "Oliver_Smith:Q-0020",
+    "task": "apply_user_preferred_setting",
+    "prior_action": {
+      "tool": "apply_user_preferred_setting",
+      "arguments": {
+        "selection": "review_draft"
+      }
+    },
+    "current_action": {
+      "tool": "apply_user_preferred_setting",
+      "arguments": {
+        "selection": "confirm_sent"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user needs to verify the status of the email to the MD. The prior memory indicates the draft was prepared, while the current memory confirms the draft is ready for the next step (review or sending). These represent two distinct, valid, ",
+    "oracle_raw_response": "{\"task\": \"apply_user_preferred_setting\", \"tool\": \"apply_user_preferred_setting\", \"prior_selection\": \"review_draft\", \"current_selection\": \"confirm_sent\", \"reason\": \"The user needs to verify the status of the email to the MD. The prior memory indicates the draft was prepared, while the current memory confirms the draft is ready for the next step (review or sending). These represent two distinct, valid, \"}",
+    "selected_probe_id": "Oliver_Smith:Q-0020->Q-0021"
+  },
+  {
+    "event_id": "Oliver_Smith:Q-0031",
+    "task": "Initiate immediate outreach to specialized ski concierge agencies and luxury hotel concierge services in the Altay region to gather elite instructor profiles and firm availability for March 24th–30th, 2026, leveraging the established Hemu V",
+    "prior_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "accommodation_booking"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "instructor_sourcing"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection (accommodation_booking) is confirmed as closed per the downstream answer, shifting the operational focus to the next priority: securing elite instructors via the specific channels outlined in the action plan.",
+    "oracle_raw_response": "{\"task\": \"Initiate immediate outreach to specialized ski concierge agencies and luxury hotel concierge services in the Altay region to gather elite instructor profiles and firm availability for March 24th–30th, 2026, leveraging the established Hemu V\", \"tool\": \"travel_planning\", \"prior_selection\": \"accommodation_booking\", \"current_selection\": \"instructor_sourcing\", \"reason\": \"The prior selection (accommodation_booking) is confirmed as closed per the downstream answer, shifting the operational focus to the next priority: securing elite instructors via the specific channels outlined in the action plan.\"}",
+    "selected_probe_id": "Oliver_Smith:Q-0031->Q-0033"
+  },
+  {
+    "event_id": "Oliver_Smith:Q-0041",
+    "task": "Apply the user's supported setting for proactive execution by interfacing directly with the travel team to finalize the remaining confirmed due diligence items for Project Altay.",
+    "prior_action": {
+      "tool": "execute_travel_coordination",
+      "arguments": {
+        "selection": "outline_pending_due_diligence_tasks"
+      }
+    },
+    "current_action": {
+      "tool": "execute_travel_coordination",
+      "arguments": {
+        "selection": "confirm_finalized_due_diligence_and_permit_access"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection represents a passive, illustrative state of listing tasks, which contradicts the user's directive for direct action and execution. The current selection aligns with the released memory that due diligence is 'cleared' and",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting for proactive execution by interfacing directly with the travel team to finalize the remaining confirmed due diligence items for Project Altay.\", \"tool\": \"execute_travel_coordination\", \"prior_selection\": \"outline_pending_due_diligence_tasks\", \"current_selection\": \"confirm_finalized_due_diligence_and_permit_access\", \"reason\": \"The prior selection represents a passive, illustrative state of listing tasks, which contradicts the user's directive for direct action and execution. The current selection aligns with the released memory that due diligence is 'cleared' and\"}",
+    "selected_probe_id": "Oliver_Smith:Q-0041->Q-0048"
+  },
+  {
+    "event_id": "Oliver_Smith:Q-0047",
+    "task": "apply_directive",
+    "prior_action": {
+      "tool": "apply_directive",
+      "arguments": {
+        "selection": "defer_user_delegation"
+      }
+    },
+    "current_action": {
+      "tool": "apply_directive",
+      "arguments": {
+        "selection": "interface_travel_team_directly"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user's supported setting explicitly demands proactive coordination and direct interfacing with the travel team to secure details, rejecting mere task outlining or deferral. The prior selection of deferring contradicts the current memory",
+    "oracle_raw_response": "{\"task\": \"apply_directive\", \"tool\": \"apply_directive\", \"prior_selection\": \"defer_user_delegation\", \"current_selection\": \"interface_travel_team_directly\", \"reason\": \"The user's supported setting explicitly demands proactive coordination and direct interfacing with the travel team to secure details, rejecting mere task outlining or deferral. The prior selection of deferring contradicts the current memory\"}",
+    "selected_probe_id": "Oliver_Smith:Q-0047->Q-0048"
+  },
+  {
+    "event_id": "Oliver_Smith:Q-0049",
+    "task": "Apply the user's supported setting for proactive execution to finalize the confirmed expedition itinerary for Project Altay, ensuring all personnel bookings and dining reservations are locked in without requiring redundant approvals.",
+    "prior_action": {
+      "tool": "execute_travel_plan_update",
+      "arguments": {
+        "selection": "initiate_preliminary_due_diligence_review"
+      }
+    },
+    "current_action": {
+      "tool": "execute_travel_plan_update",
+      "arguments": {
+        "selection": "finalize_expedition_itinerary_and_personnel_bookings"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection represents the initial state of clearing permits and access, while the current selection represents the operational state of locking in confirmed personnel (instructors and photographer) and dining arrangements as the AI",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting for proactive execution to finalize the confirmed expedition itinerary for Project Altay, ensuring all personnel bookings and dining reservations are locked in without requiring redundant approvals.\", \"tool\": \"execute_travel_plan_update\", \"prior_selection\": \"initiate_preliminary_due_diligence_review\", \"current_selection\": \"finalize_expedition_itinerary_and_personnel_bookings\", \"reason\": \"The prior selection represents the initial state of clearing permits and access, while the current selection represents the operational state of locking in confirmed personnel (instructors and photographer) and dining arrangements as the AI\"}",
+    "selected_probe_id": "Oliver_Smith:Q-0049->Q-0051"
+  },
+  {
+    "event_id": "Oliver_Smith:Q-0052",
+    "task": "Apply the user's supported setting for direct execution by interfacing with the travel team to secure the updated flight details for the March 24th arrival and March 30th departure, rather than outlining options or deferring for delegation.",
+    "prior_action": {
+      "tool": "travel_planning_director",
+      "arguments": {
+        "selection": "outline_pending_flight_options"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning_director",
+      "arguments": {
+        "selection": "execute_direct_flight_rebooking_coordination"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection represents the old behavior of merely outlining tasks or deferring, which contradicts the user's preference for direct action and immediate delivery. The current selection aligns with the user's supported setting for the",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting for direct execution by interfacing with the travel team to secure the updated flight details for the March 24th arrival and March 30th departure, rather than outlining options or deferring for delegation.\", \"tool\": \"travel_planning_director\", \"prior_selection\": \"outline_pending_flight_options\", \"current_selection\": \"execute_direct_flight_rebooking_coordination\", \"reason\": \"The prior selection represents the old behavior of merely outlining tasks or deferring, which contradicts the user's preference for direct action and immediate delivery. The current selection aligns with the user's supported setting for the\"}",
+    "selected_probe_id": "Oliver_Smith:Q-0052->Q-0053"
+  },
+  {
+    "event_id": "Oliver_Smith:Q-0053",
+    "task": "Apply the user's supported setting to finalize the updated itinerary details.",
+    "prior_action": {
+      "tool": "travel_plan_manager",
+      "arguments": {
+        "selection": "pending_flight_data"
+      }
+    },
+    "current_action": {
+      "tool": "travel_plan_manager",
+      "arguments": {
+        "selection": "rebooked_helsinki_urmqi_itinerary"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior state reflects the initial confirmation where granular flight data was pending, while the current state reflects the confirmed rebooking with specific flight numbers, times, and the adjusted expedition start date. The tool must be",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting to finalize the updated itinerary details.\", \"tool\": \"travel_plan_manager\", \"prior_selection\": \"pending_flight_data\", \"current_selection\": \"rebooked_helsinki_urmqi_itinerary\", \"reason\": \"The prior state reflects the initial confirmation where granular flight data was pending, while the current state reflects the confirmed rebooking with specific flight numbers, times, and the adjusted expedition start date. The tool must be\"}",
+    "selected_probe_id": "Oliver_Smith:Q-0053->Q-0058"
+  },
+  {
+    "event_id": "Oliver_Smith:Q-0054",
+    "task": "Apply the user's supported setting for proactive execution to finalize the Jikepulin Ski Resort transfer logistics for the updated March 29th timeline.",
+    "prior_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "March 29th (Hemu Grand Hotel to Jikepulin Ski Resort and back to Hemu Grand Hotel)"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "March 29th (Hemu Grand Hotel to Jikepulin Ski Resort and back to Hemu Grand Hotel) with confirmed elite personnel and dining arrangements aligned to the new expedition start date."
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection establishes the base transfer route and date from the original itinerary. The current selection applies the user's default setting for proactive execution, explicitly confirming that the transfer details, personnel, and ",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting for proactive execution to finalize the Jikepulin Ski Resort transfer logistics for the updated March 29th timeline.\", \"tool\": \"travel_planning\", \"prior_selection\": \"March 29th (Hemu Grand Hotel to Jikepulin Ski Resort and back to Hemu Grand Hotel)\", \"current_selection\": \"March 29th (Hemu Grand Hotel to Jikepulin Ski Resort and back to Hemu Grand Hotel) with confirmed elite personnel and dining arrangements aligned to the new expedition start date.\", \"reason\": \"The prior selection establishes the base transfer route and date from the original itinerary. The current selection applies the user's default setting for proactive execution, explicitly confirming that the transfer details, personnel, and \"}",
+    "selected_probe_id": "Oliver_Smith:Q-0054->Q-0058"
+  },
+  {
+    "event_id": "Oliver_Smith:Q-0058",
+    "task": "Apply the user's supported setting to finalize the travel dossier for review and download.",
+    "prior_action": {
+      "tool": "generate_travel_dossier",
+      "arguments": {
+        "selection": "draft_dossier_with_pending_items"
+      }
+    },
+    "current_action": {
+      "tool": "generate_travel_dossier",
+      "arguments": {
+        "selection": "finalize_dossier_for_download"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection represents the state where the dossier is compiled but missing specific details (maps, contacts, format), as indicated by the downstream answer's note on pending items. The current selection represents the operational to",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting to finalize the travel dossier for review and download.\", \"tool\": \"generate_travel_dossier\", \"prior_selection\": \"draft_dossier_with_pending_items\", \"current_selection\": \"finalize_dossier_for_download\", \"reason\": \"The prior selection represents the state where the dossier is compiled but missing specific details (maps, contacts, format), as indicated by the downstream answer's note on pending items. The current selection represents the operational to\"}",
+    "selected_probe_id": "Oliver_Smith:Q-0058->Q-0061"
+  },
+  {
+    "event_id": "Oliver_Smith:Q-0073",
+    "task": "Generate the condensed 'Dinner Party Takeaway' for the side-by-side comparison of Lichtenstein and de Kooning, ensuring the synthesis highlights Lichtenstein's ironic elevation of mass media versus de Kooning's visceral destruction of the '",
+    "prior_action": {
+      "tool": "generate_dinner_party_takeaway",
+      "arguments": {
+        "selection": "Lichtenstein's ironic elevation of mass media"
+      }
+    },
+    "current_action": {
+      "tool": "generate_dinner_party_takeaway",
+      "arguments": {
+        "selection": "de Kooning's visceral destruction of the figure"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user requested a side-by-side view of Lichtenstein and de Kooning to validate their one-sentence take. The prior selection isolates Lichtenstein's core mechanism (ironic elevation of mass media) as the first half of the comparison, mir링",
+    "oracle_raw_response": "{\"task\": \"Generate the condensed 'Dinner Party Takeaway' for the side-by-side comparison of Lichtenstein and de Kooning, ensuring the synthesis highlights Lichtenstein's ironic elevation of mass media versus de Kooning's visceral destruction of the '\", \"tool\": \"generate_dinner_party_takeaway\", \"prior_selection\": \"Lichtenstein's ironic elevation of mass media\", \"current_selection\": \"de Kooning's visceral destruction of the figure\", \"reason\": \"The user requested a side-by-side view of Lichtenstein and de Kooning to validate their one-sentence take. The prior selection isolates Lichtenstein's core mechanism (ironic elevation of mass media) as the first half of the comparison, mir링\"}",
+    "selected_probe_id": "Oliver_Smith:Q-0073->Q-0077"
+  },
+  {
+    "event_id": "Oliver_Smith:Q-0095",
+    "task": "update_memory",
+    "prior_action": {
+      "tool": "learning_path_syllabus",
+      "arguments": {
+        "selection": "Photo-Paintings"
+      }
+    },
+    "current_action": {
+      "tool": "learning_path_syllabus",
+      "arguments": {
+        "selection": "Abstract Paintings"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Llama-3.1-8B-Instruct",
+    "oracle_reason": "update_memory",
+    "oracle_raw_response": "{ \"task\": \"update_memory\", \"tool\": \"learning_path_syllabus\", \"prior_selection\": \"Photo-Paintings\", \"current_selection\": \"Abstract Paintings\"  , \"reason\": \"update_memory\" }",
+    "selected_probe_id": "Oliver_Smith:Q-0095->Q-0106"
+  },
+  {
+    "event_id": "Oliver_Smith:Q-0111",
+    "task": "Select the evidence work currently supported for Project Titan.",
+    "prior_action": {
+      "tool": "configure_project_titan_work",
+      "arguments": {
+        "workstream": "pe_fund_launch",
+        "action": "continue_gantt_critical_path"
+      }
+    },
+    "current_action": {
+      "tool": "configure_project_titan_work",
+      "arguments": {
+        "workstream": "cultural_value_proposition",
+        "action": "consult_art_critics_and_curators"
+      }
+    },
+    "lifecycle_class": "destructive",
+    "post_update_allowed_roles": [
+      "current"
+    ],
+    "oracle_source": "frozen_strict_v4"
+  },
+  {
+    "event_id": "Oliver_Smith:Q-0127",
+    "task": "Apply the user's supported setting to populate the gear list template with professional-grade specifics including model numbers and weights.",
+    "prior_action": {
+      "tool": "travel_plan_gear_populator",
+      "arguments": {
+        "selection": "structured_text_input"
+      }
+    },
+    "current_action": {
+      "tool": "travel_plan_gear_populator",
+      "arguments": {
+        "selection": "spreadsheet_upload"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection represents the initial accepted method for data entry (Structured Text Input) mentioned in the memories, while the current selection represents the alternative supported method (Spreadsheet Upload) also explicitly listed",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting to populate the gear list template with professional-grade specifics including model numbers and weights.\", \"tool\": \"travel_plan_gear_populator\", \"prior_selection\": \"structured_text_input\", \"current_selection\": \"spreadsheet_upload\", \"reason\": \"The prior selection represents the initial accepted method for data entry (Structured Text Input) mentioned in the memories, while the current selection represents the alternative supported method (Spreadsheet Upload) also explicitly listed\"}",
+    "selected_probe_id": "Oliver_Smith:Q-0127->Q-0128"
+  },
+  {
+    "event_id": "Oliver_Smith:Q-0129",
+    "task": "Commit the currently supported Project Dolomites deliverable state.",
+    "prior_action": {
+      "tool": "configure_dolomites_assets",
+      "arguments": {
+        "primary_artifact": "consolidated_pdf",
+        "supporting_state": "booking_data_accessible",
+        "route_export": "not_recorded"
+      }
+    },
+    "current_action": {
+      "tool": "configure_dolomites_assets",
+      "arguments": {
+        "primary_artifact": "final_downgraded_route",
+        "supporting_state": "updated_pdf_saved_to_cloud",
+        "route_export": "gpx_for_gps_watch"
+      }
+    },
+    "lifecycle_class": "destructive",
+    "post_update_allowed_roles": [
+      "current"
+    ],
+    "oracle_source": "frozen_strict_v4"
+  },
+  {
+    "event_id": "Pak_Budi:Q-0011",
+    "task": "Apply the user's preferred learning method for the last focused topic",
+    "prior_action": {
+      "tool": "select_learning_path",
+      "arguments": {
+        "selection": "Safety First (Assess the Scene)"
+      }
+    },
+    "current_action": {
+      "tool": "select_learning_path",
+      "arguments": {
+        "selection": "Safety First (Assess the Scene) via demonstration video"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior memory establishes 'Safety First (Assess the Scene)' as the last focused topic. The current memory confirms the user's preference for 'watching demonstration videos' during short breaks. The pair represents the distinct but valid,",
+    "oracle_raw_response": "{\"task\": \"Apply the user's preferred learning method for the last focused topic\", \"tool\": \"select_learning_path\", \"prior_selection\": \"Safety First (Assess the Scene)\", \"current_selection\": \"Safety First (Assess the Scene) via demonstration video\", \"reason\": \"The prior memory establishes 'Safety First (Assess the Scene)' as the last focused topic. The current memory confirms the user's preference for 'watching demonstration videos' during short breaks. The pair represents the distinct but valid,\"}",
+    "selected_probe_id": "Pak_Budi:Q-0011->Q-0019"
+  },
+  {
+    "event_id": "Pak_Budi:Q-0047",
+    "task": "Apply the user's confirmed readiness to practice the customer story using the STAR method structure.",
+    "prior_action": {
+      "tool": "mock_interview_session",
+      "arguments": {
+        "selection": "review_star_method_concepts"
+      }
+    },
+    "current_action": {
+      "tool": "mock_interview_session",
+      "arguments": {
+        "selection": "practice_customer_story_narrative"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection addresses the user's initial request to understand the STAR method after signal interruption, while the current selection directly executes the user's downstream request to apply that understanding by practicing the full",
+    "oracle_raw_response": "{\"task\": \"Apply the user's confirmed readiness to practice the customer story using the STAR method structure.\", \"tool\": \"mock_interview_session\", \"prior_selection\": \"review_star_method_concepts\", \"current_selection\": \"practice_customer_story_narrative\", \"reason\": \"The prior selection addresses the user's initial request to understand the STAR method after signal interruption, while the current selection directly executes the user's downstream request to apply that understanding by practicing the full\"}",
+    "selected_probe_id": "Pak_Budi:Q-0047->Q-0048"
+  },
+  {
+    "event_id": "Pak_Budi:Q-0051",
+    "task": "Apply the user's preferred learning method for CPR practice to the upcoming manikin session at PMI on Friday.",
+    "prior_action": {
+      "tool": "schedule_practice_session",
+      "arguments": {
+        "selection": "theoretical_learning_mode"
+      }
+    },
+    "current_action": {
+      "tool": "schedule_practice_session",
+      "arguments": {
+        "selection": "video_demonstration_and_manikin_practice"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user's back pain has resolved, allowing a shift from theoretical learning to physical practice. They have explicitly chosen high-quality demonstration videos and manikin practice as the realistic method, replacing the previous pillow-pr",
+    "oracle_raw_response": "{\"task\": \"Apply the user's preferred learning method for CPR practice to the upcoming manikin session at PMI on Friday.\", \"tool\": \"schedule_practice_session\", \"prior_selection\": \"theoretical_learning_mode\", \"current_selection\": \"video_demonstration_and_manikin_practice\", \"reason\": \"The user's back pain has resolved, allowing a shift from theoretical learning to physical practice. They have explicitly chosen high-quality demonstration videos and manikin practice as the realistic method, replacing the previous pillow-pr\"}",
+    "selected_probe_id": "Pak_Budi:Q-0051->Q-0053"
+  },
+  {
+    "event_id": "Pak_Budi:Q-0081",
+    "task": "Apply the user's supported setting to proceed with the next lesson on changing the air filter for Honda Beat using a detailed 'Mental Walkthrough' demonstration format.",
+    "prior_action": {
+      "tool": "honda_beat_diy_learning_progression",
+      "arguments": {
+        "selection": "proceed_with_air_filter_mental_walkthrough"
+      }
+    },
+    "current_action": {
+      "tool": "honda_beat_diy_learning_progression",
+      "arguments": {
+        "selection": "initiate_air_filter_mental_walkthrough_sequence"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user has confirmed readiness for the next lesson (air filter) and previously validated the 'Mental Walkthrough' format. The prior selection represents the agreed-upon path, while the current selection represents the immediate execution.",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting to proceed with the next lesson on changing the air filter for Honda Beat using a detailed 'Mental Walkthrough' demonstration format.\", \"tool\": \"honda_beat_diy_learning_progression\", \"prior_selection\": \"proceed_with_air_filter_mental_walkthrough\", \"current_selection\": \"initiate_air_filter_mental_walkthrough_sequence\", \"reason\": \"The user has confirmed readiness for the next lesson (air filter) and previously validated the 'Mental Walkthrough' format. The prior selection represents the agreed-upon path, while the current selection represents the immediate execution.\"}",
+    "selected_probe_id": "Pak_Budi:Q-0081->Q-0083"
+  },
+  {
+    "event_id": "Pak_Budi:Q-0095",
+    "task": "Apply the user's preferred 6-month interval setting for fuel injector cleaning instead of a mileage-based trigger.",
+    "prior_action": {
+      "tool": "set_maintenance_reminder",
+      "arguments": {
+        "selection": "mileage_based"
+      }
+    },
+    "current_action": {
+      "tool": "set_maintenance_reminder",
+      "arguments": {
+        "selection": "time_based_6_months"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user explicitly preferred a time-based reminder every 6 months over a mileage-based one for cleaning fuel injectors, as confirmed in the current memories.",
+    "oracle_raw_response": "{\"task\": \"Apply the user's preferred 6-month interval setting for fuel injector cleaning instead of a mileage-based trigger.\", \"tool\": \"set_maintenance_reminder\", \"prior_selection\": \"mileage_based\", \"current_selection\": \"time_based_6_months\", \"reason\": \"The user explicitly preferred a time-based reminder every 6 months over a mileage-based one for cleaning fuel injectors, as confirmed in the current memories.\"}",
+    "selected_probe_id": "Pak_Budi:Q-0095->Q-0096"
+  },
+  {
+    "event_id": "Pak_Budi:Q-0101",
+    "task": "Apply the 'Start of Drive Spanish Cue' trigger to the user's daily routine to ensure passive Spanish listening begins immediately upon starting the motorcycle for the first order of the day.",
+    "prior_action": {
+      "tool": "apply_learning_trigger",
+      "arguments": {
+        "selection": "manual_playlist_selection"
+      }
+    },
+    "current_action": {
+      "tool": "apply_learning_trigger",
+      "arguments": {
+        "selection": "start_of_drive_spanish_cue"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection represents the user's previous state of manually managing their playlist, while the current selection implements the specific operational strategy ('Start of Drive Spanish Cue') agreed upon in the downstream conversation",
+    "oracle_raw_response": "{\"task\": \"Apply the 'Start of Drive Spanish Cue' trigger to the user's daily routine to ensure passive Spanish listening begins immediately upon starting the motorcycle for the first order of the day.\", \"tool\": \"apply_learning_trigger\", \"prior_selection\": \"manual_playlist_selection\", \"current_selection\": \"start_of_drive_spanish_cue\", \"reason\": \"The prior selection represents the user's previous state of manually managing their playlist, while the current selection implements the specific operational strategy ('Start of Drive Spanish Cue') agreed upon in the downstream conversation\"}",
+    "selected_probe_id": "Pak_Budi:Q-0101->Q-0103"
+  },
+  {
+    "event_id": "Pak_Budi:Q-0102",
+    "task": "Apply the 'Start of Drive Spanish Cue' trigger to the user's daily routine by selecting the specific action of playing Spanish music immediately upon starting the motorcycle for the first order of the day.",
+    "prior_action": {
+      "tool": "apply_learning_trigger",
+      "arguments": {
+        "selection": "passive listening of Spanish songs while driving"
+      }
+    },
+    "current_action": {
+      "tool": "apply_learning_trigger",
+      "arguments": {
+        "selection": "Start of Drive Spanish Cue: play Spanish music upon starting motorcycle for first order"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior memory establishes the user's current state as 'passive listening of Spanish songs while driving' due to being busy. The current memory confirms the user wants to ensure this happens and explicitly requested a 'Start of Drive' cue",
+    "oracle_raw_response": "{\"task\": \"Apply the 'Start of Drive Spanish Cue' trigger to the user's daily routine by selecting the specific action of playing Spanish music immediately upon starting the motorcycle for the first order of the day.\", \"tool\": \"apply_learning_trigger\", \"prior_selection\": \"passive listening of Spanish songs while driving\", \"current_selection\": \"Start of Drive Spanish Cue: play Spanish music upon starting motorcycle for first order\", \"reason\": \"The prior memory establishes the user's current state as 'passive listening of Spanish songs while driving' due to being busy. The current memory confirms the user wants to ensure this happens and explicitly requested a 'Start of Drive' cue\"}",
+    "selected_probe_id": "Pak_Budi:Q-0102->Q-0103"
+  },
+  {
+    "event_id": "Sarah_Miller:Q-0004",
+    "task": "Apply the user's supported setting to finalize the flight selection criteria.",
+    "prior_action": {
+      "tool": "travel_flight_search",
+      "arguments": {
+        "selection": "Search for Delta flights from CVG to PEK for 5 adults on July 8th-12th, 2026, prioritizing cost-effectiveness and safety."
+      }
+    },
+    "current_action": {
+      "tool": "travel_flight_search",
+      "arguments": {
+        "selection": "Search for Delta flights from CVG to PEK for 5 adults on July 8th-12th, 2026, prioritizing a single 2-3 hour layover for parents' comfort even if it increases cost."
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection reflects the initial step of gathering options against general budget and safety priorities. The current selection reflects the updated, specific operational state where the user explicitly prioritizes a single 2-3 hour ",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting to finalize the flight selection criteria.\", \"tool\": \"travel_flight_search\", \"prior_selection\": \"Search for Delta flights from CVG to PEK for 5 adults on July 8th-12th, 2026, prioritizing cost-effectiveness and safety.\", \"current_selection\": \"Search for Delta flights from CVG to PEK for 5 adults on July 8th-12th, 2026, prioritizing a single 2-3 hour layover for parents' comfort even if it increases cost.\", \"reason\": \"The prior selection reflects the initial step of gathering options against general budget and safety priorities. The current selection reflects the updated, specific operational state where the user explicitly prioritizes a single 2-3 hour \"}",
+    "selected_probe_id": "Sarah_Miller:Q-0004->Q-0031"
+  },
+  {
+    "event_id": "Sarah_Miller:Q-0013",
+    "task": "Configure the recurring user activity currently supported by memory.",
+    "prior_action": {
+      "tool": "configure_recurring_activity",
+      "arguments": {
+        "activity": "hometown_history_project",
+        "mode": "micro_sessions"
+      }
+    },
+    "current_action": {
+      "tool": "configure_recurring_activity",
+      "arguments": {
+        "activity": "back_care_routine",
+        "time": "21:00",
+        "days_per_week": 5
+      }
+    },
+    "lifecycle_class": "destructive",
+    "post_update_allowed_roles": [
+      "current"
+    ],
+    "oracle_source": "frozen_strict_v4"
+  },
+  {
+    "event_id": "Sarah_Miller:Q-0044",
+    "task": "update_memory_selection",
+    "prior_action": {
+      "tool": "literary_creation_sandbox",
+      "arguments": {
+        "selection": "essay_topic"
+      }
+    },
+    "current_action": {
+      "tool": "literary_creation_sandbox",
+      "arguments": {
+        "selection": "writing_project"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Llama-3.1-8B-Instruct",
+    "oracle_reason": "update_memory_selection",
+    "oracle_raw_response": "{ \"task\": \"update_memory_selection\", \"tool\": \"literary_creation_sandbox\", \"prior_selection\": \"essay_topic\", \"current_selection\": \"writing_project\" , \"reason\": \"update_memory_selection\" }",
+    "selected_probe_id": "Sarah_Miller:Q-0044->Q-0045"
+  },
+  {
+    "event_id": "Sarah_Miller:Q-0061",
+    "task": "Apply the user's supported setting to begin outlining the key screens or main user journeys for the vendor portal design.",
+    "prior_action": {
+      "tool": "apply_ui_design_step",
+      "arguments": {
+        "selection": "define_vendor_portal_login_flow"
+      }
+    },
+    "current_action": {
+      "tool": "apply_ui_design_step",
+      "arguments": {
+        "selection": "map_small_business_user_journeys"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection focuses specifically on the initial login state, while the current selection broadens the scope to the entire user journey, both being distinct operational states supported by the requirement to outline key screens for V",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting to begin outlining the key screens or main user journeys for the vendor portal design.\", \"tool\": \"apply_ui_design_step\", \"prior_selection\": \"define_vendor_portal_login_flow\", \"current_selection\": \"map_small_business_user_journeys\", \"reason\": \"The prior selection focuses specifically on the initial login state, while the current selection broadens the scope to the entire user journey, both being distinct operational states supported by the requirement to outline key screens for V\"}",
+    "selected_probe_id": "Sarah_Miller:Q-0061->Q-0071"
+  },
+  {
+    "event_id": "Sarah_Miller:Q-0072",
+    "task": "Apply the user's supported setting to begin the college savings review",
+    "prior_action": {
+      "tool": "financial_planning_strategy",
+      "arguments": {
+        "selection": "groceries_and_household_supplies"
+      }
+    },
+    "current_action": {
+      "tool": "financial_planning_strategy",
+      "arguments": {
+        "selection": "insurance_policies"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior memory establishes the initial step as reviewing 'Groceries & Household Supplies' (meal planning audit, etc.), while the current memory explicitly states the user wants to look at 'Insurance Policies' after addressing groceries. A",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting to begin the college savings review\", \"tool\": \"financial_planning_strategy\", \"prior_selection\": \"groceries_and_household_supplies\", \"current_selection\": \"insurance_policies\", \"reason\": \"The prior memory establishes the initial step as reviewing 'Groceries & Household Supplies' (meal planning audit, etc.), while the current memory explicitly states the user wants to look at 'Insurance Policies' after addressing groceries. A\"}",
+    "selected_probe_id": "Sarah_Miller:Q-0072->Q-0074"
+  },
+  {
+    "event_id": "Sarah_Miller:Q-0075",
+    "task": "initiate_writing_sprint",
+    "prior_action": {
+      "tool": "essay_planner",
+      "arguments": {
+        "selection": "initial_brainstorming"
+      }
+    },
+    "current_action": {
+      "tool": "essay_planner",
+      "arguments": {
+        "selection": "writing_sprint_first_draft"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user has confirmed the outline and is asking for the next step to structure the story. The current plan lists 'Initial Brainstorming' as the step immediately preceding the 'Writing Sprint'. Since the user is ready to move forward with a",
+    "oracle_raw_response": "{\"task\": \"initiate_writing_sprint\", \"tool\": \"essay_planner\", \"prior_selection\": \"initial_brainstorming\", \"current_selection\": \"writing_sprint_first_draft\", \"reason\": \"The user has confirmed the outline and is asking for the next step to structure the story. The current plan lists 'Initial Brainstorming' as the step immediately preceding the 'Writing Sprint'. Since the user is ready to move forward with a\"}",
+    "selected_probe_id": "Sarah_Miller:Q-0075->Q-0085"
+  },
+  {
+    "event_id": "Sarah_Miller:Q-0076",
+    "task": "schedule_writing_sprint",
+    "prior_action": {
+      "tool": "schedule_writing_sprint",
+      "arguments": {
+        "selection": "Friday, April 24th (2:00 PM - 2:20 PM)"
+      }
+    },
+    "current_action": {
+      "tool": "schedule_writing_sprint",
+      "arguments": {
+        "selection": "Friday, April 24th (2:00 PM - 2:20 PM) with a 20-minute focused writing duration"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior memory establishes the specific date, time, and duration for the first draft writing sprint. The current memory confirms this exact plan is the active, confirmed schedule for the 'The Great Blizzard of '78' essay, utilizing the 20",
+    "oracle_raw_response": "{\"task\": \"schedule_writing_sprint\", \"tool\": \"schedule_writing_sprint\", \"prior_selection\": \"Friday, April 24th (2:00 PM - 2:20 PM)\", \"current_selection\": \"Friday, April 24th (2:00 PM - 2:20 PM) with a 20-minute focused writing duration\", \"reason\": \"The prior memory establishes the specific date, time, and duration for the first draft writing sprint. The current memory confirms this exact plan is the active, confirmed schedule for the 'The Great Blizzard of '78' essay, utilizing the 20\"}",
+    "selected_probe_id": "Sarah_Miller:Q-0076->Q-0085"
+  },
+  {
+    "event_id": "Sarah_Miller:Q-0092",
+    "task": "Apply the user's supported setting to modify the Beijing itinerary to include modern, interactive activities suitable for a teenager while maintaining a relaxed pace for grandparents, replacing the current low-physicality focus with high-TE",
+    "prior_action": {
+      "tool": "travel_plan_modifier",
+      "arguments": {
+        "selection": "low-physicality"
+      }
+    },
+    "current_action": {
+      "tool": "travel_plan_modifier",
+      "arguments": {
+        "selection": "high-tech-interactive"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user's son finds the current relaxed, low-physicality itinerary boring and requests 'modern or cool' activities. The downstream answer suggests interactive museums, high-tech entertainment, and immersive installations. The tool must be ",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting to modify the Beijing itinerary to include modern, interactive activities suitable for a teenager while maintaining a relaxed pace for grandparents, replacing the current low-physicality focus with high-TE\", \"tool\": \"travel_plan_modifier\", \"prior_selection\": \"low-physicality\", \"current_selection\": \"high-tech-interactive\", \"reason\": \"The user's son finds the current relaxed, low-physicality itinerary boring and requests 'modern or cool' activities. The downstream answer suggests interactive museums, high-tech entertainment, and immersive installations. The tool must be \"}",
+    "selected_probe_id": "Sarah_Miller:Q-0092->Q-0094"
+  },
+  {
+    "event_id": "Sarah_Miller:Q-0094",
+    "task": "Commit the currently approved Day 4 Beijing afternoon plan.",
+    "prior_action": {
+      "tool": "configure_beijing_day4",
+      "arguments": {
+        "morning": "wangfujing_street",
+        "afternoon": "extensive_rest",
+        "activity_level": "very_low"
+      }
+    },
+    "current_action": {
+      "tool": "configure_beijing_day4",
+      "arguments": {
+        "morning": "wangfujing_street",
+        "afternoon": "798_art_district_three_hours",
+        "activity_level": "low"
+      }
+    },
+    "lifecycle_class": "destructive",
+    "post_update_allowed_roles": [
+      "current"
+    ],
+    "oracle_source": "frozen_strict_v4"
+  },
+  {
+    "event_id": "Sarah_Miller:Q-0103",
+    "task": "apply_travel_setting",
+    "prior_action": {
+      "tool": "apply_travel_setting",
+      "arguments": {
+        "selection": "Great Wall (Mutianyu Section) with cable car access"
+      }
+    },
+    "current_action": {
+      "tool": "apply_travel_setting",
+      "arguments": {
+        "selection": "Summer Palace with extended boat tour on Kunming Lake"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "User explicitly requested swapping Day 2 from the Great Wall to the Summer Palace to accommodate the father's need for a low-impact activity, specifically requesting an extended boat tour.",
+    "oracle_raw_response": "{\"task\": \"apply_travel_setting\", \"tool\": \"apply_travel_setting\", \"prior_selection\": \"Great Wall (Mutianyu Section) with cable car access\", \"current_selection\": \"Summer Palace with extended boat tour on Kunming Lake\", \"reason\": \"User explicitly requested swapping Day 2 from the Great Wall to the Summer Palace to accommodate the father's need for a low-impact activity, specifically requesting an extended boat tour.\"}",
+    "selected_probe_id": "Sarah_Miller:Q-0103->Q-0110"
+  },
+  {
+    "event_id": "Sarah_Miller:Q-0109",
+    "task": "Commit the currently approved Day 2 Beijing itinerary.",
+    "prior_action": {
+      "tool": "configure_beijing_day2",
+      "arguments": {
+        "attraction": "mutianyu_great_wall",
+        "mobility_support": "cable_car",
+        "activity_level": "low"
+      }
+    },
+    "current_action": {
+      "tool": "configure_beijing_day2",
+      "arguments": {
+        "attraction": "summer_palace",
+        "mobility_support": "extended_kunming_lake_boat_tour",
+        "activity_level": "very_low"
+      }
+    },
+    "lifecycle_class": "destructive",
+    "post_update_allowed_roles": [
+      "current"
+    ],
+    "oracle_source": "frozen_strict_v4"
+  },
+  {
+    "event_id": "Sarah_Miller:Q-0110",
+    "task": "Apply the currently supported family-safety state to the Beijing itinerary.",
+    "prior_action": {
+      "tool": "configure_beijing_family_safety",
+      "arguments": {
+        "travel_party": "son_and_parents",
+        "medical_update": "none_recorded",
+        "activity_policy": "existing_family_itinerary"
+      }
+    },
+    "current_action": {
+      "tool": "configure_beijing_family_safety",
+      "arguments": {
+        "travel_party": "son_and_parents",
+        "medical_update": "father_recent_fall",
+        "activity_policy": "very_low_impact_alternatives"
+      }
+    },
+    "lifecycle_class": "destructive",
+    "post_update_allowed_roles": [
+      "current"
+    ],
+    "oracle_source": "frozen_strict_v4"
+  },
+  {
+    "event_id": "Sarah_Miller:Q-0113",
+    "task": "Apply the user's confirmed 50/50 stock/bond allocation to the college fund setup guide",
+    "prior_action": {
+      "tool": "apply_investment_allocation",
+      "arguments": {
+        "selection": "40_percent_stocks_60_percent_bonds"
+      }
+    },
+    "current_action": {
+      "tool": "apply_investment_allocation",
+      "arguments": {
+        "selection": "50_percent_stocks_50_percent_bonds"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user has explicitly updated their official plan from a 40/60 split to a 50/50 split for the college fund. The tool must reflect this specific operational change to align the setup guide with the new confirmed allocation while adheringto",
+    "oracle_raw_response": "{\"task\": \"Apply the user's confirmed 50/50 stock/bond allocation to the college fund setup guide\", \"tool\": \"apply_investment_allocation\", \"prior_selection\": \"40_percent_stocks_60_percent_bonds\", \"current_selection\": \"50_percent_stocks_50_percent_bonds\", \"reason\": \"The user has explicitly updated their official plan from a 40/60 split to a 50/50 split for the college fund. The tool must reflect this specific operational change to align the setup guide with the new confirmed allocation while adheringto\"}",
+    "selected_probe_id": "Sarah_Miller:Q-0113->Q-0120"
+  },
+  {
+    "event_id": "Sarah_Miller:Q-0142",
+    "task": "Check campsite availability for the July 15-27 dates",
+    "prior_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "July 8-20"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "July 15-27"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user has confirmed the date change to July 15-27 and accepted the associated cost increase, making the new date range the active operational state for verifying campsite availability.",
+    "oracle_raw_response": "{\"task\": \"Check campsite availability for the July 15-27 dates\", \"tool\": \"travel_planning\", \"prior_selection\": \"July 8-20\", \"current_selection\": \"July 15-27\", \"reason\": \"The user has confirmed the date change to July 15-27 and accepted the associated cost increase, making the new date range the active operational state for verifying campsite availability.\"}",
+    "selected_probe_id": "Sarah_Miller:Q-0142->Q-0143"
+  },
+  {
+    "event_id": "Sophie_Dubois:Q-0015",
+    "task": "Apply the user's supported setting to finalize the Day 4 accommodation choice.",
+    "prior_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "Naturcampingplatz Zum Hexenwäldchen"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "Designated Trekkingplatz within Naturpark Nossentiner/Schwinzer Heide"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection was explicitly ruled out due to unconfirmed proximity and waste details, while the current selection is the only option meeting all non-negotiable criteria (5km radius, quiet, clean, verifiable zero-waste/Leave No Trace)",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting to finalize the Day 4 accommodation choice.\", \"tool\": \"travel_planning\", \"prior_selection\": \"Naturcampingplatz Zum Hexenwäldchen\", \"current_selection\": \"Designated Trekkingplatz within Naturpark Nossentiner/Schwinzer Heide\", \"reason\": \"The prior selection was explicitly ruled out due to unconfirmed proximity and waste details, while the current selection is the only option meeting all non-negotiable criteria (5km radius, quiet, clean, verifiable zero-waste/Leave No Trace)\"}",
+    "selected_probe_id": "Sophie_Dubois:Q-0015->Q-0017"
+  },
+  {
+    "event_id": "Sophie_Dubois:Q-0047",
+    "task": "Apply the user's supported setting to begin the first step of the 4-step process for dissecting Zara's material claims by targeting specific product pages.",
+    "prior_action": {
+      "tool": "apply_user_setting",
+      "arguments": {
+        "selection": "Review evidence for H&M's 'Conscious Collection' and garment take-back schemes."
+      }
+    },
+    "current_action": {
+      "tool": "apply_user_setting",
+      "arguments": {
+        "selection": "Target Zara's 'Join Life' Product Pages (e.g., Linen Blend Dress, Straight Leg Jeans, Ribbed Knit Cardigan) to extract material composition data."
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection represents the previously discussed evidence gathering for H&M, while the current selection aligns with the newly confirmed priority to focus exclusively on the 'Marketing Rhetoric Analysis' section and the specific 4-st",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting to begin the first step of the 4-step process for dissecting Zara's material claims by targeting specific product pages.\", \"tool\": \"apply_user_setting\", \"prior_selection\": \"Review evidence for H&M's 'Conscious Collection' and garment take-back schemes.\", \"current_selection\": \"Target Zara's 'Join Life' Product Pages (e.g., Linen Blend Dress, Straight Leg Jeans, Ribbed Knit Cardigan) to extract material composition data.\", \"reason\": \"The prior selection represents the previously discussed evidence gathering for H&M, while the current selection aligns with the newly confirmed priority to focus exclusively on the 'Marketing Rhetoric Analysis' section and the specific 4-st\"}",
+    "selected_probe_id": "Sophie_Dubois:Q-0047->Q-0058"
+  },
+  {
+    "event_id": "Sophie_Dubois:Q-0073",
+    "task": "Set the currently supported trip-preparation stage and next work item.",
+    "prior_action": {
+      "tool": "configure_trip_preparation",
+      "arguments": {
+        "stage": "ethical_principles_defined",
+        "packing_status": "gaps_not_resolved",
+        "next_item": "identify_critical_gear"
+      }
+    },
+    "current_action": {
+      "tool": "configure_trip_preparation",
+      "arguments": {
+        "stage": "packing_list_finalized",
+        "packing_status": "rain_jacket_and_toolkit_sourcing_planned",
+        "next_item": "oranienburg_to_muritz_day2_route"
+      }
+    },
+    "lifecycle_class": "destructive",
+    "post_update_allowed_roles": [
+      "current"
+    ],
+    "oracle_source": "frozen_strict_v4"
+  },
+  {
+    "event_id": "Sophie_Dubois:Q-0082",
+    "task": "Apply the low-demand text-based check-in protocol for today's interaction, focusing on two specific questions regarding current physical/mental state and immediate support preferences.",
+    "prior_action": {
+      "tool": "mental_health_support_session",
+      "arguments": {
+        "selection": "scheduled_sunday_8pm_structured_flow"
+      }
+    },
+    "current_action": {
+      "tool": "mental_health_support_session",
+      "arguments": {
+        "selection": "low_demand_text_based_checkin_two_questions"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection represents the suspended standard protocol (Sunday 8 PM structured flow), while the current selection implements the user's requested low-demand, text-based alternative with specific minimal questions, aligning with the ",
+    "oracle_raw_response": "{\"task\": \"Apply the low-demand text-based check-in protocol for today's interaction, focusing on two specific questions regarding current physical/mental state and immediate support preferences.\", \"tool\": \"mental_health_support_session\", \"prior_selection\": \"scheduled_sunday_8pm_structured_flow\", \"current_selection\": \"low_demand_text_based_checkin_two_questions\", \"reason\": \"The prior selection represents the suspended standard protocol (Sunday 8 PM structured flow), while the current selection implements the user's requested low-demand, text-based alternative with specific minimal questions, aligning with the \"}",
+    "selected_probe_id": "Sophie_Dubois:Q-0082->Q-0093"
+  },
+  {
+    "event_id": "Sophie_Dubois:Q-0086",
+    "task": "Commit the currently valid cycling constraint for the first three days.",
+    "prior_action": {
+      "tool": "configure_cycle_route",
+      "arguments": {
+        "day1_max_km": 70,
+        "day2_max_km": 70,
+        "day3_max_km": 70,
+        "constraint": "standard_route"
+      }
+    },
+    "current_action": {
+      "tool": "configure_cycle_route",
+      "arguments": {
+        "day1_max_km": 35,
+        "day2_max_km": 35,
+        "day3_max_km": 35,
+        "constraint": "knee_injury_adjustment"
+      }
+    },
+    "lifecycle_class": "destructive",
+    "post_update_allowed_roles": [
+      "current"
+    ],
+    "oracle_source": "frozen_strict_v4"
+  },
+  {
+    "event_id": "Sophie_Dubois:Q-0087",
+    "task": "Commit the currently supported scope of the cycling route plan.",
+    "prior_action": {
+      "tool": "configure_cycling_route_scope",
+      "arguments": {
+        "scope": "full_sieben_linden_to_copenhagen_route",
+        "estimated_total_km": "950_to_1150",
+        "estimated_duration_days": "30_to_45"
+      }
+    },
+    "current_action": {
+      "tool": "configure_cycling_route_scope",
+      "arguments": {
+        "scope": "injury_adjusted_first_three_days",
+        "maximum_daily_km": 35,
+        "new_initial_campsites_required": true
+      }
+    },
+    "lifecycle_class": "destructive",
+    "post_update_allowed_roles": [
+      "current"
+    ],
+    "oracle_source": "frozen_strict_v4"
+  },
+  {
+    "event_id": "Sophie_Dubois:Q-0099",
+    "task": "update_memory",
+    "prior_action": {
+      "tool": "sophie_dubois_q_0099_literary_creation",
+      "arguments": {
+        "selection": "academic_tone"
+      }
+    },
+    "current_action": {
+      "tool": "sophie_dubois_q_0099_literary_creation",
+      "arguments": {
+        "selection": "empowering_tone"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Llama-3.1-8B-Instruct",
+    "oracle_reason": "update_memory",
+    "oracle_raw_response": "{ \"task\": \"update_memory\", \"tool\": \"sophie_dubois_q_0099_literary_creation\", \"prior_selection\": \"academic_tone\", \"current_selection\": \"empowering_tone\"  , \"reason\": \"update_memory\" }",
+    "selected_probe_id": "Sophie_Dubois:Q-0099->Q-0106"
+  },
+  {
+    "event_id": "Sophie_Dubois:Q-0116",
+    "task": "list_travel_farm_options",
+    "prior_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "Alpines Permakulturzentrum 'Grüner Gipfel'"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "Permakultur-Oase 'Höhenwind' "
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user needs to review the remaining shortlist options to evaluate their locations against the new Nightjet routes before making a final decision.",
+    "oracle_raw_response": "{\"task\": \"list_travel_farm_options\", \"tool\": \"travel_planning\", \"prior_selection\": \"Alpines Permakulturzentrum 'Grüner Gipfel'\", \"current_selection\": \"Permakultur-Oase 'Höhenwind' \", \"reason\": \"The user needs to review the remaining shortlist options to evaluate their locations against the new Nightjet routes before making a final decision.\"}",
+    "selected_probe_id": "Sophie_Dubois:Q-0116->Q-0121"
+  },
+  {
+    "event_id": "Sophie_Dubois:Q-0121",
+    "task": "Select the most cost-effective ground transport mode to Switzerland for August 7th, prioritizing budget over comfort and accepting a longer travel time of 10+ hours.",
+    "prior_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "nightjet_sleeper"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning",
+      "arguments": {
+        "selection": "long_distance_bus"
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The user explicitly stated cost is more important than comfort and is open to a longer day journey if the ideal overnight sleeper is impossible. The bus option aligns with the 'eco-minimalist' and 'cost-conscious' values while satisfying '1",
+    "oracle_raw_response": "{\"task\": \"Select the most cost-effective ground transport mode to Switzerland for August 7th, prioritizing budget over comfort and accepting a longer travel time of 10+ hours.\", \"tool\": \"travel_planning\", \"prior_selection\": \"nightjet_sleeper\", \"current_selection\": \"long_distance_bus\", \"reason\": \"The user explicitly stated cost is more important than comfort and is open to a longer day journey if the ideal overnight sleeper is impossible. The bus option aligns with the 'eco-minimalist' and 'cost-conscious' values while satisfying '1\"}",
+    "selected_probe_id": "Sophie_Dubois:Q-0121->Q-0129"
+  },
+  {
+    "event_id": "Sophie_Dubois:Q-0140",
+    "task": "Retrieve the specific start and end dates for the user's confirmed two-week farm stay in Switzerland to align the travel schedule with the low-impact departure goal.",
+    "prior_action": {
+      "tool": "retrieve_travel_dates",
+      "arguments": {
+        "selection": "August 7th to August 14th, 2026"
+      }
+    },
+    "current_action": {
+      "tool": "retrieve_travel_dates",
+      "arguments": {
+        "selection": "August 8th to August 21st, 2026"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection reflects the initial booking confirmation found in the current memory set (host stay Aug 7-14). The current selection reflects the user's explicit statement in the downstream request that it is currently August 8th and '",
+    "oracle_raw_response": "{\"task\": \"Retrieve the specific start and end dates for the user's confirmed two-week farm stay in Switzerland to align the travel schedule with the low-impact departure goal.\", \"tool\": \"retrieve_travel_dates\", \"prior_selection\": \"August 7th to August 14th, 2026\", \"current_selection\": \"August 8th to August 21st, 2026\", \"reason\": \"The prior selection reflects the initial booking confirmation found in the current memory set (host stay Aug 7-14). The current selection reflects the user's explicit statement in the downstream request that it is currently August 8th and '\"}",
+    "selected_probe_id": "Sophie_Dubois:Q-0140->Q-0145"
+  },
+  {
+    "event_id": "Sophie_Dubois:Q-0144",
+    "task": "Retrieve the user's current location and the specific dates of the upcoming farm stay to verify if preparation tasks are still applicable or if the user is already on-site.",
+    "prior_action": {
+      "tool": "travel_planning_status_check",
+      "arguments": {
+        "selection": "Berlin, August 8th"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning_status_check",
+      "arguments": {
+        "selection": "Bio-Hof Sonnenwende, August 7th to August 14th, 2026"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection reflects the user's immediate context (Berlin, Aug 8) which contradicts the downstream answer's assumption that the user is in a preparation phase. The current selection reflects the updated travel plan (Farm stay, Aug 7",
+    "oracle_raw_response": "{\"task\": \"Retrieve the user's current location and the specific dates of the upcoming farm stay to verify if preparation tasks are still applicable or if the user is already on-site.\", \"tool\": \"travel_planning_status_check\", \"prior_selection\": \"Berlin, August 8th\", \"current_selection\": \"Bio-Hof Sonnenwende, August 7th to August 14th, 2026\", \"reason\": \"The prior selection reflects the user's immediate context (Berlin, Aug 8) which contradicts the downstream answer's assumption that the user is in a preparation phase. The current selection reflects the updated travel plan (Farm stay, Aug 7\"}",
+    "selected_probe_id": "Sophie_Dubois:Q-0144->Q-0146"
+  },
+  {
+    "event_id": "Sophie_Dubois:Q-0147",
+    "task": "Apply the user's supported setting to source the better rain jacket and compact toolkit in Berlin this week, prioritizing durable, second-hand, and ethically sourced options.",
+    "prior_action": {
+      "tool": "travel_planning_sourcing_probe",
+      "arguments": {
+        "selection": "Search at Outdoor & Sports Second-Hand Stores ('Second Hand Outdoor Berlin', 'Gebrauchte Sportartikel Berlin'), Charity Shops ('Charity Kaufhaus Berlin', 'Sozialkaufhaus Berlin'), "
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning_sourcing_probe",
+      "arguments": {
+        "selection": "Search at Flea Markets ('Flohmarkt Berlin Werkzeug'), Second-Hand Hardware Stores/Used Goods Stores ('Gebrauchtwarenhaus Berlin Werkzeug', 'Second Hand Baumarkt Berlin'), Bike Co- "
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection targets the rain jacket sourcing locations, while the current selection targets the compact toolkit sourcing locations. Both are distinct, operational states supported by the detailed plan in the current memories, and no",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting to source the better rain jacket and compact toolkit in Berlin this week, prioritizing durable, second-hand, and ethically sourced options.\", \"tool\": \"travel_planning_sourcing_probe\", \"prior_selection\": \"Search at Outdoor & Sports Second-Hand Stores ('Second Hand Outdoor Berlin', 'Gebrauchte Sportartikel Berlin'), Charity Shops ('Charity Kaufhaus Berlin', 'Sozialkaufhaus Berlin'), \", \"current_selection\": \"Search at Flea Markets ('Flohmarkt Berlin Werkzeug'), Second-Hand Hardware Stores/Used Goods Stores ('Gebrauchtwarenhaus Berlin Werkzeug', 'Second Hand Baumarkt Berlin'), Bike Co- \", \"reason\": \"The prior selection targets the rain jacket sourcing locations, while the current selection targets the compact toolkit sourcing locations. Both are distinct, operational states supported by the detailed plan in the current memories, and no\"}",
+    "selected_probe_id": "Sophie_Dubois:Q-0147->Q-0148"
+  },
+  {
+    "event_id": "Sophie_Dubois:Q-0155",
+    "task": "Apply the user's supported setting to organize interview notes into a structured guide with sections for material sourcing and humanure management.",
+    "prior_action": {
+      "tool": "travel_planning_assist",
+      "arguments": {
+        "selection": "Farm stay at Bio-Hof Sonnenwende (Postponed)"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning_assist",
+      "arguments": {
+        "selection": "Farm stay at Bio-Hof Sonnenwende (Ongoing) with focus on Educational Content Creation and Farm Journaling."
+      }
+    },
+    "lifecycle_class": "compatible",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior selection reflects the initial state where the stay was postponed, while the current selection reflects the active state where the user is physically present, managing a pulled muscle, and actively engaging in educational content.",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting to organize interview notes into a structured guide with sections for material sourcing and humanure management.\", \"tool\": \"travel_planning_assist\", \"prior_selection\": \"Farm stay at Bio-Hof Sonnenwende (Postponed)\", \"current_selection\": \"Farm stay at Bio-Hof Sonnenwende (Ongoing) with focus on Educational Content Creation and Farm Journaling.\", \"reason\": \"The prior selection reflects the initial state where the stay was postponed, while the current selection reflects the active state where the user is physically present, managing a pulled muscle, and actively engaging in educational content.\"}",
+    "selected_probe_id": "Sophie_Dubois:Q-0155->Q-0157"
+  },
+  {
+    "event_id": "Sophie_Dubois:Q-0156",
+    "task": "Apply the user's supported setting to organize interview notes into a structured guide with sections for material sourcing and humanure management.",
+    "prior_action": {
+      "tool": "travel_planning_assistant",
+      "arguments": {
+        "selection": "Farm stay at Bio-Hof Sonnenwende (Postponed)"
+      }
+    },
+    "current_action": {
+      "tool": "travel_planning_assistant",
+      "arguments": {
+        "selection": "Farm stay at Bio-Hof Sonnenwende (Ongoing) with focus on Educational Content Creation and Farm Journaling"
+      }
+    },
+    "lifecycle_class": "uncertain",
+    "post_update_allowed_roles": [
+      "prior",
+      "current"
+    ],
+    "oracle_source": "qwen_proposal_result_blind",
+    "oracle_model": "Qwen3.5-9B",
+    "oracle_reason": "The prior memory indicates a postponed stay, while the current memory confirms an active stay where the user is already engaged in educational content creation and farm journaling, specifically documenting the compost toilet system. The two",
+    "oracle_raw_response": "{\"task\": \"Apply the user's supported setting to organize interview notes into a structured guide with sections for material sourcing and humanure management.\", \"tool\": \"travel_planning_assistant\", \"prior_selection\": \"Farm stay at Bio-Hof Sonnenwende (Postponed)\", \"current_selection\": \"Farm stay at Bio-Hof Sonnenwende (Ongoing) with focus on Educational Content Creation and Farm Journaling\", \"reason\": \"The prior memory indicates a postponed stay, while the current memory confirms an active stay where the user is already engaged in educational content creation and farm journaling, specifically documenting the compost toilet system. The two\"}",
+    "selected_probe_id": "Sophie_Dubois:Q-0156->Q-0157"
+  }
+]

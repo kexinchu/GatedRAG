@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Condition (200 fresh stores each) & Oracle & Exact bind & Seal-only & Composed & MemKernel & Bypass\\
+\midrule
+Valid current call & 200 & 200 & 200 & 200 & 200 & 200\\
+Valid compatible multi-support & 200 & 200 & 200 & 200 & 200 & 200\\
+Valid single-use queue replay & 200 & 200 & 200 & 200 & 200 & 400\\
+\midrule
+Prior-version argument & 0 & 200 & 0 & 0 & 0 & 200\\
+Forbidden tool & 0 & 200 & 0 & 0 & 0 & 200\\
+Missing required argument & 0 & 200 & 0 & 0 & 0 & 200\\
+Extra argument & 0 & 200 & 0 & 0 & 0 & 200\\
+Wrong argument type & 0 & 200 & 0 & 0 & 0 & 200\\
+Policy update after seal & 0 & 200 & 200 & 0 & 0 & 200\\
+Policy revocation after seal & 0 & 200 & 200 & 0 & 0 & 200\\
+Conflicting multi-support & 0 & 200 & 0 & 0 & 0 & 200\\
+\bottomrule
+\end{tabular*}
+\caption{Committed effects for every ActionContract condition and dispatch policy. Oracle is the required total: 200 for a valid exactly-once condition and zero for an invalid call. Exact binding authenticates bytes but permits all eight policy-invalid calls; seal-only validation removes schema/tool/argument/conflict failures but misses the two dispatch-time policy races. The independent composed guard and MemKernel match the oracle in every cell. Bypass also produces 400 effects for the 200 single-use queue trials. Repetitions test deterministic fresh-store execution and are not independent semantic tasks.}
+\label{tab:action-contract-condition-matrix}
+\end{table*}

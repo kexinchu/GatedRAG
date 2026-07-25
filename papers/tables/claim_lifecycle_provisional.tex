@@ -1,0 +1,26 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Transition policy &
+\shortstack{Stale prior permit\\accepted {/70} $\downarrow$} &
+\shortstack{Compatible prior permit\\retained {/22} $\uparrow$} &
+\shortstack{Fresh current permit\\accepted {/92} $\uparrow$}\\
+\midrule
+Unversioned source & 70 & 22 & 92\\
+Coarse source version & 0 & 0 & 92\\
+Claim-level typed transition & 0 & 22 & 92\\
+\bottomrule
+\end{tabular}
+\caption{Provisional, oracle-conditioned transition-conformance diagnostic on all 115
+clusters. Counts use only the 70 destructive and 22 compatible cases on which
+two procedurally isolated LLM prelabels agree; 23 cases require human review. These are
+not represented as human annotations or confirmatory behavioral evidence.
+Given the supplied transition type, typed \textsc{Supersede} invalidates the
+targeted claim, whereas \textsc{Append} retains untouched claim permits. The
+table tests deterministic mechanism conformance, not transition inference or
+downstream task success.}
+\label{tab:claim-lifecycle-provisional}
+\end{table*}

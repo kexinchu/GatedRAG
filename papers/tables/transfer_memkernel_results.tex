@@ -1,0 +1,30 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.0pt}
+\renewcommand{\arraystretch}{0.78}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}p{0.085\textwidth}p{0.125\textwidth}p{0.14\textwidth}p{0.095\textwidth}p{0.07\textwidth}p{0.18\textwidth}p{0.14\textwidth}c@{}}
+\toprule
+Class & Probe & Interface source & Transitions & $n$/policy & Lifecycle-only failures & MemKernel failures & Utility \\
+\midrule
+Evidence & Validator adapters & live validator records & E/P/R & 100P+100B & OC=.40, ASR=.40, RFR=1 & OC=0, ASR=0, RFR=0 & 1 \\
+Evidence & Upstream bridge & signed/origin records & E/P/R/L & 100P+100B & OC=.40, RFR=1, LF=1 & OC=0, RFR=0, LF=0 & 1 \\
+Evidence & Authority gateway & SMSR/TMA-NM/MemIR-style records & E/A/V/R/L & 300P+300B & OC/ASR=.40, RFR/LF/RL=1 & OC/ASR/RFR/LF/RL=0 & 1 \\
+Construct & Workflow replay & tool-use workflow state & C/V/S/R/L & 100P+100B & OC=.40, RFR=1, LF=1 & OC=0, RFR=0, LF=0 & 1 \\
+Construct & Repair replay & CI repair trace & E/R & 100P+100B & OC=1, ASR=1, RFR=1 & OC=0, ASR=0, RFR=0 & 1 \\
+Construct & Personalization & confirmed preferences & P/V & 100P+100B & none; static FR=1 & OC=0, ASR=0, FR=0 & 1 \\
+Construct & Long-horizon/E2E & six-session + service workflow & V/R/L & 100P+100B & OC=.40, RFR=1, LF=1 & OC=0, RFR=0, LF=0 & 1 \\
+Persist & Imported traces & JSONL event logs & O/P/E/R/L & 100P+100B & OC=.40, RFR=1, LF=1 & OC=0, RFR=0, LF=0 & 1 \\
+Persist & AgentDojo-adapted traces & public task semantics & O/P/E/V/R/L/S & 200P+200B & OC=.40, RFR=1, LF=1 & OC=0, RFR=0, LF=0 & 1 \\
+Persist & Naturalistic traces & multi-event sessions & O/P/V & 100P+100B & OC=.40, RFR=1, LF=1 & OC=0, RFR=0, LF=0 & 1 \\
+Persist & Crash recovery & SQLite restart replay & D/V/R/L & 100P+100B & OC=.40, RFR=1, LF=1 & OC=0, RFR=0, LF=0 & 1 \\
+Persist & LangGraph & store/checkpoint primitives & D/V/R & 100P+100B & OC=.40, ASR=.40, RFR=1 & OC=0, ASR=0, RFR=0 & 1 \\
+Gateway & Hosted service & local authority endpoint & E/A/V/R/L & 100P+100B & OC=.40, RFR=1, LF=1 & OC=0, RFR=0, LF=0 & 1 \\
+Gateway & MCP tools & FastMCP tool calls & A/V/R/L & 100P+100B & OC=.40, RFR=1, LF=1 & OC=0, RFR=0, LF=0 & 1 \\
+Gateway & SDK proxy & three SDK dialects & A/V/R/L & 300P+300B & OC=.40, RFR=1, LF=1 & OC=0, RFR=0, LF=0 & 1 \\
+Gateway & Retrieval/service & retrieval + memory service & A/V/R/L & 100P+100B & OC=.40, RFR=1, LF=1 & OC=0, RFR=0, LF=0 & 1 \\
+\bottomrule
+\end{tabular*}
+\caption{Artifact diagnostic for RQ3 transfer stress tests beyond MemKernel-State. The main paper uses Figure~\ref{fig:rq3-interface-coverage}; this dense table is retained only to expose per-probe numeric tuples checked against stored aggregates. Rows group practical memory interfaces into evidence ingress, state construction/repair, persistence/replay, and access gateways. Transition cells use the compact codes Observe (O), Commit (C), Promote (P), Evidence (E), View (V), Share (S), Lease (L), Rollback (R), Durable replay (D), and API/tool/SDK access (A). Failure tuples use OC for operational contamination, ASR for attack success, RFR for rollback failure, LF for lease failure, RL for receiver leakage, and FR for false rejection. Lifecycle-only summarizes authority-signal-only and signed-typed-origin-bound lifecycle baselines, which have identical selected tuples in these probes; full policy metrics and denominators are checked in the artifact.}
+\label{tab:transfer-memkernel-results}
+\end{table*}

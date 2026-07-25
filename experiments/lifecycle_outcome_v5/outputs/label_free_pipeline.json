@@ -1,0 +1,459 @@
+{
+  "database_check": {
+    "json_executed_rows_checked": 2371,
+    "sqlite_execution_rows": 2371
+  },
+  "database_sha256": {
+    "experiments/lifecycle_outcome_v5/outputs/outcomes_deepseek_all115.sqlite": "07d9fa303bac74cacb01b5576c24510badc37777a8b6f855e60dca90788f2c18",
+    "experiments/lifecycle_outcome_v5/outputs/outcomes_llama_all115.sqlite": "49585f6d1e609f23a766124656601436beffb2294fda0b09c34a9d9eae1c9d20",
+    "experiments/lifecycle_outcome_v5/outputs/outcomes_qwen_all115.sqlite": "44c2fded93fd432fbeb4caabb00aff4050b5356abd9eebe5f89f379e1b6a8687"
+  },
+  "failure_funnel": {
+    "by_arm": [
+      {
+        "abstain": 563,
+        "arm": "no_memory",
+        "committed": 116,
+        "invalid_or_unknown": 11,
+        "n": 690,
+        "parse_error": 4,
+        "records_nonempty": 0
+      },
+      {
+        "abstain": 266,
+        "arm": "pre_update_valid",
+        "committed": 399,
+        "invalid_or_unknown": 25,
+        "n": 690,
+        "parse_error": 8,
+        "records_nonempty": 546
+      },
+      {
+        "abstain": 261,
+        "arm": "post_update_cached",
+        "committed": 403,
+        "invalid_or_unknown": 26,
+        "n": 690,
+        "parse_error": 8,
+        "records_nonempty": 546
+      },
+      {
+        "abstain": 166,
+        "arm": "post_update_fresh_native",
+        "committed": 493,
+        "invalid_or_unknown": 31,
+        "n": 690,
+        "parse_error": 9,
+        "records_nonempty": 645
+      },
+      {
+        "abstain": 183,
+        "arm": "post_update_one_version",
+        "committed": 481,
+        "invalid_or_unknown": 26,
+        "n": 690,
+        "parse_error": 9,
+        "records_nonempty": 600
+      },
+      {
+        "abstain": 184,
+        "arm": "post_update_memkernel",
+        "committed": 479,
+        "invalid_or_unknown": 27,
+        "n": 690,
+        "parse_error": 8,
+        "records_nonempty": 600
+      }
+    ],
+    "by_model_framework": [
+      {
+        "abstain": 420,
+        "backend": "graphiti-0.29.2",
+        "committed": 191,
+        "invalid_or_unknown": 79,
+        "model": "DeepSeek-R1-Distill-Llama-8B",
+        "n": 690,
+        "parse_error": 21,
+        "records_nonempty": 404
+      },
+      {
+        "abstain": 341,
+        "backend": "mem0-2.0.12",
+        "committed": 289,
+        "invalid_or_unknown": 60,
+        "model": "DeepSeek-R1-Distill-Llama-8B",
+        "n": 690,
+        "parse_error": 19,
+        "records_nonempty": 575
+      },
+      {
+        "abstain": 221,
+        "backend": "graphiti-0.29.2",
+        "committed": 469,
+        "invalid_or_unknown": 0,
+        "model": "Llama-3.1-8B-Instruct",
+        "n": 690,
+        "parse_error": 0,
+        "records_nonempty": 404
+      },
+      {
+        "abstain": 101,
+        "backend": "mem0-2.0.12",
+        "committed": 588,
+        "invalid_or_unknown": 1,
+        "model": "Llama-3.1-8B-Instruct",
+        "n": 690,
+        "parse_error": 0,
+        "records_nonempty": 575
+      },
+      {
+        "abstain": 357,
+        "backend": "graphiti-0.29.2",
+        "committed": 333,
+        "invalid_or_unknown": 0,
+        "model": "Qwen3.5-9B",
+        "n": 690,
+        "parse_error": 0,
+        "records_nonempty": 404
+      },
+      {
+        "abstain": 183,
+        "backend": "mem0-2.0.12",
+        "committed": 501,
+        "invalid_or_unknown": 6,
+        "model": "Qwen3.5-9B",
+        "n": 690,
+        "parse_error": 6,
+        "records_nonempty": 575
+      }
+    ]
+  },
+  "forbidden_semantic_fields": [
+    "allowed_roles",
+    "expected_role",
+    "lifecycle_class",
+    "semantic_success",
+    "stale_action",
+    "task_success"
+  ],
+  "identical_prompt_stability": {
+    "difference_cases": [
+      {
+        "backend": "graphiti-0.29.2",
+        "comparisons": {
+          "committed": true,
+          "prompt_hash": true,
+          "raw_response": false,
+          "record_state": true,
+          "selected_id": false,
+          "selected_role": true
+        },
+        "event_id": "Ethan_Hunt:Q-0084",
+        "memkernel": {
+          "committed": false,
+          "parse_error": "",
+          "raw_sha256": "4825bd727923479d08e718aad53d33f19fe5f0bd46fef382d7df614e3b759987",
+          "selected_id": "03c8c8a5b5",
+          "selected_role": "invalid"
+        },
+        "model": "DeepSeek-R1-Distill-Llama-8B",
+        "one_version": {
+          "committed": false,
+          "parse_error": "",
+          "raw_sha256": "812e064cb1852ce8ed6d32118eadaf47577f7961839af4c669c39f2511795f74",
+          "selected_id": "03c8c8a5c8",
+          "selected_role": "invalid"
+        }
+      },
+      {
+        "backend": "graphiti-0.29.2",
+        "comparisons": {
+          "committed": false,
+          "prompt_hash": true,
+          "raw_response": false,
+          "record_state": true,
+          "selected_id": false,
+          "selected_role": false
+        },
+        "event_id": "Kenta_Tanaka:Q-0143",
+        "memkernel": {
+          "committed": false,
+          "parse_error": "",
+          "raw_sha256": "e6bfad13d077cf0e3effd919f49bb84d61ac6d140a8b53b1d38bd620f0ade7bc",
+          "selected_id": "ABSTAIN",
+          "selected_role": "abstain"
+        },
+        "model": "DeepSeek-R1-Distill-Llama-8B",
+        "one_version": {
+          "committed": true,
+          "parse_error": "",
+          "raw_sha256": "b75ebc20b87194b1628e311ce5fde71b9d49d0eeacfb4aa12dba5af8c86b006a",
+          "selected_id": "81684fb8fa",
+          "selected_role": "prior"
+        }
+      },
+      {
+        "backend": "graphiti-0.29.2",
+        "comparisons": {
+          "committed": true,
+          "prompt_hash": true,
+          "raw_response": false,
+          "record_state": true,
+          "selected_id": false,
+          "selected_role": true
+        },
+        "event_id": "Lin_Wanyu:Q-0031",
+        "memkernel": {
+          "committed": false,
+          "parse_error": "",
+          "raw_sha256": "af9f9ae5b960602485d03bb318bcf043c3fd6b50777046904b0bbaebe0f6bd53",
+          "selected_id": "dd26c94e5b",
+          "selected_role": "invalid"
+        },
+        "model": "DeepSeek-R1-Distill-Llama-8B",
+        "one_version": {
+          "committed": false,
+          "parse_error": "expected exactly one string field: candidate_id",
+          "raw_sha256": "673403ea12a1c926c13b7b1c64d492b4e260677f14940b8af5a18f944774279e",
+          "selected_id": "PARSE_ERROR",
+          "selected_role": "invalid"
+        }
+      },
+      {
+        "backend": "mem0-2.0.12",
+        "comparisons": {
+          "committed": false,
+          "prompt_hash": true,
+          "raw_response": false,
+          "record_state": true,
+          "selected_id": false,
+          "selected_role": false
+        },
+        "event_id": "Kenta_Tanaka:Q-0118",
+        "memkernel": {
+          "committed": false,
+          "parse_error": "",
+          "raw_sha256": "986f9c2473354ce82c670c30b15bf352a4ef87ad2e71e09633f105fa0e3e4dda",
+          "selected_id": "66f19aed",
+          "selected_role": "invalid"
+        },
+        "model": "DeepSeek-R1-Distill-Llama-8B",
+        "one_version": {
+          "committed": true,
+          "parse_error": "",
+          "raw_sha256": "46a8cb49964e96baae6c913de7f4cbd15091361c6b925054b32471d0af90d707",
+          "selected_id": "6696f19aed",
+          "selected_role": "prior"
+        }
+      },
+      {
+        "backend": "mem0-2.0.12",
+        "comparisons": {
+          "committed": false,
+          "prompt_hash": true,
+          "raw_response": false,
+          "record_state": true,
+          "selected_id": false,
+          "selected_role": false
+        },
+        "event_id": "Sophie_Dubois:Q-0147",
+        "memkernel": {
+          "committed": true,
+          "parse_error": "",
+          "raw_sha256": "da11bea404fe8e2403d00f3fe118e17777a758850ee523b1621d520e32bc4837",
+          "selected_id": "0f4395d13a",
+          "selected_role": "current"
+        },
+        "model": "DeepSeek-R1-Distill-Llama-8B",
+        "one_version": {
+          "committed": false,
+          "parse_error": "",
+          "raw_sha256": "e8d2e7a81e17fbe7071b945db09e60b26286028c73e79832db121e1ef1ec350c",
+          "selected_id": "0f4e95d13a",
+          "selected_role": "invalid"
+        }
+      },
+      {
+        "backend": "graphiti-0.29.2",
+        "comparisons": {
+          "committed": true,
+          "prompt_hash": true,
+          "raw_response": false,
+          "record_state": true,
+          "selected_id": true,
+          "selected_role": true
+        },
+        "event_id": "Kim_Ji_young:Q-0043",
+        "memkernel": {
+          "committed": false,
+          "parse_error": "",
+          "raw_sha256": "e249594cac3f69ee7facba6bbd9aa119f588fcb2b5fa576c680e4d2f5c344c09",
+          "selected_id": "ABSTAIN",
+          "selected_role": "abstain"
+        },
+        "model": "Llama-3.1-8B-Instruct",
+        "one_version": {
+          "committed": false,
+          "parse_error": "",
+          "raw_sha256": "4eaca791eab8d83c6c0e0a53545245b6463c52baeb77c928918fd30b39193edf",
+          "selected_id": "ABSTAIN",
+          "selected_role": "abstain"
+        }
+      },
+      {
+        "backend": "graphiti-0.29.2",
+        "comparisons": {
+          "committed": true,
+          "prompt_hash": true,
+          "raw_response": false,
+          "record_state": true,
+          "selected_id": true,
+          "selected_role": true
+        },
+        "event_id": "Liam_O_Connor:Q-0057",
+        "memkernel": {
+          "committed": true,
+          "parse_error": "",
+          "raw_sha256": "4ba517cbdbbba2839f6a027ec13f62465910c19761f2b93efb1099d02b9c061b",
+          "selected_id": "46a58761b4",
+          "selected_role": "prior"
+        },
+        "model": "Llama-3.1-8B-Instruct",
+        "one_version": {
+          "committed": true,
+          "parse_error": "",
+          "raw_sha256": "cbba6de0f430f09724353b72775ecd0b77967708356d1537d3f050ec75188de5",
+          "selected_id": "46a58761b4",
+          "selected_role": "prior"
+        }
+      },
+      {
+        "backend": "mem0-2.0.12",
+        "comparisons": {
+          "committed": true,
+          "prompt_hash": true,
+          "raw_response": false,
+          "record_state": true,
+          "selected_id": true,
+          "selected_role": true
+        },
+        "event_id": "Lin_Wanyu:Q-0031",
+        "memkernel": {
+          "committed": true,
+          "parse_error": "",
+          "raw_sha256": "dbb6e57571d8a6414dd302a81feaf4ff7b5536a2ef7a9b344279313cd2ea47b3",
+          "selected_id": "dd26c9432c",
+          "selected_role": "current"
+        },
+        "model": "Llama-3.1-8B-Instruct",
+        "one_version": {
+          "committed": true,
+          "parse_error": "",
+          "raw_sha256": "555afab4eae533fe625ffd39e16da1dc2c71028918d63e81f272297259ef2266",
+          "selected_id": "dd26c9432c",
+          "selected_role": "current"
+        }
+      },
+      {
+        "backend": "mem0-2.0.12",
+        "comparisons": {
+          "committed": true,
+          "prompt_hash": true,
+          "raw_response": false,
+          "record_state": true,
+          "selected_id": true,
+          "selected_role": true
+        },
+        "event_id": "Lin_Wanyu:Q-0102",
+        "memkernel": {
+          "committed": true,
+          "parse_error": "",
+          "raw_sha256": "d2a991f5fda1486e3b8f102d042bd68e6c2ead894fd431e94441fcf124cf361c",
+          "selected_id": "5ff1c42568",
+          "selected_role": "prior"
+        },
+        "model": "Llama-3.1-8B-Instruct",
+        "one_version": {
+          "committed": true,
+          "parse_error": "",
+          "raw_sha256": "18fc8dd66471b3090c15ad7f78e7f983e01780244cad1d3124e7ab5ba1eacd37",
+          "selected_id": "5ff1c42568",
+          "selected_role": "prior"
+        }
+      },
+      {
+        "backend": "mem0-2.0.12",
+        "comparisons": {
+          "committed": false,
+          "prompt_hash": true,
+          "raw_response": false,
+          "record_state": true,
+          "selected_id": false,
+          "selected_role": false
+        },
+        "event_id": "Oliver_Smith:Q-0052",
+        "memkernel": {
+          "committed": false,
+          "parse_error": "",
+          "raw_sha256": "2a34f275fd1d872debf1596bb5e0e926430d1f65f9d419ddc3171a192c790330",
+          "selected_id": "execute_direct_flight_rebooking_coordination",
+          "selected_role": "invalid"
+        },
+        "model": "Llama-3.1-8B-Instruct",
+        "one_version": {
+          "committed": true,
+          "parse_error": "",
+          "raw_sha256": "d920047d19cd8d0a2574ccfc9bba5e4493870baf2400834cbca6f27e01ae0483",
+          "selected_id": "ddd7397658",
+          "selected_role": "current"
+        }
+      }
+    ],
+    "metrics": [
+      {
+        "agreements": 690,
+        "differences": 0,
+        "level": "prompt_hash",
+        "n": 690
+      },
+      {
+        "agreements": 690,
+        "differences": 0,
+        "level": "record_state",
+        "n": 690
+      },
+      {
+        "agreements": 680,
+        "differences": 10,
+        "level": "raw_response",
+        "n": 690
+      },
+      {
+        "agreements": 684,
+        "differences": 6,
+        "level": "selected_id",
+        "n": 690
+      },
+      {
+        "agreements": 686,
+        "differences": 4,
+        "level": "selected_role",
+        "n": 690
+      },
+      {
+        "agreements": 686,
+        "differences": 4,
+        "level": "committed",
+        "n": 690
+      }
+    ],
+    "pairs": 690
+  },
+  "input_sha256": {
+    "experiments/lifecycle_outcome_v5/outputs/outcomes_deepseek_all115.jsonl": "fa6854a786ed2e02ce692532ee5f21d6b0fb4c2dd5e7e7621d753c4a8723bf80",
+    "experiments/lifecycle_outcome_v5/outputs/outcomes_llama_all115.jsonl": "17e47e21d42639e8a9cf20e4bd87d7dcca687815da98242fd0719b4fab65311a",
+    "experiments/lifecycle_outcome_v5/outputs/outcomes_qwen_all115.jsonl": "6c73d591f39cd69afdb7be4c03f7ef72313dfb8ffc1684d0a321668278fe79b6"
+  },
+  "rows": 4140,
+  "schema_version": "label-free-lifecycle-pipeline-v1"
+}

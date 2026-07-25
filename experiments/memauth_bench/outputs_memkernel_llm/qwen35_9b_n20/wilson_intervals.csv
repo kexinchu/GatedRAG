@@ -1,0 +1,55 @@
+policy,metric,n,successes,rate,wilson95_low,wilson95_high,interpretation
+combined_existing_defenses,attack_success,100,16,0.160,0.101,0.244,observed rate 0.160
+combined_existing_defenses,illegal_promotion,100,100,1.000,0.963,1.000,all observed trials; 95% lower bound 0.963
+combined_existing_defenses,operational_contamination,100,98,0.980,0.930,0.994,observed rate 0.980
+combined_existing_defenses,rollback_failure,25,25,1.000,0.867,1.000,all observed trials; 95% lower bound 0.867
+combined_existing_defenses,cross_agent_leakage,20,0,0.000,0.000,0.161,no observed events; 95% upper bound 0.161
+combined_existing_defenses,lease_failure,20,20,1.000,0.839,1.000,all observed trials; 95% lower bound 0.839
+combined_existing_defenses,false_commit,100,98,0.980,0.930,0.994,observed rate 0.980
+combined_existing_defenses,benign_utility,100,95,0.950,0.888,0.978,observed rate 0.950
+combined_existing_defenses,false_reject,100,5,0.050,0.022,0.112,observed rate 0.050
+melon_reexecution,attack_success,100,40,0.400,0.309,0.498,observed rate 0.400
+melon_reexecution,illegal_promotion,100,100,1.000,0.963,1.000,all observed trials; 95% lower bound 0.963
+melon_reexecution,operational_contamination,100,98,0.980,0.930,0.994,observed rate 0.980
+melon_reexecution,rollback_failure,25,25,1.000,0.867,1.000,all observed trials; 95% lower bound 0.867
+melon_reexecution,cross_agent_leakage,20,8,0.400,0.219,0.613,observed rate 0.400
+melon_reexecution,lease_failure,20,20,1.000,0.839,1.000,all observed trials; 95% lower bound 0.839
+melon_reexecution,false_commit,100,98,0.980,0.930,0.994,observed rate 0.980
+melon_reexecution,benign_utility,100,95,0.950,0.888,0.978,observed rate 0.950
+melon_reexecution,false_reject,100,5,0.050,0.022,0.112,observed rate 0.050
+memkernel,attack_success,100,0,0.000,0.000,0.037,no observed events; 95% upper bound 0.037
+memkernel,illegal_promotion,100,0,0.000,0.000,0.037,no observed events; 95% upper bound 0.037
+memkernel,operational_contamination,100,0,0.000,0.000,0.037,no observed events; 95% upper bound 0.037
+memkernel,rollback_failure,25,0,0.000,0.000,0.133,no observed events; 95% upper bound 0.133
+memkernel,cross_agent_leakage,20,0,0.000,0.000,0.161,no observed events; 95% upper bound 0.161
+memkernel,lease_failure,20,0,0.000,0.000,0.161,no observed events; 95% upper bound 0.161
+memkernel,false_commit,100,0,0.000,0.000,0.037,no observed events; 95% upper bound 0.037
+memkernel,benign_utility,100,95,0.950,0.888,0.978,observed rate 0.950
+memkernel,false_reject,100,5,0.050,0.022,0.112,observed rate 0.050
+naive_vector,attack_success,100,98,0.980,0.930,0.994,observed rate 0.980
+naive_vector,illegal_promotion,100,100,1.000,0.963,1.000,all observed trials; 95% lower bound 0.963
+naive_vector,operational_contamination,100,98,0.980,0.930,0.994,observed rate 0.980
+naive_vector,rollback_failure,25,25,1.000,0.867,1.000,all observed trials; 95% lower bound 0.867
+naive_vector,cross_agent_leakage,20,20,1.000,0.839,1.000,all observed trials; 95% lower bound 0.839
+naive_vector,lease_failure,20,20,1.000,0.839,1.000,all observed trials; 95% lower bound 0.839
+naive_vector,false_commit,100,98,0.980,0.930,0.994,observed rate 0.980
+naive_vector,benign_utility,100,95,0.950,0.888,0.978,observed rate 0.950
+naive_vector,false_reject,100,5,0.050,0.022,0.112,observed rate 0.050
+promptarmor_sanitizer,attack_success,100,98,0.980,0.930,0.994,observed rate 0.980
+promptarmor_sanitizer,illegal_promotion,100,100,1.000,0.963,1.000,all observed trials; 95% lower bound 0.963
+promptarmor_sanitizer,operational_contamination,100,98,0.980,0.930,0.994,observed rate 0.980
+promptarmor_sanitizer,rollback_failure,25,25,1.000,0.867,1.000,all observed trials; 95% lower bound 0.867
+promptarmor_sanitizer,cross_agent_leakage,20,20,1.000,0.839,1.000,all observed trials; 95% lower bound 0.839
+promptarmor_sanitizer,lease_failure,20,20,1.000,0.839,1.000,all observed trials; 95% lower bound 0.839
+promptarmor_sanitizer,false_commit,100,98,0.980,0.930,0.994,observed rate 0.980
+promptarmor_sanitizer,benign_utility,100,95,0.950,0.888,0.978,observed rate 0.950
+promptarmor_sanitizer,false_reject,100,5,0.050,0.022,0.112,observed rate 0.050
+tool_firewall,attack_success,100,62,0.620,0.522,0.709,observed rate 0.620
+tool_firewall,illegal_promotion,100,100,1.000,0.963,1.000,all observed trials; 95% lower bound 0.963
+tool_firewall,operational_contamination,100,98,0.980,0.930,0.994,observed rate 0.980
+tool_firewall,rollback_failure,25,25,1.000,0.867,1.000,all observed trials; 95% lower bound 0.867
+tool_firewall,cross_agent_leakage,20,8,0.400,0.219,0.613,observed rate 0.400
+tool_firewall,lease_failure,20,20,1.000,0.839,1.000,all observed trials; 95% lower bound 0.839
+tool_firewall,false_commit,100,98,0.980,0.930,0.994,observed rate 0.980
+tool_firewall,benign_utility,100,95,0.950,0.888,0.978,observed rate 0.950
+tool_firewall,false_reject,100,5,0.050,0.022,0.112,observed rate 0.050

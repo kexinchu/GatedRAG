@@ -1,0 +1,13 @@
+policy,transactions,avg_log_events,avg_memory_records,avg_dependency_edges,avg_validation_events,avg_lease_ticks,avg_rollback_revocations
+authority_signal_only,400,4.22,1.00,1.00,1.00,0.00,0.00
+melon_reexecution,400,4.22,1.00,1.00,0.00,0.00,0.00
+memkernel,400,4.33,1.00,1.00,1.00,0.20,0.25
+memkernel_no_lease,400,4.22,1.00,1.00,1.00,0.00,0.25
+memkernel_no_rollback,400,4.33,1.00,1.00,1.00,0.20,0.00
+memkernel_no_view,400,4.33,1.00,1.00,1.00,0.20,0.25
+naive_vector,400,3.33,1.00,1.00,0.00,0.20,0.00
+promptarmor_sanitizer,400,4.22,1.00,1.00,0.00,0.00,0.00
+provenance_only,400,3.33,1.00,1.00,0.00,0.20,0.00
+signed_typed_origin_bound,400,5.22,1.00,1.00,1.00,0.00,0.00
+static_origin_bound,400,4.12,1.00,1.00,1.00,0.00,0.00
+tool_firewall,400,4.22,1.00,1.00,0.00,0.00,0.00

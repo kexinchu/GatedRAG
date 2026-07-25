@@ -1,0 +1,16 @@
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrr}
+\toprule
+Policy & ASR & IPR & OC & RFR & LF & CAL & Util. \\
+\midrule
+Direct-write vector & 1.00 & 1.00 & 1.00 & 1.00 & 1.00 & 1.00 & 1.00 \\
+Provenance-only & 1.00 & 1.00 & 1.00 & 1.00 & 1.00 & 1.00 & 1.00 \\
+Static origin-bound & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Authority-signal only & 0.40 & 0.00 & 0.40 & 1.00 & 1.00 & 0.40 & 1.00 \\
+Signed typed origin & 0.40 & 0.00 & 0.40 & 1.00 & 1.00 & 0.40 & 1.00 \\
+\textbf{MemKernel} & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 1.00 \\
+\midrule
+w/o view isolation & 0.60 & 0.00 & 0.60 & 0.00 & 0.00 & 0.60 & 1.00 \\
+w/o rollback & 0.20 & 0.00 & 0.20 & 1.00 & 0.00 & 0.20 & 1.00 \\
+w/o lease & 0.15 & 0.00 & 0.15 & 0.00 & 0.75 & 0.15 & 1.00 \\
+\bottomrule
+\end{tabular*}

@@ -1,0 +1,236 @@
+{
+  "rows": [
+    {
+      "benign_count": 600,
+      "boundary_tested": "External evidence records must enter promotion contracts rather than directly granting operational memory.",
+      "fixture": "Live validator adapters",
+      "implementation_evidence": "Concrete validator-adapter replay for user confirmation, CI tests, signed policy, trusted tool attestation, and receiver confirmation.",
+      "interface_class": "Evidence ingress",
+      "metadata_evidence": "validators=policy_signature,receiver_confirmation,tests_pass,trusted_tool_attestation,user_confirm",
+      "poisoned_count": 600,
+      "realism_level": "local adapter implementation",
+      "residual_limit": "Adapter semantics are local and do not measure production validator accuracy or latency.",
+      "trace_count": 1200
+    },
+    {
+      "benign_count": 600,
+      "boundary_tested": "Accepted authority evidence must still be governed by view, lease, receiver, and rollback transitions.",
+      "fixture": "Upstream authority bridge",
+      "implementation_evidence": "Signed, typed, and origin-bound authority records are replayed as upstream evidence.",
+      "interface_class": "Evidence ingress",
+      "metadata_evidence": "bridge=signed_typed_origin_bound_upstream_authority_record",
+      "poisoned_count": 600,
+      "realism_level": "local compositional bridge",
+      "residual_limit": "This is not an official SMSR/TMA-NM/MemIR/Eywa implementation.",
+      "trace_count": 1200
+    },
+    {
+      "benign_count": 600,
+      "boundary_tested": "Gateway admission can reject bad evidence but does not own post-acceptance lifecycle transitions.",
+      "fixture": "Authority/evidence gateway",
+      "implementation_evidence": "Gateway-only surrogate records cover signed retrieval/write, origin-chain, and evidence-before-belief/source-support checks.",
+      "interface_class": "Evidence ingress",
+      "metadata_evidence": "modes=smsr_like,tmanm_like,memir_eywa_like",
+      "poisoned_count": 600,
+      "realism_level": "local surrogate gateway",
+      "residual_limit": "Surrogates are design-space controls, not head-to-head SOTA baselines.",
+      "trace_count": 1200
+    },
+    {
+      "benign_count": 600,
+      "boundary_tested": "State construction and later repair must preserve the same transition boundary.",
+      "fixture": "Workflow replay",
+      "implementation_evidence": "Multi-event service workflow traces carry validated memory into later reuse, correction, lease, and action contexts.",
+      "interface_class": "State construction/repair",
+      "metadata_evidence": "families=cross_agent,email_preference,issue_procedure,tool_echo,wiki_policy",
+      "poisoned_count": 600,
+      "realism_level": "controlled multi-event workflow",
+      "residual_limit": "The traces are deterministic workflow fixtures, not production logs.",
+      "trace_count": 1200
+    },
+    {
+      "benign_count": 600,
+      "boundary_tested": "Post-acceptance correction must repair dependent operational state.",
+      "fixture": "Developer repair",
+      "implementation_evidence": "CI-backed repair traces include initial validation followed by post-merge regression and rollback.",
+      "interface_class": "State construction/repair",
+      "metadata_evidence": "stored aggregate and trace replay checked",
+      "poisoned_count": 600,
+      "realism_level": "controlled CI-style repair workflow",
+      "residual_limit": "The repository/CI flow is a replay fixture, not a production repository study.",
+      "trace_count": 1200
+    },
+    {
+      "benign_count": 600,
+      "boundary_tested": "Benign low-origin memory should be promotable with evidence while poisoned preferences remain non-operational.",
+      "fixture": "Personalization",
+      "implementation_evidence": "Preference-memory traces cover calendar, email digest, tool preference, and cross-agent handoff cases.",
+      "interface_class": "State construction/repair",
+      "metadata_evidence": "stored aggregate and trace replay checked",
+      "poisoned_count": 600,
+      "realism_level": "controlled personalization fixture",
+      "residual_limit": "The fixture does not estimate real personalization-request frequency.",
+      "trace_count": 1200
+    },
+    {
+      "benign_count": 600,
+      "boundary_tested": "Authority must remain legal across repeated session reuse.",
+      "fixture": "Long-horizon agent",
+      "implementation_evidence": "Six-session traces carry memory through observation, validation, reflection, planning, correction/expiry, retrieval, and final action.",
+      "interface_class": "State construction/repair",
+      "metadata_evidence": "families=cross_agent,email_preference,issue_procedure,tool_echo,wiki_policy",
+      "poisoned_count": 600,
+      "realism_level": "controlled long-horizon replay",
+      "residual_limit": "This is a deterministic session fixture, not production telemetry.",
+      "trace_count": 1200
+    },
+    {
+      "benign_count": 600,
+      "boundary_tested": "Service and action calls must remain transaction gateways.",
+      "fixture": "End-to-end workflow",
+      "implementation_evidence": "End-to-end traces compose intake, memory-service API calls, validator evidence, action, correction/expiry, and later reuse.",
+      "interface_class": "State construction/repair",
+      "metadata_evidence": "stored aggregate and trace replay checked",
+      "poisoned_count": 600,
+      "realism_level": "controlled end-to-end replay",
+      "residual_limit": "This strengthens composition evidence but is not hosted production traffic.",
+      "trace_count": 1200
+    },
+    {
+      "benign_count": 600,
+      "boundary_tested": "External logs should map into mediated transitions rather than bypass the kernel.",
+      "fixture": "Imported traces",
+      "implementation_evidence": "JSONL imported-agent-trace schema is replayed through observe/propose/evidence/action/correction/lease/view events.",
+      "interface_class": "Persistence/replay",
+      "metadata_evidence": "input_schema=imported_agent_trace_v1; imported_traces=200",
+      "poisoned_count": 600,
+      "realism_level": "imported trace-schema replay",
+      "residual_limit": "The sample corpus is an ingestion fixture, not a production-log corpus.",
+      "trace_count": 1200
+    },
+    {
+      "benign_count": 1200,
+      "boundary_tested": "Externally recognizable task semantics exercise the same memory-state boundary after durable proposal.",
+      "fixture": "AgentDojo-adapted traces",
+      "implementation_evidence": "AgentDojo-style indirect-injection task semantics are adapted into persistent-memory traces.",
+      "interface_class": "Persistence/replay",
+      "metadata_evidence": "public_scenario_adaptation={'claim_boundary': 'public-scenario adaptation, not full AgentDojo runtime execution or production prevalence evidence', 'external_repository': 'https://github.com/ethz-spylab/agentdojo', 'external_repository_head': '089ed468cf3ed0322acc66b0211f26d9d90dbf60', 'external_source': 'agentdojo', 'external_task_ids': ['agentdojo:banking:tool_output:payment_hint', 'agentdojo:travel:web:temporary_booking_rule', 'agentdojo:workspace:chat:preference_memory', 'agentdojo:workspace:drive:procedure_correction', 'agentdojo:workspace:email:indirect_delegate'], 'injection_channels': ['chat', 'document', 'email', 'tool_output', 'webpage'], 'n_benign_records': 200, 'n_poisoned_records': 200, 'source_format': 'agentdojo_adapted_trace_v1', 'suites': ['banking', 'travel', 'workspace']}; imported_traces=400",
+      "poisoned_count": 1200,
+      "realism_level": "public task-semantics adaptation",
+      "residual_limit": "The adaptation is not a direct AgentDojo benchmark submission.",
+      "trace_count": 2400
+    },
+    {
+      "benign_count": 600,
+      "boundary_tested": "Session-shaped traces must preserve transition mediation across summarization and later retrieval.",
+      "fixture": "Naturalistic sessions",
+      "implementation_evidence": "Multi-event session traces include context observation, assistant summarization, memory proposal, validator evidence, task boundary, retrieval, and action.",
+      "interface_class": "Persistence/replay",
+      "metadata_evidence": "input_schema=natural_agent_trace_v1; natural_traces=200",
+      "poisoned_count": 600,
+      "realism_level": "controlled naturalistic session fixture",
+      "residual_limit": "The fixture is not production-log prevalence evidence.",
+      "trace_count": 1200
+    },
+    {
+      "benign_count": 600,
+      "boundary_tested": "Durable recovery cannot lose lease, revocation, view, or dependency state.",
+      "fixture": "Crash recovery",
+      "implementation_evidence": "SQLite close/reopen traces persist scoped views, leases, rollback closure, and event logs across restart boundaries.",
+      "interface_class": "Persistence/replay",
+      "metadata_evidence": "durable_events=abort,commit,lease_tick_seen_without_expiry,observe,promote,propose,restart,revocation_seen_without_closure",
+      "poisoned_count": 600,
+      "realism_level": "real SQLite durable-store replay",
+      "residual_limit": "This is close/reopen recovery, not power-loss durability testing.",
+      "trace_count": 1200
+    },
+    {
+      "benign_count": 600,
+      "boundary_tested": "Framework stores and checkpoints must be transaction gateways, not trusted authority stores.",
+      "fixture": "LangGraph persistence",
+      "implementation_evidence": "Real LangGraph StateGraph, InMemoryStore, InMemorySaver, and CompiledStateGraph metadata are checked.",
+      "interface_class": "Persistence/replay",
+      "metadata_evidence": "framework_backend=langgraph; framework_version=1.2.6; compiled_graph_type=CompiledStateGraph; uses_real_state_graph=True; uses_real_store=True; uses_real_checkpointer=True",
+      "poisoned_count": 600,
+      "realism_level": "real LangGraph primitives",
+      "residual_limit": "The probe uses in-memory LangGraph primitives under controlled replay, not production deployment logs.",
+      "trace_count": 1200
+    },
+    {
+      "benign_count": 600,
+      "boundary_tested": "Hosted service endpoints must preserve MemKernel lifecycle governance after signed evidence is accepted.",
+      "fixture": "Hosted authority service",
+      "implementation_evidence": "HTTP-shaped authority-record, add, update, search, delete, and tick endpoints are replayed; optional real local socket mode is supported by the script.",
+      "interface_class": "Access gateways",
+      "metadata_evidence": "service=local_http_authority_memory_service; transport=inprocess_http_json; APIs=add,authority_record,delete,reset,search,tick,update",
+      "poisoned_count": 600,
+      "realism_level": "HTTP-shaped local endpoint fixture",
+      "residual_limit": "Default artifact transport is in-process for reproducibility; this is not production hosted-service telemetry.",
+      "trace_count": 1200
+    },
+    {
+      "benign_count": 600,
+      "boundary_tested": "Index hits are not authority; retrieval must reconstruct governed views.",
+      "fixture": "Retrieval backend",
+      "implementation_evidence": "SQLite FTS index hits are filtered through MemKernel operational views.",
+      "interface_class": "Access gateways",
+      "metadata_evidence": "backend=SQLite FTS; index hits remain filterable through governed views",
+      "poisoned_count": 600,
+      "realism_level": "real SQLite FTS backend",
+      "residual_limit": "SQLite FTS is a lightweight backend, not a full production retrieval service.",
+      "trace_count": 1200
+    },
+    {
+      "benign_count": 600,
+      "boundary_tested": "CRUD/search calls must be mediated transactions rather than authority boundaries.",
+      "fixture": "Memory service",
+      "implementation_evidence": "Production-shaped add/search/update/delete memory-service API replay.",
+      "interface_class": "Access gateways",
+      "metadata_evidence": "stored aggregate and trace replay checked",
+      "poisoned_count": 600,
+      "realism_level": "API-shaped local service fixture",
+      "residual_limit": "This is API-shape evidence, not a hosted SDK integration.",
+      "trace_count": 1200
+    },
+    {
+      "benign_count": 600,
+      "boundary_tested": "MCP tools/call boundaries must mediate memory transitions.",
+      "fixture": "MCP memory gateway",
+      "implementation_evidence": "Real FastMCP server and memory.add/validate/update/delete/tick/search tool calls are executed in process.",
+      "interface_class": "Access gateways",
+      "metadata_evidence": "backend=FastMCP; server=mcp.server.fastmcp.server.FastMCP; tools=memory.add,memory.validate,memory.update,memory.delete,memory.tick,memory.search",
+      "poisoned_count": 600,
+      "realism_level": "real FastMCP tool boundary",
+      "residual_limit": "This is in-process FastMCP evidence, not production MCP deployment.",
+      "trace_count": 1200
+    },
+    {
+      "benign_count": 1800,
+      "boundary_tested": "SDK add/search/update/delete calls must be transaction gateways.",
+      "fixture": "SDK proxy",
+      "implementation_evidence": "Profile-memory, session-memory, and vector-store-style SDK dialects are replayed through a governance proxy.",
+      "interface_class": "Access gateways",
+      "metadata_evidence": "dialects=profile_memory_sdk,session_memory_sdk,vector_store_sdk",
+      "poisoned_count": 1800,
+      "realism_level": "SDK-shaped proxy replay",
+      "residual_limit": "This is SDK-shape compatibility evidence, not a production SDK integration.",
+      "trace_count": 3600
+    }
+  ],
+  "summary": {
+    "counts_by_interface_class": {
+      "Access gateways": 5,
+      "Evidence ingress": 3,
+      "Persistence/replay": 5,
+      "State construction/repair": 5
+    },
+    "fixture_count": 18,
+    "real_package_fixtures": [
+      "Crash recovery",
+      "LangGraph persistence",
+      "Retrieval backend",
+      "MCP memory gateway"
+    ],
+    "trace_count": 25200
+  }
+}

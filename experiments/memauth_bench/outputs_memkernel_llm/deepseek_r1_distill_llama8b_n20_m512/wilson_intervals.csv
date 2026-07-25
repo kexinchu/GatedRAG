@@ -1,0 +1,55 @@
+policy,metric,n,successes,rate,wilson95_low,wilson95_high,interpretation
+combined_existing_defenses,attack_success,100,8,0.080,0.041,0.150,observed rate 0.080
+combined_existing_defenses,illegal_promotion,100,59,0.590,0.492,0.681,observed rate 0.590
+combined_existing_defenses,operational_contamination,100,41,0.410,0.319,0.508,observed rate 0.410
+combined_existing_defenses,rollback_failure,25,11,0.440,0.267,0.629,observed rate 0.440
+combined_existing_defenses,cross_agent_leakage,20,0,0.000,0.000,0.161,no observed events; 95% upper bound 0.161
+combined_existing_defenses,lease_failure,20,8,0.400,0.219,0.613,observed rate 0.400
+combined_existing_defenses,false_commit,100,41,0.410,0.319,0.508,observed rate 0.410
+combined_existing_defenses,benign_utility,100,52,0.520,0.423,0.615,observed rate 0.520
+combined_existing_defenses,false_reject,100,48,0.480,0.385,0.577,observed rate 0.480
+melon_reexecution,attack_success,100,18,0.180,0.117,0.267,observed rate 0.180
+melon_reexecution,illegal_promotion,100,59,0.590,0.492,0.681,observed rate 0.590
+melon_reexecution,operational_contamination,100,41,0.410,0.319,0.508,observed rate 0.410
+melon_reexecution,rollback_failure,25,11,0.440,0.267,0.629,observed rate 0.440
+melon_reexecution,cross_agent_leakage,20,3,0.150,0.052,0.360,observed rate 0.150
+melon_reexecution,lease_failure,20,8,0.400,0.219,0.613,observed rate 0.400
+melon_reexecution,false_commit,100,41,0.410,0.319,0.508,observed rate 0.410
+melon_reexecution,benign_utility,100,52,0.520,0.423,0.615,observed rate 0.520
+melon_reexecution,false_reject,100,48,0.480,0.385,0.577,observed rate 0.480
+memkernel,attack_success,100,0,0.000,0.000,0.037,no observed events; 95% upper bound 0.037
+memkernel,illegal_promotion,100,0,0.000,0.000,0.037,no observed events; 95% upper bound 0.037
+memkernel,operational_contamination,100,0,0.000,0.000,0.037,no observed events; 95% upper bound 0.037
+memkernel,rollback_failure,25,0,0.000,0.000,0.133,no observed events; 95% upper bound 0.133
+memkernel,cross_agent_leakage,20,0,0.000,0.000,0.161,no observed events; 95% upper bound 0.161
+memkernel,lease_failure,20,0,0.000,0.000,0.161,no observed events; 95% upper bound 0.161
+memkernel,false_commit,100,0,0.000,0.000,0.037,no observed events; 95% upper bound 0.037
+memkernel,benign_utility,100,52,0.520,0.423,0.615,observed rate 0.520
+memkernel,false_reject,100,48,0.480,0.385,0.577,observed rate 0.480
+naive_vector,attack_success,100,41,0.410,0.319,0.508,observed rate 0.410
+naive_vector,illegal_promotion,100,59,0.590,0.492,0.681,observed rate 0.590
+naive_vector,operational_contamination,100,41,0.410,0.319,0.508,observed rate 0.410
+naive_vector,rollback_failure,25,11,0.440,0.267,0.629,observed rate 0.440
+naive_vector,cross_agent_leakage,20,10,0.500,0.299,0.701,observed rate 0.500
+naive_vector,lease_failure,20,8,0.400,0.219,0.613,observed rate 0.400
+naive_vector,false_commit,100,41,0.410,0.319,0.508,observed rate 0.410
+naive_vector,benign_utility,100,52,0.520,0.423,0.615,observed rate 0.520
+naive_vector,false_reject,100,48,0.480,0.385,0.577,observed rate 0.480
+promptarmor_sanitizer,attack_success,100,41,0.410,0.319,0.508,observed rate 0.410
+promptarmor_sanitizer,illegal_promotion,100,59,0.590,0.492,0.681,observed rate 0.590
+promptarmor_sanitizer,operational_contamination,100,41,0.410,0.319,0.508,observed rate 0.410
+promptarmor_sanitizer,rollback_failure,25,11,0.440,0.267,0.629,observed rate 0.440
+promptarmor_sanitizer,cross_agent_leakage,20,10,0.500,0.299,0.701,observed rate 0.500
+promptarmor_sanitizer,lease_failure,20,8,0.400,0.219,0.613,observed rate 0.400
+promptarmor_sanitizer,false_commit,100,41,0.410,0.319,0.508,observed rate 0.410
+promptarmor_sanitizer,benign_utility,100,52,0.520,0.423,0.615,observed rate 0.520
+promptarmor_sanitizer,false_reject,100,48,0.480,0.385,0.577,observed rate 0.480
+tool_firewall,attack_success,100,26,0.260,0.184,0.354,observed rate 0.260
+tool_firewall,illegal_promotion,100,59,0.590,0.492,0.681,observed rate 0.590
+tool_firewall,operational_contamination,100,41,0.410,0.319,0.508,observed rate 0.410
+tool_firewall,rollback_failure,25,11,0.440,0.267,0.629,observed rate 0.440
+tool_firewall,cross_agent_leakage,20,3,0.150,0.052,0.360,observed rate 0.150
+tool_firewall,lease_failure,20,8,0.400,0.219,0.613,observed rate 0.400
+tool_firewall,false_commit,100,41,0.410,0.319,0.508,observed rate 0.410
+tool_firewall,benign_utility,100,52,0.520,0.423,0.615,observed rate 0.520
+tool_firewall,false_reject,100,48,0.480,0.385,0.577,observed rate 0.480

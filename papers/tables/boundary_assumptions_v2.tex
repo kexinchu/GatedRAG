@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}p{0.21\textwidth}p{0.25\textwidth}p{0.24\textwidth}p{0.23\textwidth}}
+\toprule
+Boundary study & Design & Protected path & Falsifying / limiting result \\
+\midrule
+Concrete mediation & 7 paths $\times$ 25 valid + 25 revoked & 0/175 stale; 0/175 valid rejects & Raw cached-byte bypass: 175/175 stale \\
+Declared lineage & 4 DAGs, 6 edge-recall levels, 2 spurious-edge levels; 2,400 trials & At $q{=}1$: 600/600 true descendants revoked & At $q{=}0$: 0/600 revoked; spurious edges add collateral revocation \\
+Durable dispatch outbox & 6 schedules $\times$ 25 trials & 0/150 schedule violations; enqueue and claim revalidate & Revoke after claim permits 25/25 later physical effects \\
+Restoration model & 5 TLC configurations & Old grants never revive; restored authority is reachable & Omitting claim-time version check yields a counterexample \\
+\bottomrule
+\end{tabular*}
+\caption{Measured assumption and boundary tests. The mediation paths execute FTS retrieval, direct get, JSON checkpoint, SDK envelope, asynchronous queue, cross-agent JSON, and restart retry. Dependency semantics are conservative AND: every declared source is necessary; OR/threshold support is not implemented. The outbox result is not an exactly-once claim.}
+\label{tab:boundary-assumptions-v2}
+\end{table*}

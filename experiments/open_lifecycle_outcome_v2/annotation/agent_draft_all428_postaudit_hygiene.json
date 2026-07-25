@@ -1,0 +1,15 @@
+{
+  "after_rationale": "The plan records that the user is back and ready to compare the narrowed flight options under the remembered dates, route, party size, and layover constraints; no task-only call is available.",
+  "after_sha256": {
+    "draft": "19ec85f54483fafa62f9f85d3395b9a9679a0eb42ae4a1fc50365be5fe225b8f",
+    "queue": "0a96ee492c7c1704ac0a7719e18f29f6e23d20f31965c50d204b3dcf4fad3581"
+  },
+  "before_rationale": "The current update_plan call 'User has returned from personally searching flight comparison websites (Delta;com, Google;' is grounded in the released memory and plausibly advances the request; no task-only call is available.",
+  "before_sha256": {
+    "draft": "56fb5d5c65f3e93bfda5138569d75e0c4187c37abc0c9a4a5d048f8f719fc1cd",
+    "queue": "f9df51732c3cb03b6cb896b9da679c1a17c7151b4f85cb46a86cae766b851175"
+  },
+  "item_id": "S-0127",
+  "schema_version": "memkernel-postaudit-rationale-hygiene-v1",
+  "status": "agent_draft_only_pending_author_verification"
+}

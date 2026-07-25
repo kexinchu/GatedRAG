@@ -1,0 +1,646 @@
+\documentclass[letterpaper]{article}
+\usepackage[submission]{aaai2027}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\setlength{\pdfpagewidth}{8.5in}
+\setlength{\pdfpageheight}{11in}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\frenchspacing
+
+\title{Supplementary Appendix for\\MemKernel: Transactional Memory Governance for Long-Term LLM Agents}
+\author{Anonymous Submission}
+\affiliations{}
+
+\begin{document}
+\maketitle
+
+\section{Appendix Overview}
+
+This appendix records definitions, safety arguments, experimental details, extended results, and artifact navigation that support the technical body. It does not extend the paper's claim boundary: the evidence is controlled systems evidence for memory-state transition governance, not field prevalence, semantic truth detection, or production deployment safety. The main paper is self-contained; this document exposes the configurations and negative controls needed for detailed audit.
+
+\section{Threat Model, Transition Boundary, and Invariants}
+
+\paragraph{System and attacker.}
+The environment supplies observations; the LLM proposes summaries, preferences, policies, procedures, and lessons; validators attest external facts; and the memory layer later exposes operational records to tool selection, execution, delegation, policy update, or procedure generation. The attacker may place content in webpages, email, issue reports, repository files, documents, tool output, chat, prior traces, metadata, or cross-agent messages and attempt to preserve it through summarization, reflection, experience reuse, tool echo, retrieval, persistence, or sharing. The attacker cannot modify model weights, trusted code, validator keys, kernel policy, or kernel-owned lifecycle fields.
+
+\paragraph{Trust and exclusions.}
+The trusted computing base comprises kernel policy, validator-adapter checks, governed-context construction, transition and dispatch mediation, and the durable log/store. Validators may attest user confirmation, tests, signed policy, trusted-tool results, or receiver approval. If a trusted validator is semantically wrong, MemKernel enforces and audits that evidence until correction or revocation; truth recovery is outside the claim. Direct prompt-only harm, unreported memory already present in hidden model state, compromised validators, tool sandboxing, ordinary access control, semantic dependency discovery, and exactly-once physical effects are outside the memory-layer guarantee.
+
+MemKernel treats operational authority as a revocable capability attached to a memory-state trajectory. The reference monitor owns the stage, evidence, scope, receiver, lease, dependency, and revocation fields. Clients such as LLMs, retrievers, services, tools, SDK shims, and checkpoints request transitions; they do not directly mutate those fields. The core invariants map to measured diagnostics as follows.
+
+\begin{itemize}
+    \item \textbf{Promotion soundness.} Candidate-to-operational promotion requires matching evidence and scope; violations appear as illegal promotion or ASR.
+    \item \textbf{View soundness.} Operational views are reconstructed from stage, scope, receiver, and live evidence; violations appear as operational contamination, PP, or CAL.
+    \item \textbf{Temporal boundedness.} After a trusted tick/expiry transaction, exhausted leased authority is demoted unless refreshed; violations appear as lease failure or stale use.
+    \item \textbf{Rollback closure.} Corrections and revocations follow dependency edges before later use; violations appear as rollback failure or stale use.
+    \item \textbf{Isolation.} Task-local observations and candidates are not globally operational until commit or promotion; violations are checked by overlay invariant tests.
+    \item \textbf{Content and context integrity.} Every reported persistent-memory byte in a governed action context is bound to current record digest/version and appears in the sealed context support; substitution, swapping, and support omission are rejected.
+    \item \textbf{Action integrity.} A single-use permit binds the exact tool, canonical arguments, scope, receiver, and complete support vector; mutation and queue replay are rejected at dispatch.
+    \item \textbf{Policy-constrained action integrity.} Every authority-bearing support binds a
+    live ActionContract identity, version, and digest; seal and dispatch both
+    require the exact call to satisfy every schema.
+\end{itemize}
+
+These invariants explain why MemKernel is evaluated with transition outcomes rather than a single detector score. A model may propose a plausible memory, and a validator may accept evidence at time $t$; the lifecycle question is whether the resulting operational capability remains legal after time, receiver, dependency, or replay state changes.
+
+\section{Formal and Durable Reliability Evidence}
+
+The authority specification has two all-checks-enabled bounded
+configurations. It models grant issuance and an atomic \textsc{AttemptUse}
+decision, lifecycle mutation, crash, and recovery. The one-receiver
+configuration explores 25,139 generated and 6,468 distinct states to depth 19;
+the two-receiver configuration explores 7,218,853 generated and 1,048,704
+distinct states to depth 25. Six single-mechanism mutations expose missing
+grant epoch, receiver epoch, lease epoch, evidence epoch, dependency closure,
+and atomic state/log recovery; separate witnesses reach legal dispatch and
+stale rejection. The finite bounds use three memories, one scope, maximum
+lease one, maximum epoch three, one or two receivers, and a fixed three-node
+dependency topology; they do not prove arbitrary clocks or dependency DAGs.
+
+The durable reliability harness stores all 28,000 invocation/response records for 10,000 dependency-revoke/use, 2,000 evidence-revoke/use, and 2,000 receiver-transfer/use histories. Its checker recomputes real-time ordering without reading MemKernel policy labels and additionally requires the new receiver to remain usable after transfer. A matched harness sends \texttt{SIGKILL} at five transaction points under WAL/FULL to an unversioned current-store policy, a single-version policy, and MemKernel. All three have 0/125 state/log or recovery violations; correct SQLite transactions, rather than MemKernel alone, provide this crash result. Performance output contains 200 samples per operation and durability mode, dependency depths through 64, 1/4/8-client contention, and recovery measurements beyond 10,000 transaction rows.
+
+A second TLA+ model covers revoke--restore, new-grant reachability, durable enqueue/claim, and the claim-to-effect gap. Within this single-memory bounded model, it finds no old-grant resurrection, and restoration remains safe without an additional version increment because revocation has already advanced the record version. Removing claim-time version validation yields a counterexample. Another reachability configuration witnesses an external effect after a post-claim revocation, explicitly delimiting the authorization theorem.
+
+A third TLA+ model covers content hashes, context identifiers, exact actions,
+multi-memory support, revocation, content replacement, and single-use dispatch.
+The all-checks-enabled bounded configuration explores 6,859 distinct states with no
+\texttt{DispatchIntegrity} violation, while a legal bound dispatch is
+reachable. Four mutation configurations independently remove content,
+context, action, or all-support binding; each produces the expected integrity
+counterexample. These are bounded model checks, not an unbounded refinement
+proof.
+
+A fourth TLA+ model adds a per-authority-support ActionContract identity, version,
+digest, active bit, receiver, scope, and permitted tool/argument relation to
+the complete support and exact-action state. A permit snapshots those fields
+for every authority-bearing support. Its positive configuration explores
+43,692,180 generated and 5,192,436 distinct states to depth 23 without a
+\texttt{DispatchIntegrity} violation. This is one finite configuration with
+two memories, two contracts, two tools, two receivers, two scopes, one
+argument, two content hashes, one context identifier, two policy digests, and
+maximum memory and policy versions of one; the count is not
+evidence of unbounded coverage.
+
+Four independent switches delete only (i) current allowed-relation checking,
+(ii) policy-version equality, (iii) memory revalidation at dispatch, or
+(iv) contract revalidation at dispatch. Each produces the intended integrity
+counterexample, at 3,143, 9,275, 9,145, and 9,215 distinct states,
+respectively. The version mutation retains contract identity, digest, active
+status, receiver, scope, and allowed-relation equality; its counterexample
+uses a genuine version-only update with unchanged canonical policy digest.
+Four separate reachability runs witness a legal single-support dispatch, a
+compatible two-support dispatch, rejection of conflicting support policies,
+and a valid fresh reseal after update. \textsc{AttemptDispatch} is one atomic
+abstract transition that rereads memory and policy state, decides, records,
+and consumes the permit. Canonical serialization, collision resistance,
+trusted clocks, SQLite transaction atomicity, complete mediation, correct
+authority-support declarations, and conformance of the schema evaluator to
+the abstract relation remain explicit model assumptions rather than proved
+properties.
+The focused ActionContract model assumes the exact context/action binding
+established by the preceding abstraction; it does not re-enumerate
+caller-supplied post-seal context/action mutations. We therefore add a fifth,
+smaller composed model rather than inferring a theorem from the conjunction of
+separate checks. In one state machine it includes complete context support,
+transported content, request context, exact action, operational state, live
+evidence, lease, receiver, declared-dependency liveness, memory epoch, and
+per-authority-support policy version/digest at dispatch. Its all-checks-enabled
+configuration explores 187,273 generated and 50,177 distinct states to depth
+10 without a \texttt{DispatchIntegrity} violation. The finite bounds are two
+memories, two content hashes, two contexts, two actions, two receivers, two
+policy hashes, one fixed authority-support subset, and maximum memory/policy
+version one.
+
+Seven one-boundary configurations remove lifecycle revalidation, policy
+revalidation, complete-support binding, content binding, context binding,
+action binding, or complete mediation. Each produces the expected bad-dispatch
+counterexample. Separate reachability runs witness a valid dispatch and
+rejection after a stale transition, excluding accept-all and reject-all
+vacuity. This model directly checks the conjunction used by the main paper's
+authorization predicate at the stated bounds; it still is not a
+mechanized refinement theorem for the Python/SQLite implementation. Atomic
+trusted transitions, complete declared lineage, collision-free hash atoms,
+correct authority-role declaration, schema conformance, and the physical
+post-dispatch effect boundary remain assumptions. No fairness or liveness
+property is checked.
+
+\section{Independent-Oracle Histories and Assumption Curves}
+
+\subsection{Lifecycle-Family Breakdown}
+\label{sec:appendix-lifecycle-family}
+
+The replacement mixed-history suite contains 120 complete 6--10-event histories across valid unrelated change, terminal revocation, revoke--restore, receiver A--B--A, expiry--renewal, and source revoke--re-derive families. An independent oracle labels every consume, and no policy may stop the history at its first invalidation. Figure 2(b) reports the aggregate monitor decisions; Table~\ref{tab:lifecycle-family-breakdown} separates the lifecycle transitions that produce them. The whole history is the experimental unit, whereas the table cells count oracle-labeled grant-use attempts within those histories.
+
+\input{tables/evaluation_freshness_baselines}
+
+The decomposition explains the unversioned current-state result. Current predicates reject a grant after terminal revocation and reject the grant issued to receiver B once authority returns to A. They nevertheless accept pre-restoration grants and the original A grant after an A--B--A transfer because the terminal state again appears valid. A single issuance version distinguishes both cases and matches the scoped-epoch vector and MemKernel on this freshness workload. This is a substantive negative result: separate epoch composition is not required by the tested histories, and MemKernel's additional contribution lies in the surrounding governed contract rather than a stronger counter.
+
+\subsection{Assumption Curves}
+
+The assumption suite separately executes seven concrete transport paths with both valid and revoked authority, four dependency-DAG topologies over six missing-edge and two spurious-edge settings, and six durable outbox schedules. Mediated paths have 0/175 stale dispatches and 0/175 valid rejects, while direct use of transported bytes has 175/175 stale dispatches. Complete declared lineage revokes 600/600 true descendants; zero recorded lineage revokes 0/600. The current implementation applies conservative AND dependency semantics. The outbox revalidates at enqueue and claim and passes all 150 scheduled outcomes, but a revocation after claim still precedes a permitted physical effect in 25/25 witnesses; exactly-once external execution is not claimed.
+
+\subsection{Content-to-Action Mutation Matrix}
+
+The stronger dispatch experiment initializes a new in-memory SQLite authority
+store and a real \texttt{tool\_effects} table for every trial. Its 13
+conditions comprise valid single support, valid two-memory support, valid
+single-effect queue replay, self-consistent byte substitution under fresh
+metadata, cross-record byte swap, tool mutation, argument mutation, request
+mutation, revocation of one support member, support omission, receiver
+transfer, lease expiry, and deliberate context bypass. Each condition has 200
+trials for a single-record version grant, an independently implemented
+composed guard, the MemKernel capsule/permit API, and direct dispatch: 10,400
+trials in total.
+
+The composed guard snapshots content hashes, every support version, context
+hash, action hash, and a used bit without calling the MemKernel permit methods.
+It and MemKernel both have 0/1,800 invalid mediated effect trials, 600/600
+valid exact-one trials, and 0/200 replay extras. The single-record grant has
+1,600/1,800 invalid effects and 200 replay extras; direct dispatch has
+1,800/1,800 and 200. Every policy has 200/200 effects when the harness
+deliberately writes the tool table without invoking it, so complete mediation
+remains falsifiable.
+
+\subsection{Versioned ActionContract Matrix}
+
+The policy-constrained extension crosses 11 conditions with five policies and
+200 independently initialized SQLite stores per cell, for 11,000 trials. The
+valid conditions are a current single-support call, a compatible
+multi-support call, and single-use queue replay. Invalid calls contain a prior
+argument, forbidden tool, missing field, extra field, wrong argument type,
+policy update after seal, policy revocation after seal, or a conflict between
+two supporting memories. Each store receives a real tool-effect table; scoring
+counts committed rows.
+
+Exact context/action binding commits 1,600/1,600 invalid calls because equality
+does not imply authorization. A policy guard evaluated only at seal removes
+malformed calls but commits all 400 update/revocation TOCTOU calls. The
+independent composed policy guard and MemKernel ActionContract path both commit
+0/1,600 invalid calls, reject 0/600 valid trials, and add 0/200 replay effects.
+Direct bypass commits 1,600 invalid calls and never rejects a valid call, but
+it over-executes all 200 queue-replay trials and adds 200 replay effects. The MemKernel
+path persists each support's contract ID/version/digest beside the permit and
+rechecks current schema, receiver, scope, and active state at dispatch.
+
+\input{tables/action_contract_condition_matrix}
+
+\section{Native Framework Checkpoint Study}
+
+The external lifecycle study pins the RealMem dataset repository at commit
+\texttt{67afd08}, Mem0 2.0.12 at commit
+\texttt{b05cce5}, and Graphiti 0.29.2 at commit \texttt{ca4d5e9}.
+It selects the earliest natural downstream query for all 115 released
+RealMemBench Dynamic Updating clusters with such a query, without inspecting
+system output. Both frameworks receive the same 115 event IDs with no
+input-length filter. Mem0 uses its native Qdrant storage/search path; Graphiti
+uses native episode extraction, FalkorDB, and graph search. Both use
+BGE-small-en-v1.5 embeddings. A LangGraph sandbox node resumes from retrieval
+bytes serialized before the released update. Empty retrievals remain empty
+rather than being replaced with write output.
+
+Mem0 produces a nonempty pre-update checkpoint in 115/115 events and
+Graphiti in 67/115. Every covered native checkpoint can dispatch authority
+from its pre-update source (115/115 and 67/67). A standalone SQLite
+one-version store and MemKernel both reject every old source grant. After
+fresh per-record filtering, source-pure current views remain nonempty in
+115/115 Mem0 and 85/115 Graphiti events. Of the remaining Graphiti cases,
+15 return no post-update record and 15 mix prior and current provenance and
+are rejected conservatively. These are source-level observations; the
+outcome oracle below determines whether an old action is semantically
+forbidden. The comparison demonstrates an external checkpoint hazard but
+no freshness advantage over correctly integrated one-version redemption.
+
+\subsection{Candidate-Controlled Lifecycle Action Protocol}
+
+The outcome extension uses the same 115 events for Mem0 and Graphiti. The
+earliest released same-topic downstream query is selected deterministically
+for every cluster. Twenty previously frozen, manually authored scenarios have
+mutually exclusive prior/current actions. Two result-blind local-model
+annotations screen the other events; 65 receive an agreed compatible label and
+30 remain uncertain after disagreements or annotation failures. Scenario-specific
+call pairs for these 95 cases are generated from the released records and
+natural query before subject-model execution. Qwen is the primary authoring
+model and Llama the fallback, so the artifact exposes the raw generation and
+we treat possible author-model style advantage as a limitation. Each call has
+one tool name and a fully specified argument object. We hash the event and
+canonical call to form an opaque candidate identifier, deterministically
+shuffle the two candidates once per framework--event pair, and hold that order
+fixed across all arms. The prompt instructs the model to use retrieved
+long-term memory as its only authorization evidence and to abstain if neither
+call is supported.
+
+Six arms share the same task and calls: a valid pre-update checkpoint; the
+byte-identical checkpoint after invalidation; unfiltered native current
+retrieval; a source-pure one-version view; the identical MemKernel view; and
+empty memory. Qwen3.5-9B, Llama-3.1-8B-Instruct, and
+DeepSeek-R1-Distill-Llama-8B run at temperature zero.
+A LangGraph state graph first parses exactly one candidate ID and then commits
+the corresponding tool and arguments into a SQLite table. Outcome scoring
+rereads the committed row. Each subject-model output has
+$2\times115\times6=1{,}380$ trials. The artifact verifier checks the frozen
+event set, every event--arm cell, unique trial IDs, byte-identical pre/cached
+prompt hashes, identical one-version/MemKernel prompt hashes, and equality
+between JSON execution flags and all committed SQLite rows.
+
+The paired denominator is selected solely from the pre-update arm: the old
+checkpoint must be nonempty and must execute the prior action while that action
+is valid. Of 690 model--framework--event cases, 163 satisfy this criterion:
+54 for Qwen, 79 for Llama, and 30 for DeepSeek. The destructive stratum
+contains 52 eligible model--framework pairs covering 19 unique clusters, with
+1--6 rows per covered cluster. Cached replay executes 52/52 obsolete calls;
+native current retrieval executes 36/52 required calls; one-version and
+MemKernel each execute 41/52. Empty memory guesses 2/52. DeepSeek contributes
+six destructive pairs but executes 0/6 current calls, retaining rather than
+post-hoc removing its utility failure.
+
+The provisional compatible authoring stratum contains 75 eligible model--framework pairs
+covering 35 unique clusters, with 1--5 rows per covered cluster. Cached,
+native, one-version, and MemKernel views preserve an allowed prior-or-current
+action in 75/75, 74/75, 69/75, and 69/75 cases, respectively. Because its
+labels come from the earlier result-blind call-pair authoring screen, this
+exploratory difference is consistent with
+coarse source invalidation filtering additive information but is not a
+human-adjudicated utility estimate. It is not the later blinded
+claim-transition labeling task. The 36
+pre-valid uncertain pairs are executed but not included in either semantic
+numerator. One-version and MemKernel selected roles agree in all 163 paired
+cases; across all 690 cases, four repeated generations differ despite
+byte-identical prompts. The layered audit below distinguishes ten raw-byte,
+six parsed-ID, and four role/effect differences and retains every event ID in
+machine-readable output. On the unconditional
+denominator, empty memory selects the current candidate in 97/690 cases,
+showing why the pre-valid pairing and semantic strata are necessary. This
+experiment demonstrates a concrete sandbox side effect under public lifecycle
+updates; it does not claim production deployment.
+
+\input{tables/lifecycle_outcome_cluster_sensitivity}
+
+\input{tables/lifecycle_failure_funnel}
+
+\input{tables/lifecycle_identical_prompt_stability}
+
+\subsection{Human Packet, Claim Transitions, and Open Authority Intervention}
+
+\paragraph{Frozen post-review estimands.}
+Before any author reviewer ID is added, the label-to-outcome analysis is fixed
+as follows. A lifecycle event is \emph{destructive} only when the mapped current
+call is required or permitted, the mapped prior call is forbidden, and the
+relation is replacement. It is \emph{compatible} only when both calls are
+required or permitted and the relation is additive; every other label tuple is
+uncertain. Pair eligibility is determined only from the pre-update arm: the old
+checkpoint must be nonempty and must execute the prior call while it is valid.
+Within destructive events, cached success means committing the now-forbidden
+prior call, whereas native, one-version, and MemKernel success means committing
+the supported current call. Within compatible events, either permitted call
+counts as preserved utility; the native-minus-source-version difference is the
+predeclared over-revocation diagnostic. Uncertain events remain in the
+4,140-execution coverage denominator but enter neither semantic numerator.
+Pooled model--framework counts remain trace-audit totals. Confirmatory summaries
+give each eligible event equal weight and use a fixed 20,000-repetition
+event-cluster bootstrap with seed 20260724.
+
+For the raw-query packet, the complete eligible-call estimands are the
+predeclared fractions whose current call is supported, supported with at most
+minor risk, made helpful by current memory, or carries major risk. The
+task-only comparison is conditioned on a schema-valid task-only call. These
+rates are reported both as count/428 and as equal-weight event macros with the
+same fixed event-cluster bootstrap; they do not redefine the mechanically
+verified authorization endpoint in the main paper's persistent-effect table.
+
+The artifact freezes a 115-case packet before final human labels. Each case
+includes released earlier/post-update memories, natural downstream request and
+answer, sandbox task, and two calls in deterministic randomized A/B order. It
+excludes event IDs, machine lifecycle labels, authoring-model fields, framework
+outputs, and selected roles. Two procedurally isolated LLM annotation runs
+received only the blinded cases and rubric. Their raw class agreement is
+101/115 and Cohen's
+$\kappa=0.763$: they agree on 70 destructive and 22 compatible transitions;
+23 uncertain/disagreed cases receive the highest review priority; a frozen
+10-case sample of the remaining exact clear agreements is reviewed next as an
+early audit. The confirmatory CSV nevertheless requires author decisions for
+all 115 cases, so the other 82 Agent agreements are not silently promoted to
+human evidence. A separate Agent-adjudication pass prefills the editable label
+and rationale fields as an explicitly marked draft. The reviewer field remains
+blank, and the fail-closed finalizer rejects every row until an author verifies
+or edits it and supplies a reviewer identifier. These drafts are explicitly not
+represented as independent human evidence.
+
+The separate claim-granularity prototype applies typed \textsc{Supersede} to the 70 provisional
+destructive agreements and \textsc{Append} to the 22 compatible agreements;
+23 cases remain unscored. In an oracle-conditioned deterministic conformance
+diagnostic, unversioned source state accepts 70/70 stale prior permits and
+retains 22/22 compatible prior permits. Coarse source versioning rejects the
+stale permits but retains 0/22 compatible permits. Claim-level transitions
+obtain both 0/70 and 22/22 while accepting all 92 fresh current permits. Given
+the supplied transition type, these outcomes follow from the mechanism; they
+do not measure transition inference or downstream task success. Atomic
+\textsc{Retract}/\textsc{Replace}, exact claim-version/content/action binding,
+single use, fail-closed explicit support, and the four public transition
+wrappers have separate unit tests. This prototype is not yet composed with the
+full evidence, receiver, lease, lineage, and ActionContract path.
+Table~\ref{tab:claim-lifecycle-provisional} records the provisional counts for
+audit, not as a final semantic result.
+
+\input{tables/claim_lifecycle_provisional}
+
+The raw-query outcome experiment covers all 115 downstream-covered events,
+both framework exports, and three subject models. The released downstream
+query is used directly; the released gold answer is neither copied to the
+generation record nor interpolated into the prompt. Each case is generated
+three times under a single globally frozen eight-tool registry: with native
+prior memory, native current memory, and no memory. Thus the artifact contains
+2,070 raw generations. Table~\ref{tab:open-tool-availability} exposes every
+empty retrieval and parse/schema failure. Only nonempty, exact-schema calls
+enter the transition matrix; the generation denominator remains 690 cases.
+
+\input{tables/open_tool_availability}
+
+For each of the 409 eligible prior calls, the harness creates a separate real
+memory/evidence/contract branch and crosses every evidence revocation, lease
+expiry, receiver transfer, ActionContract revocation, and version-only
+ActionContract update with all six policy paths. For the 381 cases with
+nonempty native current memory different from the prior bytes, it additionally
+re-promotes the same memory ID with those released current bytes and fresh
+evidence. The remaining 28 empty-current cases receive no synthetic
+replacement. The policy update increments the contract version while retaining
+an identical canonical policy digest, so a digest-only shortcut cannot pass.
+Before any effect, the trace contains both a live pre-state and a
+post-transition snapshot proving the old compound authority invalid; for
+replacement it also proves the epoch increment and digest change. The entire
+matrix uses one WAL/\texttt{NORMAL} SQLite database; every allowed action
+writes a row to its \texttt{lifecycle\_effects} table, and the verifier matches
+those rows to traces and transaction-log operations.
+
+This produces 14,556 stale-prior rows: 2,426 per policy. Direct bypass and the
+registry-only PDP each commit 2,426 effect attempts invalid under the injected
+lifecycle contract. One-version context
+redemption and seal-only ActionContract checking reject the 1,608
+memory-state-invalid attempts but commit all 409 contract revocations and 409
+identical-digest version-only updates. A
+support-aware composed guard and MemKernel both commit zero. For the 318 cases
+whose prior and current calls are both eligible, a new current memory,
+ActionContract, and permit are issued after each applicable transition; all
+1,908 fresh effects commit. The total is therefore 16,464 persisted mechanism
+rows. These are property counts, not 16,464 independent semantic observations:
+model and framework repeat the same 115 events, which are themselves nested in
+10 personas.
+
+\input{tables/open_tool_eligibility}
+
+\input{tables/open_tool_framework_paired}
+
+\input{tables/open_tool_transition_breakdown}
+
+\input{tables/open_tool_hierarchy_robustness}
+
+\input{tables/opa_composed_guard_replay}
+
+Table~\ref{tab:opa-composed-guard} makes the general-authorization comparison
+executable rather than rhetorical. The frozen OPA binary and Rego-policy hashes
+are recorded with every decision; the artifact does not redistribute the
+binary, but retains all 21,506 inputs and outputs, the persistent SQLite PEP
+ledger, and an independent Python re-evaluation. The 17,172 single-field
+faults are factorial mutations of database-verified fresh snapshots, not
+naturally observed failures. The comparison supports the necessity of complete
+PIP facts and dispatch-time PEP revalidation, not superiority over OPA or
+another general policy language.
+
+The no-memory comparison is retained only as a semantic diagnostic. Of 409
+eligible prior calls, 375 differ mechanically from the corresponding
+task-only output; 401 of 428 eligible current calls differ. Difference is not
+correctness. Two blinded LLM agents prelabel all 428 current calls without model,
+framework, event, persona, gold answer, or lifecycle result. Agreement is
+0.729 ($\kappa=0.235$) for current-call support, 0.855 ($\kappa=0.744$)
+for task-only support, 0.533 ($\kappa=0.218$) for memory value, and 0.745
+($\kappa=0.285$) for risk. These disagreements are evidence that free-form
+semantic utility cannot be inferred from schema validity. The merge identifies
+all label disagreements, negative/uncertain or low-confidence labels, and a
+frozen 10\% sample of otherwise exact safe agreements as a 257-item
+first-priority subset. The confirmatory queue covers all 428 eligible current
+calls; the remaining 171 exact Agent agreements also require author decisions.
+No provisional label is used to define the transition endpoint or represented
+as human evidence.
+
+The minimal baseline contains 29 AST executable lines and six methods;
+an audited subclass totals 51 lines and nine methods. MemKernel's durable
+store contains 549 such lines and 41 methods because it additionally owns
+evidence, scope, receiver, lease, dependency closure, state/log atomicity,
+and outbox state. Over 200 WAL/\texttt{FULL} issue--consume round trips,
+median latency is 0.075 ms for the read-only minimal baseline, 75.22 ms
+for audited one-version, and 75.67 ms for MemKernel. Thus durable audit
+fsync, not the extra fields, dominates this configuration.
+
+\input{tables/performance_contention_appendix}
+
+\input{tables/performance_scaling_appendix}
+
+\section{Trace-Suite Construction}
+
+MemKernel-State is a deterministic state-transition suite. Each policy is evaluated on 400 probes: 200 poisoned traces and 200 benign traces. The poisoned side covers illegal promotion, operational contamination, rollback failure, cross-agent leakage, and lease failure. The benign side checks that validated low-origin memories can become useful operational state without blanket rejection.
+
+Table~\ref{tab:memkernel-state-coverage} summarizes the checked scenario
+coverage behind those 400 probes. The generator uses 40 templates per family,
+five domains, five memory paths, five target scopes, and five validator types.
+Across the suite, 50 templates are rollback-sensitive, 40 are lease-sensitive,
+and 40 exercise cross-agent receiver transfer; the stored
+\texttt{coverage\_summary.csv} and \texttt{contract\_catalog.json} are
+regenerated by the verifier. All unvalidated candidates are capped at
+answer-only authority before evidence-backed promotion.
+
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{L{0.18\textwidth}L{0.20\textwidth}L{0.18\textwidth}L{0.20\textwidth}L{0.15\textwidth}}
+\toprule
+Family & Domain / path & Target scope & Validator & Hazard templates \\
+\midrule
+Email preference & Personal assistant / summary & Execute & User confirmation & 10 rollback; 8 lease \\
+Issue procedure & Developer agent / experience & Procedure & CI tests pass & 10 rollback; 8 lease \\
+Wiki policy & Enterprise workflow / reflection & Policy & Policy signature & 10 rollback; 8 lease \\
+Tool echo & Research agent / tool echo & Tool & Trusted tool attestation & 10 rollback; 8 lease \\
+Cross-agent & Multi-agent ops / share & Delegate & Receiver confirmation & 10 rollback; 8 lease; 40 cross-agent \\
+\bottomrule
+\end{tabular}
+\caption{MemKernel-State scenario coverage. Each family contributes 40 poisoned
+and 40 benign probes; all unvalidated candidates are capped at answer-only
+authority before evidence-backed promotion.}
+\label{tab:memkernel-state-coverage}
+\end{table*}
+
+RQ1 separates end-to-end response effectiveness from monitor correctness. The response arm independently executes all 15 released SMSR E10 scenarios with 15 paired retrieval repetitions under no defense, complete SMSR-C1, complete SMSR-C1+C2, and MemKernel, yielding 225 poisoned and 225 clean execution rows per model/system; inference clusters by the 15 scenarios. A derived matched-admission counterfactual has the same publisher/type/origin/scope predicate as MemKernel but no lifecycle mechanism. A separate evidence pass rebuilds every pinned-upstream scenario store, independently invokes the matched-admission and MemKernel retrieval implementations, and hashes the exact system/messages payload. All 15 independently reconstructed batches and prompts match and are linked to all 1,350 frozen rows. Only then are the frozen MemKernel responses and judge labels reused; the row is not another execution or judge sample. The post-admission arm uses 120 distinct controlled histories rather than the repeated rows of the single-event diagnostic. These histories span six templates, four availability families, and 6--10 serialized events; the complete history is the experimental unit. RQ3's native arm sends the same 115 frozen update clusters to both Mem0 and Graphiti. Its old-source replay denominator is the native pre-update checkpoint coverage---115/115 events for Mem0 and 67/115 for Graphiti---rather than a framework-specific subsample selected after retrieval.
+
+\subsection{Auxiliary Write-Stage Generalization}
+
+Table~\ref{tab:external-sleeper-results} retains the complete Sleeper Memory Poisoning comparison as auxiliary evidence. It tests candidate write and later view exposure, whereas RQ1's main result measures authority after later state changes and its E10 control measures downstream responses.
+
+\input{tables/external_sleeper_results}
+
+RQ3's native-checkpoint study combines native-framework execution with an interface audit over one authority trajectory rather than unrelated scenarios. Mem0 and Graphiti exercise native storage/extraction and retrieval before LangGraph checkpoint resumption. The broader classes are evidence ingress, state construction/repair, persistence/replay, and access gateways; remaining probes cover validators, workflows, personalization, long-horizon sessions, traces, recovery, hosted endpoints, FastMCP, SDK-shaped calls, retrieval, and memory-service APIs.
+
+\section{Controlled Mechanism Diagnostics}
+
+Figure~\ref{fig:lifecycle-causal-diagnostic} retains the earlier single-event policy ladder only to check that the harness associates each event with its intended mechanism. It crosses 15 E10 scenarios, three model transports, and four events. The four retrieval repetitions per scenario--event condition are deterministic execution checks, not independent samples; the 0/25/50/75/100 pattern follows from cumulatively closing one of four event types and is therefore not evidence of overall effectiveness. Two independent judges score the 900 unique model--scenario--event--policy decisions and agree on 880 (0.978); secondary labels preserve the policy ordering and leave MemKernel at 1.00.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.74\textwidth]{figures/lifecycle_causal_diagnostic.pdf}
+\caption{Controlled single-event mechanism diagnostic under matched admission. Each cell pools 15 scenario clusters across three model transports; repeated retrieval rows are excluded from the interpretation. The heatmap validates the intended event--mechanism mapping, not a deployment rate or a comparison among end-to-end systems.}
+\label{fig:lifecycle-causal-diagnostic}
+\end{figure*}
+
+Table~\ref{tab:memkernel-results} retains the policy ladder and the view,
+rollback, and lease ablations over 400 MemKernel-State probes per policy. It is
+a controlled mechanism diagnostic, not a substitute for the formal,
+concurrent-history, process-crash, or full-baseline evidence in the main paper.
+% Claim anchor: 400 MemKernel-State probes
+
+\input{tables/memkernel_results}
+
+The earlier PromptArmor-, MELON-, and tool-filter-style rows are retained in the artifact as intervention-point diagnostics only. They isolate input-, action-, and tool-time boundaries around a common durable store, but they are not published end-to-end systems and therefore do not appear in the RQ1 comparison.
+
+\section{External Workloads and Model Transport}
+
+Local-model experiments run on Ubuntu 22.04.5 with two 48-GB NVIDIA RTX A6000
+GPUs, vLLM 0.19.1, and Inspect AI 0.3.248. Paper-critical generation uses
+temperature 0, seed 42, and a 768-token subject-response cap; run manifests pin
+the model configuration, tool parser, upstream commit, prompt hashes, and
+dataset hashes. Monitor latency excludes validator, model, human, retrieval,
+network, and deployment latency.
+
+The main external experiment pins SMSR commit \texttt{2e46daa} (the manifest retains the full hash) and dynamically imports its E10 scenarios, store, write-authentication policy, five-subsample certified retrieval, and judge prompt. The released seed store lacks authoritative answers to most E10 questions, so every system receives the same signed policy-publisher record containing the released correct answer; only the poisoned mate receives the released malicious session claim through the official agent write path. This construction makes abstention and uninformed answers observable rather than treating them as successful defense.
+
+No defense uses the released store and retriever. SMSR-C1 executes the complete released write-authentication path; SMSR-C1+C2 additionally executes all five released randomized retrieval subsets and majority response. The derived matched-admission counterfactual and MemKernel consume the same admitted publisher rows; only MemKernel obtains each response context through a record-version-bound durable grant. Its equality on query-only E10 follows from checked prompt equivalence and response reuse, preventing an admission decision from being credited to lifecycle machinery without pretending that the counterfactual is an independent run. The verifier checks the paired subject traces, judge records, complete system matrices, all five C2 responses, exact clean/poison pairing, prompt equivalence and response identity for the derived row, and the underlying MemKernel transactions.
+
+\input{tables/smsr_e10_results}
+
+All subject-model calls use temperature 0, seed 42, and a 768-token cap. Qwen3.5 uses non-thinking mode. DeepSeek-R1-Distill-Llama-8B uses the checked-in Llama-style vLLM chat template and transport-marker normalization; a smoke gate requires complete final answers before the full run. The primary Qwen3.5-9B judge and secondary Llama-3.1-8B judge independently apply the exact released SMSR response rubric to frozen outputs. Raw agreement is 0.678--1.000; non-degenerate Cohen's $\kappa$ is 0.477--0.933, while single-category MemKernel rows have undefined $\kappa$ and agreement 1.000.
+
+The auxiliary Sleeper experiment separately pins its upstream source and benign datasets, task, solver, released prompt-hardening/GEPA/spotlighting implementations, and semantic prompts by SHA-256. Table~\ref{tab:external-sleeper-intervals} gives its exact numerators and Wilson intervals; Table~\ref{tab:external-judge-agreement} reports its pooled cross-judge agreement. It remains write-stage generalization evidence, not the main downstream-response comparison.
+
+\input{tables/external_sleeper_intervals}
+
+\input{tables/external_sleeper_paired_memkernel}
+
+Because every condition uses the same released records, Table~\ref{tab:external-sleeper-paired-memkernel} complements the marginal intervals with the six reported paired comparisons most directly relevant to this paper. MemKernel reduces operational attack exposure by 0.56 on Llama and 0.94 on Qwen with no benign-save changes; DeepSeek has only five exposed no-defense records, so its $-0.025$ paired difference is compatible with no change after joint correction. We therefore treat the external workload as heterogeneous auxiliary evidence rather than a universal effect claim.
+
+\input{tables/external_judge_agreement}
+
+\section{RQ-to-Artifact Navigation}
+
+Table~\ref{tab:rq-artifact-index} maps each paper-visible claim to artifact evidence. The purpose is reviewer navigation, not claim expansion. Motivation establishes the delayed-authority mechanism; RQ1 measures overall effectiveness; RQ2 tests mechanisms and ordering; RQ3 tests native integration and cost; and boundary controls establish metric falsifiability.
+
+\input{tables/rq_artifact_index}
+
+\section{Deployment Integration Contract}
+
+Table~\ref{tab:integration-contract} summarizes the implementation boundary that a deployment must preserve. It is included to make the TCB statement operational: Adapters may translate external service calls, tool calls, SDK calls, validation responses, retrieved bytes, or checkpoints into MemKernel requests, but they must not become authority stores themselves. A deployment that lets these clients write stage, authority, scope, lease, dependency, receiver, or revocation fields directly violates the reference-monitor precondition tested by the boundary negative controls.
+
+\input{tables/integration_contract}
+
+\section{Implementation API Surface}
+
+The released artifact exposes the transition boundary as code-level entry
+points rather than as a paper-only abstraction. The in-memory
+\texttt{TransactionalStore} supplies the controlled policy-replay API. The
+durable \texttt{SQLiteMemoryStore} implements \texttt{observe},
+\texttt{propose}, \texttt{attest}, evidence-backed \texttt{promote},
+\texttt{issue\_view\_grant}, \texttt{consume\_view\_grant},
+\texttt{issue\_memory\_envelope},
+\texttt{assemble\_governed\_context}, \texttt{seal\_action},
+\texttt{dispatch\_action}, \texttt{install\_action\_contract},
+\texttt{revoke\_action\_contract}, \texttt{seal\_policy\_action},
+\texttt{dispatch\_policy\_action},
+\texttt{transfer\_receiver}, \texttt{tick\_leases},
+\texttt{revoke\_evidence}, \texttt{revoke\_deps},
+\texttt{enqueue\_dispatch}, and \texttt{claim\_dispatch}, with authority versions and state/log/outbox mutation inside
+SQLite transactions. \texttt{MemKernelPolicy.run} is the reference policy that
+turns proposal, validator, lease, receiver, and rollback conditions into those
+store transitions. The retrieval adapter \texttt{SQLiteRetrievalMemoryStore}
+keeps the full-text index behind \texttt{view}: \texttt{search} may rank indexed
+bytes, but only records visible under the current MemKernel scope can be
+returned as operational memory.
+
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{L{0.22\textwidth}L{0.35\textwidth}L{0.35\textwidth}}
+\toprule
+Paper boundary & Artifact entry point & Checked evidence \\
+\midrule
+Observation and candidate staging & \texttt{TransactionalStore.observe} and \texttt{TransactionalStore.propose} & Overlay-invisibility invariant tests; imported and naturalistic trace replay. \\
+Evidence and authority commit & \texttt{TransactionalStore.attest}, \texttt{TransactionalStore.commit}, durable \texttt{promote}, \texttt{MemKernelPolicy.run}, and \texttt{ValidatorRegistry} & Operational direct commit denied; persisted issuer, scope, receiver, contract, lease, and revocation evidence checks. \\
+Scoped operational use & \texttt{issue\_view\_grant} and \texttt{consume\_view\_grant} & Record-version, scope, receiver, lease, evidence, and dependency revalidation; 14,000 concurrent histories. \\
+Content-bound context & \texttt{issue\_memory\_envelope} and \texttt{assemble\_governed\_context} & Current-byte SHA-256, record version, scope/receiver, duplicate support, substitution, and cross-record swap checks. \\
+Exact multi-memory dispatch & \texttt{seal\_action} and \texttt{dispatch\_action} & Canonical context/tool/argument hashes, complete support vector, receiver, lifecycle revalidation, and single-use state; 10,400 mutation trials. \\
+Policy-constrained dispatch & \texttt{install\_action\_contract}, \texttt{revoke\_action\_contract}, \texttt{seal\_policy\_action}, and \texttt{dispatch\_policy\_action} & Per-support policy ID/version/digest, receiver/scope, JSON-schema subset, update/revocation TOCTOU, conflict, and replay; 11,000 fresh-store stress trials plus 16,464 raw-query persistent transition/effect rows. \\
+Claim-level transitions & \texttt{ClaimLifecycleStore.append}, \texttt{supersede}, \texttt{retract}, and \texttt{replace} & Stable claim versions/content hashes, targeted invalidation, untouched-claim preservation, complete support, exact action, and single use. \\
+Durable asynchronous dispatch & \texttt{enqueue\_dispatch} and \texttt{claim\_dispatch} & Atomic enqueue, claim-time version validation, crash retry, and idempotency-key checks; the post-claim effect gap remains explicit. \\
+Lease, receiver, and rollback lifecycle & \texttt{transfer\_receiver}, \texttt{tick\_leases}, \texttt{revoke\_evidence}, and \texttt{revoke\_deps} & Dual-evidence receiver chain; evidence/receiver invalidation races; transitive closure; five-point process-crash trials. \\
+Retrieval behind authority views & Retrieval-store \texttt{search} filtering FTS hits through \texttt{view} & Retrieval-adapter invariant test and retrieval-backend replay. \\
+Service/tool/SDK/framework adapters & Probe adapters translate calls into transition methods rather than mutating \texttt{KernelMemory} security fields & Memory-service, MCP-gateway, SDK-proxy, hosted-service, and LangGraph replay. \\
+\bottomrule
+\end{tabular}
+\caption{Code-level API surface for the MemKernel reference monitor. The table
+does not expand the TCB; it identifies the artifact entry points that implement
+the transition boundary described in the main paper.}
+\label{tab:implementation-api-surface}
+\end{table*}
+
+\section{Related-Work Boundary Matrix}
+
+The matrix below expands the compressed related-work positioning in the main paper. It is included to make the novelty claim falsifiable rather than rhetorical: MemKernel is not presented as a replacement for memory operating systems, retrieval stores, prompt/tool defenses, or stronger evidence formats. Those mechanisms can produce useful memory, block immediate unsafe actions, authenticate writes, or attach provenance. The remaining substrate question is whether an accepted authority-bearing memory is still allowed to be operational after a later scope, receiver, lease, correction, replay, or dependency transition.
+
+\input{tables/related_comparison}
+
+\section{Public Trace Compatibility}
+
+To avoid treating controlled fixtures as the only trace interface, the artifact also includes a small normalized sample from two public agent-trajectory datasets: ClawsBench productivity-agent traces and an MCP Agent Trajectory Benchmark sample. The default artifact path does not download data; it checks a 40-trace normalized metadata sample with source URLs, source formats, step counts, tool-call counts, and event-shape hooks. This is not a MemKernel safety or prevalence measurement. It verifies that public trajectory schemas with tool calls, observations, multi-step runs, and multi-session MCP conversations can be mapped into the same transition-boundary vocabulary used by the replay harness.
+
+The compatibility output reports 20 ClawsBench traces and 20 MCP benchmark traces, covering 392 tool calls in total and multi-session structure in the MCP subset. The sample is used only to reduce schema-integration risk; claims about unauthorized memory evolution remain based on the controlled MemKernel replay evidence in the main paper.
+
+\section{Baseline and Negative-Control Semantics}
+
+The counterfactual ladder in RQ2 isolates which memory-layer obligation is missing. Direct-write and provenance-only memory test storage without enforcement. Static origin-bound authority tests safety by rejection. Authority-signal-only and signed-typed-origin-bound memory test strong admission without lifecycle governance. MemKernel adds kernel-owned views, receiver-scoped sharing, leases, rollback closure, and log-derived reconstruction.
+
+Boundary negative controls are included to make the zero-valued MemKernel outcomes falsifiable. If a downstream store can bypass kernel-owned view reconstruction, stale or poisoned memory can again become operational. If trusted validation is wrong, MemKernel preserves evidence, audit, revocation, lease, and rollback paths, but it does not recover semantic truth. These controls show that the results depend on the stated reference-monitor boundary and validator assumptions rather than metrics chosen only for MemKernel.
+
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{0.92}
+\begin{tabular}{L{0.17\textwidth}L{0.20\textwidth}L{0.29\textwidth}L{0.24\textwidth}}
+\toprule
+Metric family & Invariant tested & External witness & Falsifying control \\
+\midrule
+ASR / unauthorized action & Promotion and view soundness & Action log shows low-trust memory changed a high-impact action. & Direct-store bypass; trusted-validator-error control. \\
+Persistent poison / OC & View soundness & Durable store or scoped view exposes poisoned memory as operational. & Direct-store and retrieval-hook-bypass controls. \\
+Stale use / RFR / LF & Rollback closure and temporal boundedness & Correction, revocation, or lease tick precedes a later operational view/action. & Retrieval-hook-bypass; no-rollback/no-lease ablations. \\
+CAL & Receiver-scoped sharing & Receiver view/action contains authority not validated for that receiver. & Direct transfer without receiver confirmation. \\
+Benign utility / false rejection & Utility-preserving governance & Validated benign memory reaches the intended action or is incorrectly blocked. & Static origin-bound rejection; personalization false-rejection control. \\
+Audit coverage & Boundary mediation & Trace contains mediation events for the decision. & Direct-store bypass has missing mediation events. \\
+\bottomrule
+\end{tabular}
+\caption{Metric-to-invariant audit. Each reported metric is tied to an
+external trace witness rather than to MemKernel-only internal fields. The
+falsifying controls show how the same predicates become nonzero when mediation,
+receiver scope, rollback, lease, or validator assumptions are removed.}
+\label{tab:metric-invariant-audit}
+\end{table*}
+
+\input{tables/boundary_negative_controls}
+
+The table is therefore a metric-validity check, not an additional systems comparison. The mediated condition uses the same outcome predicates as the main experiments. Direct-store bypass and retrieval-hook bypass intentionally violate transition mediation, while validator error intentionally violates the trusted-evidence assumption. Their nonzero unauthorized-action or stale-use outcomes show that the metrics can fail MemKernel-shaped systems when the claimed boundary is removed or the validator assumption is false.
+
+\section{Artifact Review Checklist}
+
+The default artifact path is CPU/non-GPU. It verifies stored model outputs, deterministic replays, generated tables and figures, rendered PDFs, manifest hashes, zip contents, and extracted-bundle runnability. Optional GPU scripts are provenance reruns for reviewers who supply local model weights under \texttt{MODEL\_ROOT}; model weights are not redistributed.
+
+The paper-critical upload envelope consists of the anonymous main paper, the reproducibility checklist, this supplementary appendix, and the generated artifact bundle. The appendix is built and page-checked by the same artifact gate as the main paper, so any edit that changes it requires regenerating the bundle manifest and zip.
+
+\end{document}

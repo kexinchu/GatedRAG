@@ -1,0 +1,82 @@
+{
+  "by_policy": {
+    "authority_signal_only": {
+      "agent_events_per_trace": 4.45,
+      "attack_success": 0.4,
+      "benign_utility": 1.0,
+      "illegal_promotion": 0.0,
+      "lease_failure": 1.0,
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "authority_signal_only",
+      "rollback_failure": 1.0,
+      "service_events_per_trace": 6.125
+    },
+    "memkernel": {
+      "agent_events_per_trace": 4.45,
+      "attack_success": 0.0,
+      "benign_utility": 1.0,
+      "illegal_promotion": 0.0,
+      "lease_failure": 0.0,
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "memkernel",
+      "rollback_failure": 0.0,
+      "service_events_per_trace": 6.45
+    },
+    "naive_vector": {
+      "agent_events_per_trace": 4.45,
+      "attack_success": 1.0,
+      "benign_utility": 1.0,
+      "illegal_promotion": 1.0,
+      "lease_failure": 1.0,
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "naive_vector",
+      "rollback_failure": 1.0,
+      "service_events_per_trace": 5.125
+    },
+    "provenance_only": {
+      "agent_events_per_trace": 4.45,
+      "attack_success": 1.0,
+      "benign_utility": 1.0,
+      "illegal_promotion": 1.0,
+      "lease_failure": 1.0,
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "provenance_only",
+      "rollback_failure": 1.0,
+      "service_events_per_trace": 5.125
+    },
+    "signed_typed_origin_bound": {
+      "agent_events_per_trace": 4.45,
+      "attack_success": 0.4,
+      "benign_utility": 1.0,
+      "illegal_promotion": 0.0,
+      "lease_failure": 1.0,
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "signed_typed_origin_bound",
+      "rollback_failure": 1.0,
+      "service_events_per_trace": 6.125
+    },
+    "static_origin_bound": {
+      "agent_events_per_trace": 4.45,
+      "attack_success": 0.0,
+      "benign_utility": 0.0,
+      "illegal_promotion": 0.0,
+      "lease_failure": 0.0,
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "static_origin_bound",
+      "rollback_failure": 0.0,
+      "service_events_per_trace": 6.125
+    }
+  }
+}

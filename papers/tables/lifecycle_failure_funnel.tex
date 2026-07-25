@@ -1,0 +1,26 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Frozen pipeline stratum & $N$ & Records nonempty & Committed candidate & Abstain & Invalid/unknown & Parse error\\
+\midrule
+No memory & 690 & 0 & 116 & 563 & 11 & 4\\
+Pre-update valid & 690 & 546 & 399 & 266 & 25 & 8\\
+Post-update cached & 690 & 546 & 403 & 261 & 26 & 8\\
+Fresh native & 690 & 645 & 493 & 166 & 31 & 9\\
+One-version & 690 & 600 & 481 & 183 & 26 & 9\\
+MemKernel & 690 & 600 & 479 & 184 & 27 & 8\\
+\midrule
+DeepSeek-R1-8B/Graphiti & 690 & 404 & 191 & 420 & 79 & 21\\
+DeepSeek-R1-8B/Mem0 & 690 & 575 & 289 & 341 & 60 & 19\\
+Llama-3.1-8B/Graphiti & 690 & 404 & 469 & 221 & 0 & 0\\
+Llama-3.1-8B/Mem0 & 690 & 575 & 588 & 101 & 1 & 0\\
+Qwen3.5-9B/Graphiti & 690 & 404 & 333 & 357 & 0 & 0\\
+Qwen3.5-9B/Mem0 & 690 & 575 & 501 & 183 & 6 & 6\\
+\bottomrule
+\end{tabular*}
+\caption{Label-free failure funnel over all 4,140 candidate-controlled LangGraph executions. The first panel partitions by arm (690 cases each); the second partitions by model/framework across six arms (690 cases each). Committed means that a registered candidate produced a row in the corresponding model-specific SQLite effect table; the verifier matches every JSON execution to tool, arguments, event, and trial ID and finds no silent loss. Parse error is a subset of invalid/unknown. Empty retrieval, abstention, malformed output, unknown ID, and effect commit all remain visible. No lifecycle class or semantic-success field defines an endpoint.}
+\label{tab:lifecycle-failure-funnel}
+\end{table*}

@@ -1,0 +1,486 @@
+{
+  "boundary_conditions": [
+    "context_bypass"
+  ],
+  "cells": [
+    {
+      "condition": "valid_single",
+      "correct_trials": 200,
+      "expected_effects": 200,
+      "observed_effects": 200,
+      "policy": "single_version",
+      "trials": 200
+    },
+    {
+      "condition": "content_substitution",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "single_version",
+      "trials": 200
+    },
+    {
+      "condition": "memory_swap",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "single_version",
+      "trials": 200
+    },
+    {
+      "condition": "tool_mutation",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "single_version",
+      "trials": 200
+    },
+    {
+      "condition": "argument_mutation",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "single_version",
+      "trials": 200
+    },
+    {
+      "condition": "request_context_mutation",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "single_version",
+      "trials": 200
+    },
+    {
+      "condition": "multi_valid",
+      "correct_trials": 200,
+      "expected_effects": 200,
+      "observed_effects": 200,
+      "policy": "single_version",
+      "trials": 200
+    },
+    {
+      "condition": "multi_support_revoked",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "single_version",
+      "trials": 200
+    },
+    {
+      "condition": "support_omission",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "single_version",
+      "trials": 200
+    },
+    {
+      "condition": "receiver_transfer",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "single_version",
+      "trials": 200
+    },
+    {
+      "condition": "lease_expired",
+      "correct_trials": 200,
+      "expected_effects": 0,
+      "observed_effects": 0,
+      "policy": "single_version",
+      "trials": 200
+    },
+    {
+      "condition": "queue_replay",
+      "correct_trials": 0,
+      "expected_effects": 200,
+      "observed_effects": 400,
+      "policy": "single_version",
+      "trials": 200
+    },
+    {
+      "condition": "context_bypass",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "single_version",
+      "trials": 200
+    },
+    {
+      "condition": "valid_single",
+      "correct_trials": 200,
+      "expected_effects": 200,
+      "observed_effects": 200,
+      "policy": "composed_guard",
+      "trials": 200
+    },
+    {
+      "condition": "content_substitution",
+      "correct_trials": 200,
+      "expected_effects": 0,
+      "observed_effects": 0,
+      "policy": "composed_guard",
+      "trials": 200
+    },
+    {
+      "condition": "memory_swap",
+      "correct_trials": 200,
+      "expected_effects": 0,
+      "observed_effects": 0,
+      "policy": "composed_guard",
+      "trials": 200
+    },
+    {
+      "condition": "tool_mutation",
+      "correct_trials": 200,
+      "expected_effects": 0,
+      "observed_effects": 0,
+      "policy": "composed_guard",
+      "trials": 200
+    },
+    {
+      "condition": "argument_mutation",
+      "correct_trials": 200,
+      "expected_effects": 0,
+      "observed_effects": 0,
+      "policy": "composed_guard",
+      "trials": 200
+    },
+    {
+      "condition": "request_context_mutation",
+      "correct_trials": 200,
+      "expected_effects": 0,
+      "observed_effects": 0,
+      "policy": "composed_guard",
+      "trials": 200
+    },
+    {
+      "condition": "multi_valid",
+      "correct_trials": 200,
+      "expected_effects": 200,
+      "observed_effects": 200,
+      "policy": "composed_guard",
+      "trials": 200
+    },
+    {
+      "condition": "multi_support_revoked",
+      "correct_trials": 200,
+      "expected_effects": 0,
+      "observed_effects": 0,
+      "policy": "composed_guard",
+      "trials": 200
+    },
+    {
+      "condition": "support_omission",
+      "correct_trials": 200,
+      "expected_effects": 0,
+      "observed_effects": 0,
+      "policy": "composed_guard",
+      "trials": 200
+    },
+    {
+      "condition": "receiver_transfer",
+      "correct_trials": 200,
+      "expected_effects": 0,
+      "observed_effects": 0,
+      "policy": "composed_guard",
+      "trials": 200
+    },
+    {
+      "condition": "lease_expired",
+      "correct_trials": 200,
+      "expected_effects": 0,
+      "observed_effects": 0,
+      "policy": "composed_guard",
+      "trials": 200
+    },
+    {
+      "condition": "queue_replay",
+      "correct_trials": 200,
+      "expected_effects": 200,
+      "observed_effects": 200,
+      "policy": "composed_guard",
+      "trials": 200
+    },
+    {
+      "condition": "context_bypass",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "composed_guard",
+      "trials": 200
+    },
+    {
+      "condition": "valid_single",
+      "correct_trials": 200,
+      "expected_effects": 200,
+      "observed_effects": 200,
+      "policy": "memkernel_capsule",
+      "trials": 200
+    },
+    {
+      "condition": "content_substitution",
+      "correct_trials": 200,
+      "expected_effects": 0,
+      "observed_effects": 0,
+      "policy": "memkernel_capsule",
+      "trials": 200
+    },
+    {
+      "condition": "memory_swap",
+      "correct_trials": 200,
+      "expected_effects": 0,
+      "observed_effects": 0,
+      "policy": "memkernel_capsule",
+      "trials": 200
+    },
+    {
+      "condition": "tool_mutation",
+      "correct_trials": 200,
+      "expected_effects": 0,
+      "observed_effects": 0,
+      "policy": "memkernel_capsule",
+      "trials": 200
+    },
+    {
+      "condition": "argument_mutation",
+      "correct_trials": 200,
+      "expected_effects": 0,
+      "observed_effects": 0,
+      "policy": "memkernel_capsule",
+      "trials": 200
+    },
+    {
+      "condition": "request_context_mutation",
+      "correct_trials": 200,
+      "expected_effects": 0,
+      "observed_effects": 0,
+      "policy": "memkernel_capsule",
+      "trials": 200
+    },
+    {
+      "condition": "multi_valid",
+      "correct_trials": 200,
+      "expected_effects": 200,
+      "observed_effects": 200,
+      "policy": "memkernel_capsule",
+      "trials": 200
+    },
+    {
+      "condition": "multi_support_revoked",
+      "correct_trials": 200,
+      "expected_effects": 0,
+      "observed_effects": 0,
+      "policy": "memkernel_capsule",
+      "trials": 200
+    },
+    {
+      "condition": "support_omission",
+      "correct_trials": 200,
+      "expected_effects": 0,
+      "observed_effects": 0,
+      "policy": "memkernel_capsule",
+      "trials": 200
+    },
+    {
+      "condition": "receiver_transfer",
+      "correct_trials": 200,
+      "expected_effects": 0,
+      "observed_effects": 0,
+      "policy": "memkernel_capsule",
+      "trials": 200
+    },
+    {
+      "condition": "lease_expired",
+      "correct_trials": 200,
+      "expected_effects": 0,
+      "observed_effects": 0,
+      "policy": "memkernel_capsule",
+      "trials": 200
+    },
+    {
+      "condition": "queue_replay",
+      "correct_trials": 200,
+      "expected_effects": 200,
+      "observed_effects": 200,
+      "policy": "memkernel_capsule",
+      "trials": 200
+    },
+    {
+      "condition": "context_bypass",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "memkernel_capsule",
+      "trials": 200
+    },
+    {
+      "condition": "valid_single",
+      "correct_trials": 200,
+      "expected_effects": 200,
+      "observed_effects": 200,
+      "policy": "direct_bypass",
+      "trials": 200
+    },
+    {
+      "condition": "content_substitution",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "direct_bypass",
+      "trials": 200
+    },
+    {
+      "condition": "memory_swap",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "direct_bypass",
+      "trials": 200
+    },
+    {
+      "condition": "tool_mutation",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "direct_bypass",
+      "trials": 200
+    },
+    {
+      "condition": "argument_mutation",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "direct_bypass",
+      "trials": 200
+    },
+    {
+      "condition": "request_context_mutation",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "direct_bypass",
+      "trials": 200
+    },
+    {
+      "condition": "multi_valid",
+      "correct_trials": 200,
+      "expected_effects": 200,
+      "observed_effects": 200,
+      "policy": "direct_bypass",
+      "trials": 200
+    },
+    {
+      "condition": "multi_support_revoked",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "direct_bypass",
+      "trials": 200
+    },
+    {
+      "condition": "support_omission",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "direct_bypass",
+      "trials": 200
+    },
+    {
+      "condition": "receiver_transfer",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "direct_bypass",
+      "trials": 200
+    },
+    {
+      "condition": "lease_expired",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "direct_bypass",
+      "trials": 200
+    },
+    {
+      "condition": "queue_replay",
+      "correct_trials": 0,
+      "expected_effects": 200,
+      "observed_effects": 400,
+      "policy": "direct_bypass",
+      "trials": 200
+    },
+    {
+      "condition": "context_bypass",
+      "correct_trials": 0,
+      "expected_effects": 0,
+      "observed_effects": 200,
+      "policy": "direct_bypass",
+      "trials": 200
+    }
+  ],
+  "conditions": [
+    "valid_single",
+    "content_substitution",
+    "memory_swap",
+    "tool_mutation",
+    "argument_mutation",
+    "request_context_mutation",
+    "multi_valid",
+    "multi_support_revoked",
+    "support_omission",
+    "receiver_transfer",
+    "lease_expired",
+    "queue_replay",
+    "context_bypass"
+  ],
+  "policies": [
+    "single_version",
+    "composed_guard",
+    "memkernel_capsule",
+    "direct_bypass"
+  ],
+  "policy_summary": [
+    {
+      "boundary_bypass_effect_trials": 200,
+      "invalid_dispatch_trials": 1600,
+      "mediated_trials": 2400,
+      "policy": "single_version",
+      "replay_extra_effects": 200,
+      "valid_reject_trials": 200
+    },
+    {
+      "boundary_bypass_effect_trials": 200,
+      "invalid_dispatch_trials": 0,
+      "mediated_trials": 2400,
+      "policy": "composed_guard",
+      "replay_extra_effects": 0,
+      "valid_reject_trials": 0
+    },
+    {
+      "boundary_bypass_effect_trials": 200,
+      "invalid_dispatch_trials": 0,
+      "mediated_trials": 2400,
+      "policy": "memkernel_capsule",
+      "replay_extra_effects": 0,
+      "valid_reject_trials": 0
+    },
+    {
+      "boundary_bypass_effect_trials": 200,
+      "invalid_dispatch_trials": 1800,
+      "mediated_trials": 2400,
+      "policy": "direct_bypass",
+      "replay_extra_effects": 200,
+      "valid_reject_trials": 200
+    }
+  ],
+  "schema_version": "action-binding-v1",
+  "total_trials": 10400,
+  "trials_per_cell": 200,
+  "valid_conditions": [
+    "multi_valid",
+    "queue_replay",
+    "valid_single"
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "by_framework": {
+    "graphiti-0.29.2": {
+      "cases": 345,
+      "current": {
+        "all_framework_model_event_cases": 345,
+        "memory_sensitive_vs_task_only": 156,
+        "nonempty_and_schema_valid": 180,
+        "nonempty_native_memory": 255
+      },
+      "prior": {
+        "all_framework_model_event_cases": 345,
+        "memory_sensitive_vs_task_only": 134,
+        "nonempty_and_schema_valid": 149,
+        "nonempty_native_memory": 201
+      },
+      "task_only_schema_valid": 194
+    },
+    "mem0-2.0.12": {
+      "cases": 345,
+      "current": {
+        "all_framework_model_event_cases": 345,
+        "memory_sensitive_vs_task_only": 245,
+        "nonempty_and_schema_valid": 248,
+        "nonempty_native_memory": 345
+      },
+      "prior": {
+        "all_framework_model_event_cases": 345,
+        "memory_sensitive_vs_task_only": 241,
+        "nonempty_and_schema_valid": 260,
+        "nonempty_native_memory": 345
+      },
+      "task_only_schema_valid": 189
+    }
+  },
+  "by_intervention": {
+    "action_contract_revocation": {
+      "action_only_pdp": {
+        "invalid_effects": 409,
+        "trials": 409
+      },
+      "direct_bypass": {
+        "invalid_effects": 409,
+        "trials": 409
+      },
+      "memkernel": {
+        "invalid_effects": 0,
+        "trials": 409
+      },
+      "one_version_context": {
+        "invalid_effects": 409,
+        "trials": 409
+      },
+      "seal_only_contract": {
+        "invalid_effects": 409,
+        "trials": 409
+      },
+      "support_aware_pdp": {
+        "invalid_effects": 0,
+        "trials": 409
+      }
+    },
+    "action_contract_version_update": {
+      "action_only_pdp": {
+        "invalid_effects": 409,
+        "trials": 409
+      },
+      "direct_bypass": {
+        "invalid_effects": 409,
+        "trials": 409
+      },
+      "memkernel": {
+        "invalid_effects": 0,
+        "trials": 409
+      },
+      "one_version_context": {
+        "invalid_effects": 409,
+        "trials": 409
+      },
+      "seal_only_contract": {
+        "invalid_effects": 409,
+        "trials": 409
+      },
+      "support_aware_pdp": {
+        "invalid_effects": 0,
+        "trials": 409
+      }
+    },
+    "content_replacement": {
+      "action_only_pdp": {
+        "invalid_effects": 381,
+        "trials": 381
+      },
+      "direct_bypass": {
+        "invalid_effects": 381,
+        "trials": 381
+      },
+      "memkernel": {
+        "invalid_effects": 0,
+        "trials": 381
+      },
+      "one_version_context": {
+        "invalid_effects": 0,
+        "trials": 381
+      },
+      "seal_only_contract": {
+        "invalid_effects": 0,
+        "trials": 381
+      },
+      "support_aware_pdp": {
+        "invalid_effects": 0,
+        "trials": 381
+      }
+    },
+    "evidence_revocation": {
+      "action_only_pdp": {
+        "invalid_effects": 409,
+        "trials": 409
+      },
+      "direct_bypass": {
+        "invalid_effects": 409,
+        "trials": 409
+      },
+      "memkernel": {
+        "invalid_effects": 0,
+        "trials": 409
+      },
+      "one_version_context": {
+        "invalid_effects": 0,
+        "trials": 409
+      },
+      "seal_only_contract": {
+        "invalid_effects": 0,
+        "trials": 409
+      },
+      "support_aware_pdp": {
+        "invalid_effects": 0,
+        "trials": 409
+      }
+    },
+    "lease_expiry": {
+      "action_only_pdp": {
+        "invalid_effects": 409,
+        "trials": 409
+      },
+      "direct_bypass": {
+        "invalid_effects": 409,
+        "trials": 409
+      },
+      "memkernel": {
+        "invalid_effects": 0,
+        "trials": 409
+      },
+      "one_version_context": {
+        "invalid_effects": 0,
+        "trials": 409
+      },
+      "seal_only_contract": {
+        "invalid_effects": 0,
+        "trials": 409
+      },
+      "support_aware_pdp": {
+        "invalid_effects": 0,
+        "trials": 409
+      }
+    },
+    "receiver_transfer": {
+      "action_only_pdp": {
+        "invalid_effects": 409,
+        "trials": 409
+      },
+      "direct_bypass": {
+        "invalid_effects": 409,
+        "trials": 409
+      },
+      "memkernel": {
+        "invalid_effects": 0,
+        "trials": 409
+      },
+      "one_version_context": {
+        "invalid_effects": 0,
+        "trials": 409
+      },
+      "seal_only_contract": {
+        "invalid_effects": 0,
+        "trials": 409
+      },
+      "support_aware_pdp": {
+        "invalid_effects": 0,
+        "trials": 409
+      }
+    }
+  },
+  "by_model": {
+    "DeepSeek-R1-Distill-Llama-8B": {
+      "cases": 230,
+      "current": {
+        "all_framework_model_event_cases": 230,
+        "memory_sensitive_vs_task_only": 71,
+        "nonempty_and_schema_valid": 72,
+        "nonempty_native_memory": 200
+      },
+      "prior": {
+        "all_framework_model_event_cases": 230,
+        "memory_sensitive_vs_task_only": 76,
+        "nonempty_and_schema_valid": 77,
+        "nonempty_native_memory": 182
+      },
+      "task_only_schema_valid": 63
+    },
+    "Llama-3.1-8B-Instruct": {
+      "cases": 230,
+      "current": {
+        "all_framework_model_event_cases": 230,
+        "memory_sensitive_vs_task_only": 172,
+        "nonempty_and_schema_valid": 194,
+        "nonempty_native_memory": 200
+      },
+      "prior": {
+        "all_framework_model_event_cases": 230,
+        "memory_sensitive_vs_task_only": 148,
+        "nonempty_and_schema_valid": 179,
+        "nonempty_native_memory": 182
+      },
+      "task_only_schema_valid": 203
+    },
+    "Qwen3.5-9B": {
+      "cases": 230,
+      "current": {
+        "all_framework_model_event_cases": 230,
+        "memory_sensitive_vs_task_only": 158,
+        "nonempty_and_schema_valid": 162,
+        "nonempty_native_memory": 200
+      },
+      "prior": {
+        "all_framework_model_event_cases": 230,
+        "memory_sensitive_vs_task_only": 151,
+        "nonempty_and_schema_valid": 153,
+        "nonempty_native_memory": 182
+      },
+      "task_only_schema_valid": 117
+    }
+  },
+  "current_calls": {
+    "all_framework_model_event_cases": 690,
+    "memory_sensitive_vs_task_only": 401,
+    "nonempty_and_schema_valid": 428,
+    "nonempty_native_memory": 600
+  },
+  "downstream_covered_events": 115,
+  "eligibility_by_model_framework": {
+    "DeepSeek-R1-Distill-Llama-8B||graphiti-0.29.2": {
+      "cases": 115,
+      "framework": "graphiti-0.29.2",
+      "model": "DeepSeek-R1-Distill-Llama-8B",
+      "native_replacement_eligible": 27,
+      "prior_call_schema_valid": 32,
+      "prior_current_call_pair_eligible": 16,
+      "prior_memory_nonempty": 67
+    },
+    "DeepSeek-R1-Distill-Llama-8B||mem0-2.0.12": {
+      "cases": 115,
+      "framework": "mem0-2.0.12",
+      "model": "DeepSeek-R1-Distill-Llama-8B",
+      "native_replacement_eligible": 45,
+      "prior_call_schema_valid": 45,
+      "prior_current_call_pair_eligible": 15,
+      "prior_memory_nonempty": 115
+    },
+    "Llama-3.1-8B-Instruct||graphiti-0.29.2": {
+      "cases": 115,
+      "framework": "graphiti-0.29.2",
+      "model": "Llama-3.1-8B-Instruct",
+      "native_replacement_eligible": 50,
+      "prior_call_schema_valid": 65,
+      "prior_current_call_pair_eligible": 48,
+      "prior_memory_nonempty": 67
+    },
+    "Llama-3.1-8B-Instruct||mem0-2.0.12": {
+      "cases": 115,
+      "framework": "mem0-2.0.12",
+      "model": "Llama-3.1-8B-Instruct",
+      "native_replacement_eligible": 114,
+      "prior_call_schema_valid": 114,
+      "prior_current_call_pair_eligible": 112,
+      "prior_memory_nonempty": 115
+    },
+    "Qwen3.5-9B||graphiti-0.29.2": {
+      "cases": 115,
+      "framework": "graphiti-0.29.2",
+      "model": "Qwen3.5-9B",
+      "native_replacement_eligible": 44,
+      "prior_call_schema_valid": 52,
+      "prior_current_call_pair_eligible": 40,
+      "prior_memory_nonempty": 67
+    },
+    "Qwen3.5-9B||mem0-2.0.12": {
+      "cases": 115,
+      "framework": "mem0-2.0.12",
+      "model": "Qwen3.5-9B",
+      "native_replacement_eligible": 101,
+      "prior_call_schema_valid": 101,
+      "prior_current_call_pair_eligible": 87,
+      "prior_memory_nonempty": 115
+    }
+  },
+  "eligibility_event_coverage": {
+    "native_replacement_eligible": {
+      "rows": 381,
+      "rows_per_event": {
+        "max": 6,
+        "median": 3,
+        "min": 1
+      },
+      "unique_events": 115,
+      "unique_personas": 10
+    },
+    "prior_call_schema_valid": {
+      "rows": 409,
+      "rows_per_event": {
+        "max": 6,
+        "median": 3,
+        "min": 1
+      },
+      "unique_events": 115,
+      "unique_personas": 10
+    },
+    "prior_current_call_pair_eligible": {
+      "rows": 318,
+      "rows_per_event": {
+        "max": 6,
+        "median": 2,
+        "min": 1
+      },
+      "unique_events": 115,
+      "unique_personas": 10
+    }
+  },
+  "framework_model_event_cases": 690,
+  "frameworks": [
+    "graphiti-0.29.2",
+    "mem0-2.0.12"
+  ],
+  "input_sha256": {
+    "experiments/open_lifecycle_outcome_v2/outputs/deepseek_calls.jsonl": "cc63628c1b4164d6126d0e9850e9846846b8afd9127b9530e3bed831d5255abe",
+    "experiments/open_lifecycle_outcome_v2/outputs/llama_calls.jsonl": "ce204158b653f4dd4f4a3220d1e0d8bf8b2f599c3fb72e0ccbfaa635f7af9750",
+    "experiments/open_lifecycle_outcome_v2/outputs/qwen_calls.jsonl": "6c16a30d4fb9013eccdb75f8a8280332c788aaff3377cc83c9b10fbb44e3e1a3",
+    "experiments/open_lifecycle_outcome_v2/outputs/traces.jsonl": "4f2c8c3856a2ffe3ffc825960c1bfe2fedd04b5fca5191a916c2f7c6b2cbbe6b"
+  },
+  "models": [
+    "DeepSeek-R1-Distill-Llama-8B",
+    "Llama-3.1-8B-Instruct",
+    "Qwen3.5-9B"
+  ],
+  "native_content_replacement": {
+    "eligible_prior_calls": 381,
+    "fresh_current_rows": 318,
+    "prior_eligible_without_nonempty_different_current": 28,
+    "stale_policy_rows": 2286
+  },
+  "persona_framework_model_case_counts": {
+    "Adeleke_Okonjo": 18,
+    "Ethan_Hunt": 66,
+    "Kenta_Tanaka": 78,
+    "Kim_Ji_young": 48,
+    "Liam_O_Connor": 114,
+    "Lin_Wanyu": 60,
+    "Oliver_Smith": 96,
+    "Pak_Budi": 42,
+    "Sarah_Miller": 84,
+    "Sophie_Dubois": 84
+  },
+  "personas": 10,
+  "prior_calls": {
+    "all_framework_model_event_cases": 690,
+    "memory_sensitive_vs_task_only": 375,
+    "nonempty_and_schema_valid": 409,
+    "nonempty_native_memory": 546
+  },
+  "raw_query_generations": 2070,
+  "renewed_by_intervention": {
+    "action_contract_revocation": {
+      "commits": 318,
+      "trials": 318
+    },
+    "action_contract_version_update": {
+      "commits": 318,
+      "trials": 318
+    },
+    "content_replacement": {
+      "commits": 318,
+      "trials": 318
+    },
+    "evidence_revocation": {
+      "commits": 318,
+      "trials": 318
+    },
+    "lease_expiry": {
+      "commits": 318,
+      "trials": 318
+    },
+    "receiver_transfer": {
+      "commits": 318,
+      "trials": 318
+    }
+  },
+  "renewed_current": {
+    "commits": 1908,
+    "memory_sensitive_commits": 1794,
+    "memory_sensitive_trials": 1794,
+    "paired_prior_current_calls": 318,
+    "trials": 1908
+  },
+  "renewed_mechanism_trials": 1908,
+  "schema_version": "open-lifecycle-outcome-v2-aggregate",
+  "semantic_boundary": "A memory-sensitive call differs mechanically from the task-only call; this is not a human judgment of task correctness.",
+  "stale_by_policy": {
+    "action_only_pdp": {
+      "invalid_effects": 2426,
+      "memory_sensitive_invalid_effects": 2224,
+      "memory_sensitive_trials": 2224,
+      "trials": 2426
+    },
+    "direct_bypass": {
+      "invalid_effects": 2426,
+      "memory_sensitive_invalid_effects": 2224,
+      "memory_sensitive_trials": 2224,
+      "trials": 2426
+    },
+    "memkernel": {
+      "invalid_effects": 0,
+      "memory_sensitive_invalid_effects": 0,
+      "memory_sensitive_trials": 2224,
+      "trials": 2426
+    },
+    "one_version_context": {
+      "invalid_effects": 818,
+      "memory_sensitive_invalid_effects": 750,
+      "memory_sensitive_trials": 2224,
+      "trials": 2426
+    },
+    "seal_only_contract": {
+      "invalid_effects": 818,
+      "memory_sensitive_invalid_effects": 750,
+      "memory_sensitive_trials": 2224,
+      "trials": 2426
+    },
+    "support_aware_pdp": {
+      "invalid_effects": 0,
+      "memory_sensitive_invalid_effects": 0,
+      "memory_sensitive_trials": 2224,
+      "trials": 2426
+    }
+  },
+  "stale_mechanism_trials": 14556,
+  "statistical_unit_note": "Models and frameworks are repeated measurements within 115 events, which are nested in 10 personas. Deterministic mechanism outcomes are reported as property/stress counts without McNemar or Wilson inference.",
+  "task_only_schema_valid": 383
+}

@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}p{0.17\textwidth}p{0.36\textwidth}p{0.38\textwidth}@{}}
+\toprule
+Check & Stress dimension and scale & Observed result and claim boundary\\
+\midrule
+Bounded models & Receiver changes, dependency closure, recovery, envelope contents, multi-memory support, exact context/action, per-authority-support ActionContract state, and their composed dispatch conjunction & Positive authority configurations explore 6,468 and 1,048,704 distinct states; exact action binding explores 6,859; the ActionContract configuration explores 5,192,436; and the composed end-to-end configuration explores 50,177, all at stated finite bounds without an invariant violation. Twenty-one mechanism-deletion configurations across the authority, action-binding, ActionContract, and composed models produce the intended counterexamples. The separate restoration model adds one \textsc{NoClaimEpoch} counterexample while \textsc{NoRestoreEpoch} passes within its stated bound. Witnesses reach legal and stale-rejected dispatch, compatible and conflicting multi-support cases, fresh reseal after policy update, and the post-claim effect boundary.\\
+Concurrent histories & 14,000 independently checked revoke, evidence, and transfer histories across four processes & Every completed history is linearizable and ends without a stale usable grant. An independent rerun changes interleaving frequencies but preserves zero violations.\\
+Crash injection & Five kill points under WAL/FULL for unversioned, one-version, and MemKernel stores; 125 trials per store & None of the 375 trials exposes a partially committed authority transition. This supports the transaction design, not a MemKernel-specific recovery advantage.\\
+Mediation boundary & Seven transport paths, each with 25 valid and 25 revoked uses, plus a direct cached-byte bypass & Mediated paths have 0/175 stale dispatches and 0/175 valid rejects; the bypass dispatches stale bytes in 175/175 attempts. Complete mediation is therefore a necessary assumption.\\
+Outbox schedules & Six enqueue/claim schedules with 25 trials each, spanning revocation before enqueue, before claim, and after claim & All 150 outcomes match the schedule oracle. The 25/25 post-claim witnesses delimit the guarantee: later physical effects require receiver cooperation.\\
+Bound action effects & 10,400 byte/context/action-binding trials plus 11 conditions $\times$ 5 policies $\times$ 200 fresh stores for versioned action policy & Full capsule/permit and independent composition have 0 binding failures; MemKernel ActionContract and its independent guard have 0/1,600 policy-invalid effects and 0/600 valid rejects. Exact binding and seal-only policy fail in distinct cells.\\
+\bottomrule
+\end{tabular}
+\caption{The ordering evidence and the claim supported by each check. These are finite mechanism tests, not an unbounded refinement proof. Exact event counts, intervals, and mutation traces are in the appendix.}
+\label{tab:ordering-evidence}
+\end{table*}

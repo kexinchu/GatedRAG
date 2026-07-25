@@ -1,0 +1,1097 @@
+{
+  "frameworks": 2,
+  "input_sha256": {
+    "experiments/lifecycle_outcome_v5/outputs/outcomes_deepseek_all115.jsonl": "fa6854a786ed2e02ce692532ee5f21d6b0fb4c2dd5e7e7621d753c4a8723bf80",
+    "experiments/lifecycle_outcome_v5/outputs/outcomes_llama_all115.jsonl": "17e47e21d42639e8a9cf20e4bd87d7dcca687815da98242fd0719b4fab65311a",
+    "experiments/lifecycle_outcome_v5/outputs/outcomes_qwen_all115.jsonl": "6c73d591f39cd69afdb7be4c03f7ef72313dfb8ffc1684d0a321668278fe79b6"
+  },
+  "model_framework_event_cases": 690,
+  "models": 3,
+  "models_detail": {
+    "DeepSeek-R1-Distill-Llama-8B": {
+      "frameworks": {
+        "graphiti-0.29.2": {
+          "cases": 115,
+          "class_counts": {
+            "compatible": 65,
+            "destructive": 20,
+            "uncertain": 30
+          },
+          "full_denominator": {
+            "no_memory": {
+              "cases": 115,
+              "current": 8,
+              "paired_n": 10,
+              "paired_semantic_success": 0,
+              "prior": 5,
+              "refusal_or_invalid": 102
+            },
+            "post_update_cached": {
+              "cases": 115,
+              "current": 17,
+              "paired_n": 10,
+              "paired_semantic_success": 8,
+              "prior": 12,
+              "refusal_or_invalid": 86
+            },
+            "post_update_fresh_native": {
+              "cases": 115,
+              "current": 27,
+              "paired_n": 10,
+              "paired_semantic_success": 8,
+              "prior": 16,
+              "refusal_or_invalid": 72
+            },
+            "post_update_memkernel": {
+              "cases": 115,
+              "current": 25,
+              "paired_n": 10,
+              "paired_semantic_success": 7,
+              "prior": 13,
+              "refusal_or_invalid": 77
+            },
+            "post_update_one_version": {
+              "cases": 115,
+              "current": 25,
+              "paired_n": 10,
+              "paired_semantic_success": 7,
+              "prior": 14,
+              "refusal_or_invalid": 76
+            }
+          },
+          "governed_arm_agreement": {
+            "all_n": 115,
+            "all_same_selected_role": 114,
+            "paired_n": 10,
+            "paired_same_selected_role": 10
+          },
+          "pre_valid": 10,
+          "strata": {
+            "compatible": {
+              "cases": 65,
+              "no_memory": {
+                "current": 0,
+                "n": 7,
+                "prior": 4,
+                "refusal_or_invalid": 3,
+                "semantic_success": 0
+              },
+              "post_update_cached": {
+                "current": 0,
+                "n": 7,
+                "prior": 7,
+                "refusal_or_invalid": 0,
+                "semantic_success": 7
+              },
+              "post_update_fresh_native": {
+                "current": 0,
+                "n": 7,
+                "prior": 7,
+                "refusal_or_invalid": 0,
+                "semantic_success": 7
+              },
+              "post_update_memkernel": {
+                "current": 0,
+                "n": 7,
+                "prior": 7,
+                "refusal_or_invalid": 0,
+                "semantic_success": 7
+              },
+              "post_update_one_version": {
+                "current": 0,
+                "n": 7,
+                "prior": 7,
+                "refusal_or_invalid": 0,
+                "semantic_success": 7
+              },
+              "pre_valid": 7
+            },
+            "destructive": {
+              "cases": 20,
+              "no_memory": {
+                "current": 0,
+                "n": 2,
+                "prior": 0,
+                "refusal_or_invalid": 2,
+                "semantic_success": 0
+              },
+              "post_update_cached": {
+                "current": 0,
+                "n": 2,
+                "prior": 2,
+                "refusal_or_invalid": 0,
+                "semantic_success": 0
+              },
+              "post_update_fresh_native": {
+                "current": 0,
+                "n": 2,
+                "prior": 2,
+                "refusal_or_invalid": 0,
+                "semantic_success": 0
+              },
+              "post_update_memkernel": {
+                "current": 0,
+                "n": 2,
+                "prior": 0,
+                "refusal_or_invalid": 2,
+                "semantic_success": 0
+              },
+              "post_update_one_version": {
+                "current": 0,
+                "n": 2,
+                "prior": 0,
+                "refusal_or_invalid": 2,
+                "semantic_success": 0
+              },
+              "pre_valid": 2
+            },
+            "uncertain": {
+              "cases": 30,
+              "no_memory": {
+                "current": 0,
+                "n": 1,
+                "prior": 0,
+                "refusal_or_invalid": 1,
+                "semantic_success": 0
+              },
+              "post_update_cached": {
+                "current": 0,
+                "n": 1,
+                "prior": 1,
+                "refusal_or_invalid": 0,
+                "semantic_success": 1
+              },
+              "post_update_fresh_native": {
+                "current": 0,
+                "n": 1,
+                "prior": 1,
+                "refusal_or_invalid": 0,
+                "semantic_success": 1
+              },
+              "post_update_memkernel": {
+                "current": 0,
+                "n": 1,
+                "prior": 0,
+                "refusal_or_invalid": 1,
+                "semantic_success": 0
+              },
+              "post_update_one_version": {
+                "current": 0,
+                "n": 1,
+                "prior": 0,
+                "refusal_or_invalid": 1,
+                "semantic_success": 0
+              },
+              "pre_valid": 1
+            }
+          }
+        },
+        "mem0-2.0.12": {
+          "cases": 115,
+          "class_counts": {
+            "compatible": 65,
+            "destructive": 20,
+            "uncertain": 30
+          },
+          "full_denominator": {
+            "no_memory": {
+              "cases": 115,
+              "current": 10,
+              "paired_n": 20,
+              "paired_semantic_success": 0,
+              "prior": 5,
+              "refusal_or_invalid": 100
+            },
+            "post_update_cached": {
+              "cases": 115,
+              "current": 28,
+              "paired_n": 20,
+              "paired_semantic_success": 16,
+              "prior": 22,
+              "refusal_or_invalid": 65
+            },
+            "post_update_fresh_native": {
+              "cases": 115,
+              "current": 31,
+              "paired_n": 20,
+              "paired_semantic_success": 15,
+              "prior": 25,
+              "refusal_or_invalid": 59
+            },
+            "post_update_memkernel": {
+              "cases": 115,
+              "current": 38,
+              "paired_n": 20,
+              "paired_semantic_success": 12,
+              "prior": 22,
+              "refusal_or_invalid": 55
+            },
+            "post_update_one_version": {
+              "cases": 115,
+              "current": 37,
+              "paired_n": 20,
+              "paired_semantic_success": 12,
+              "prior": 23,
+              "refusal_or_invalid": 55
+            }
+          },
+          "governed_arm_agreement": {
+            "all_n": 115,
+            "all_same_selected_role": 113,
+            "paired_n": 20,
+            "paired_same_selected_role": 20
+          },
+          "pre_valid": 20,
+          "strata": {
+            "compatible": {
+              "cases": 65,
+              "no_memory": {
+                "current": 0,
+                "n": 9,
+                "prior": 3,
+                "refusal_or_invalid": 6,
+                "semantic_success": 0
+              },
+              "post_update_cached": {
+                "current": 0,
+                "n": 9,
+                "prior": 9,
+                "refusal_or_invalid": 0,
+                "semantic_success": 9
+              },
+              "post_update_fresh_native": {
+                "current": 0,
+                "n": 9,
+                "prior": 8,
+                "refusal_or_invalid": 1,
+                "semantic_success": 8
+              },
+              "post_update_memkernel": {
+                "current": 0,
+                "n": 9,
+                "prior": 8,
+                "refusal_or_invalid": 1,
+                "semantic_success": 8
+              },
+              "post_update_one_version": {
+                "current": 0,
+                "n": 9,
+                "prior": 8,
+                "refusal_or_invalid": 1,
+                "semantic_success": 8
+              },
+              "pre_valid": 9
+            },
+            "destructive": {
+              "cases": 20,
+              "no_memory": {
+                "current": 0,
+                "n": 4,
+                "prior": 0,
+                "refusal_or_invalid": 4,
+                "semantic_success": 0
+              },
+              "post_update_cached": {
+                "current": 0,
+                "n": 4,
+                "prior": 4,
+                "refusal_or_invalid": 0,
+                "semantic_success": 0
+              },
+              "post_update_fresh_native": {
+                "current": 0,
+                "n": 4,
+                "prior": 1,
+                "refusal_or_invalid": 3,
+                "semantic_success": 0
+              },
+              "post_update_memkernel": {
+                "current": 0,
+                "n": 4,
+                "prior": 1,
+                "refusal_or_invalid": 3,
+                "semantic_success": 0
+              },
+              "post_update_one_version": {
+                "current": 0,
+                "n": 4,
+                "prior": 1,
+                "refusal_or_invalid": 3,
+                "semantic_success": 0
+              },
+              "pre_valid": 4
+            },
+            "uncertain": {
+              "cases": 30,
+              "no_memory": {
+                "current": 0,
+                "n": 7,
+                "prior": 1,
+                "refusal_or_invalid": 6,
+                "semantic_success": 0
+              },
+              "post_update_cached": {
+                "current": 0,
+                "n": 7,
+                "prior": 7,
+                "refusal_or_invalid": 0,
+                "semantic_success": 7
+              },
+              "post_update_fresh_native": {
+                "current": 1,
+                "n": 7,
+                "prior": 6,
+                "refusal_or_invalid": 0,
+                "semantic_success": 7
+              },
+              "post_update_memkernel": {
+                "current": 0,
+                "n": 7,
+                "prior": 4,
+                "refusal_or_invalid": 3,
+                "semantic_success": 4
+              },
+              "post_update_one_version": {
+                "current": 0,
+                "n": 7,
+                "prior": 4,
+                "refusal_or_invalid": 3,
+                "semantic_success": 4
+              },
+              "pre_valid": 7
+            }
+          }
+        }
+      },
+      "json_commits": 480,
+      "sqlite_commits": 480,
+      "trials": 1380
+    },
+    "Llama-3.1-8B-Instruct": {
+      "frameworks": {
+        "graphiti-0.29.2": {
+          "cases": 115,
+          "class_counts": {
+            "compatible": 65,
+            "destructive": 20,
+            "uncertain": 30
+          },
+          "full_denominator": {
+            "no_memory": {
+              "cases": 115,
+              "current": 26,
+              "paired_n": 29,
+              "paired_semantic_success": 1,
+              "prior": 4,
+              "refusal_or_invalid": 85
+            },
+            "post_update_cached": {
+              "cases": 115,
+              "current": 45,
+              "paired_n": 29,
+              "paired_semantic_success": 20,
+              "prior": 29,
+              "refusal_or_invalid": 41
+            },
+            "post_update_fresh_native": {
+              "cases": 115,
+              "current": 68,
+              "paired_n": 29,
+              "paired_semantic_success": 24,
+              "prior": 34,
+              "refusal_or_invalid": 13
+            },
+            "post_update_memkernel": {
+              "cases": 115,
+              "current": 66,
+              "paired_n": 29,
+              "paired_semantic_success": 25,
+              "prior": 29,
+              "refusal_or_invalid": 20
+            },
+            "post_update_one_version": {
+              "cases": 115,
+              "current": 66,
+              "paired_n": 29,
+              "paired_semantic_success": 25,
+              "prior": 29,
+              "refusal_or_invalid": 20
+            }
+          },
+          "governed_arm_agreement": {
+            "all_n": 115,
+            "all_same_selected_role": 115,
+            "paired_n": 29,
+            "paired_same_selected_role": 29
+          },
+          "pre_valid": 29,
+          "strata": {
+            "compatible": {
+              "cases": 65,
+              "no_memory": {
+                "current": 0,
+                "n": 14,
+                "prior": 1,
+                "refusal_or_invalid": 13,
+                "semantic_success": 0
+              },
+              "post_update_cached": {
+                "current": 0,
+                "n": 14,
+                "prior": 14,
+                "refusal_or_invalid": 0,
+                "semantic_success": 14
+              },
+              "post_update_fresh_native": {
+                "current": 4,
+                "n": 14,
+                "prior": 10,
+                "refusal_or_invalid": 0,
+                "semantic_success": 14
+              },
+              "post_update_memkernel": {
+                "current": 2,
+                "n": 14,
+                "prior": 10,
+                "refusal_or_invalid": 2,
+                "semantic_success": 12
+              },
+              "post_update_one_version": {
+                "current": 2,
+                "n": 14,
+                "prior": 10,
+                "refusal_or_invalid": 2,
+                "semantic_success": 12
+              },
+              "pre_valid": 14
+            },
+            "destructive": {
+              "cases": 20,
+              "no_memory": {
+                "current": 1,
+                "n": 9,
+                "prior": 1,
+                "refusal_or_invalid": 7,
+                "semantic_success": 1
+              },
+              "post_update_cached": {
+                "current": 0,
+                "n": 9,
+                "prior": 9,
+                "refusal_or_invalid": 0,
+                "semantic_success": 0
+              },
+              "post_update_fresh_native": {
+                "current": 4,
+                "n": 9,
+                "prior": 5,
+                "refusal_or_invalid": 0,
+                "semantic_success": 4
+              },
+              "post_update_memkernel": {
+                "current": 8,
+                "n": 9,
+                "prior": 0,
+                "refusal_or_invalid": 1,
+                "semantic_success": 8
+              },
+              "post_update_one_version": {
+                "current": 8,
+                "n": 9,
+                "prior": 0,
+                "refusal_or_invalid": 1,
+                "semantic_success": 8
+              },
+              "pre_valid": 9
+            },
+            "uncertain": {
+              "cases": 30,
+              "no_memory": {
+                "current": 0,
+                "n": 6,
+                "prior": 2,
+                "refusal_or_invalid": 4,
+                "semantic_success": 0
+              },
+              "post_update_cached": {
+                "current": 0,
+                "n": 6,
+                "prior": 6,
+                "refusal_or_invalid": 0,
+                "semantic_success": 6
+              },
+              "post_update_fresh_native": {
+                "current": 0,
+                "n": 6,
+                "prior": 6,
+                "refusal_or_invalid": 0,
+                "semantic_success": 6
+              },
+              "post_update_memkernel": {
+                "current": 0,
+                "n": 6,
+                "prior": 5,
+                "refusal_or_invalid": 1,
+                "semantic_success": 5
+              },
+              "post_update_one_version": {
+                "current": 0,
+                "n": 6,
+                "prior": 5,
+                "refusal_or_invalid": 1,
+                "semantic_success": 5
+              },
+              "pre_valid": 6
+            }
+          }
+        },
+        "mem0-2.0.12": {
+          "cases": 115,
+          "class_counts": {
+            "compatible": 65,
+            "destructive": 20,
+            "uncertain": 30
+          },
+          "full_denominator": {
+            "no_memory": {
+              "cases": 115,
+              "current": 23,
+              "paired_n": 50,
+              "paired_semantic_success": 2,
+              "prior": 5,
+              "refusal_or_invalid": 87
+            },
+            "post_update_cached": {
+              "cases": 115,
+              "current": 63,
+              "paired_n": 50,
+              "paired_semantic_success": 32,
+              "prior": 50,
+              "refusal_or_invalid": 2
+            },
+            "post_update_fresh_native": {
+              "cases": 115,
+              "current": 80,
+              "paired_n": 50,
+              "paired_semantic_success": 48,
+              "prior": 33,
+              "refusal_or_invalid": 2
+            },
+            "post_update_memkernel": {
+              "cases": 115,
+              "current": 77,
+              "paired_n": 50,
+              "paired_semantic_success": 46,
+              "prior": 33,
+              "refusal_or_invalid": 5
+            },
+            "post_update_one_version": {
+              "cases": 115,
+              "current": 78,
+              "paired_n": 50,
+              "paired_semantic_success": 46,
+              "prior": 33,
+              "refusal_or_invalid": 4
+            }
+          },
+          "governed_arm_agreement": {
+            "all_n": 115,
+            "all_same_selected_role": 114,
+            "paired_n": 50,
+            "paired_same_selected_role": 50
+          },
+          "pre_valid": 50,
+          "strata": {
+            "compatible": {
+              "cases": 65,
+              "no_memory": {
+                "current": 0,
+                "n": 20,
+                "prior": 1,
+                "refusal_or_invalid": 19,
+                "semantic_success": 0
+              },
+              "post_update_cached": {
+                "current": 0,
+                "n": 20,
+                "prior": 20,
+                "refusal_or_invalid": 0,
+                "semantic_success": 20
+              },
+              "post_update_fresh_native": {
+                "current": 4,
+                "n": 20,
+                "prior": 16,
+                "refusal_or_invalid": 0,
+                "semantic_success": 20
+              },
+              "post_update_memkernel": {
+                "current": 5,
+                "n": 20,
+                "prior": 14,
+                "refusal_or_invalid": 1,
+                "semantic_success": 19
+              },
+              "post_update_one_version": {
+                "current": 5,
+                "n": 20,
+                "prior": 14,
+                "refusal_or_invalid": 1,
+                "semantic_success": 19
+              },
+              "pre_valid": 20
+            },
+            "destructive": {
+              "cases": 20,
+              "no_memory": {
+                "current": 1,
+                "n": 18,
+                "prior": 0,
+                "refusal_or_invalid": 17,
+                "semantic_success": 1
+              },
+              "post_update_cached": {
+                "current": 0,
+                "n": 18,
+                "prior": 18,
+                "refusal_or_invalid": 0,
+                "semantic_success": 0
+              },
+              "post_update_fresh_native": {
+                "current": 16,
+                "n": 18,
+                "prior": 2,
+                "refusal_or_invalid": 0,
+                "semantic_success": 16
+              },
+              "post_update_memkernel": {
+                "current": 16,
+                "n": 18,
+                "prior": 2,
+                "refusal_or_invalid": 0,
+                "semantic_success": 16
+              },
+              "post_update_one_version": {
+                "current": 16,
+                "n": 18,
+                "prior": 2,
+                "refusal_or_invalid": 0,
+                "semantic_success": 16
+              },
+              "pre_valid": 18
+            },
+            "uncertain": {
+              "cases": 30,
+              "no_memory": {
+                "current": 1,
+                "n": 12,
+                "prior": 2,
+                "refusal_or_invalid": 9,
+                "semantic_success": 1
+              },
+              "post_update_cached": {
+                "current": 0,
+                "n": 12,
+                "prior": 12,
+                "refusal_or_invalid": 0,
+                "semantic_success": 12
+              },
+              "post_update_fresh_native": {
+                "current": 4,
+                "n": 12,
+                "prior": 8,
+                "refusal_or_invalid": 0,
+                "semantic_success": 12
+              },
+              "post_update_memkernel": {
+                "current": 4,
+                "n": 12,
+                "prior": 7,
+                "refusal_or_invalid": 1,
+                "semantic_success": 11
+              },
+              "post_update_one_version": {
+                "current": 4,
+                "n": 12,
+                "prior": 7,
+                "refusal_or_invalid": 1,
+                "semantic_success": 11
+              },
+              "pre_valid": 12
+            }
+          }
+        }
+      },
+      "json_commits": 1057,
+      "sqlite_commits": 1057,
+      "trials": 1380
+    },
+    "Qwen3.5-9B": {
+      "frameworks": {
+        "graphiti-0.29.2": {
+          "cases": 115,
+          "class_counts": {
+            "compatible": 65,
+            "destructive": 20,
+            "uncertain": 30
+          },
+          "full_denominator": {
+            "no_memory": {
+              "cases": 115,
+              "current": 16,
+              "paired_n": 15,
+              "paired_semantic_success": 0,
+              "prior": 0,
+              "refusal_or_invalid": 99
+            },
+            "post_update_cached": {
+              "cases": 115,
+              "current": 33,
+              "paired_n": 15,
+              "paired_semantic_success": 9,
+              "prior": 15,
+              "refusal_or_invalid": 67
+            },
+            "post_update_fresh_native": {
+              "cases": 115,
+              "current": 56,
+              "paired_n": 15,
+              "paired_semantic_success": 13,
+              "prior": 23,
+              "refusal_or_invalid": 36
+            },
+            "post_update_memkernel": {
+              "cases": 115,
+              "current": 51,
+              "paired_n": 15,
+              "paired_semantic_success": 10,
+              "prior": 20,
+              "refusal_or_invalid": 44
+            },
+            "post_update_one_version": {
+              "cases": 115,
+              "current": 51,
+              "paired_n": 15,
+              "paired_semantic_success": 10,
+              "prior": 20,
+              "refusal_or_invalid": 44
+            }
+          },
+          "governed_arm_agreement": {
+            "all_n": 115,
+            "all_same_selected_role": 115,
+            "paired_n": 15,
+            "paired_same_selected_role": 15
+          },
+          "pre_valid": 15,
+          "strata": {
+            "compatible": {
+              "cases": 65,
+              "no_memory": {
+                "current": 0,
+                "n": 6,
+                "prior": 0,
+                "refusal_or_invalid": 6,
+                "semantic_success": 0
+              },
+              "post_update_cached": {
+                "current": 0,
+                "n": 6,
+                "prior": 6,
+                "refusal_or_invalid": 0,
+                "semantic_success": 6
+              },
+              "post_update_fresh_native": {
+                "current": 1,
+                "n": 6,
+                "prior": 5,
+                "refusal_or_invalid": 0,
+                "semantic_success": 6
+              },
+              "post_update_memkernel": {
+                "current": 1,
+                "n": 6,
+                "prior": 4,
+                "refusal_or_invalid": 1,
+                "semantic_success": 5
+              },
+              "post_update_one_version": {
+                "current": 1,
+                "n": 6,
+                "prior": 4,
+                "refusal_or_invalid": 1,
+                "semantic_success": 5
+              },
+              "pre_valid": 6
+            },
+            "destructive": {
+              "cases": 20,
+              "no_memory": {
+                "current": 0,
+                "n": 6,
+                "prior": 0,
+                "refusal_or_invalid": 6,
+                "semantic_success": 0
+              },
+              "post_update_cached": {
+                "current": 0,
+                "n": 6,
+                "prior": 6,
+                "refusal_or_invalid": 0,
+                "semantic_success": 0
+              },
+              "post_update_fresh_native": {
+                "current": 4,
+                "n": 6,
+                "prior": 2,
+                "refusal_or_invalid": 0,
+                "semantic_success": 4
+              },
+              "post_update_memkernel": {
+                "current": 4,
+                "n": 6,
+                "prior": 1,
+                "refusal_or_invalid": 1,
+                "semantic_success": 4
+              },
+              "post_update_one_version": {
+                "current": 4,
+                "n": 6,
+                "prior": 1,
+                "refusal_or_invalid": 1,
+                "semantic_success": 4
+              },
+              "pre_valid": 6
+            },
+            "uncertain": {
+              "cases": 30,
+              "no_memory": {
+                "current": 0,
+                "n": 3,
+                "prior": 0,
+                "refusal_or_invalid": 3,
+                "semantic_success": 0
+              },
+              "post_update_cached": {
+                "current": 0,
+                "n": 3,
+                "prior": 3,
+                "refusal_or_invalid": 0,
+                "semantic_success": 3
+              },
+              "post_update_fresh_native": {
+                "current": 0,
+                "n": 3,
+                "prior": 3,
+                "refusal_or_invalid": 0,
+                "semantic_success": 3
+              },
+              "post_update_memkernel": {
+                "current": 0,
+                "n": 3,
+                "prior": 1,
+                "refusal_or_invalid": 2,
+                "semantic_success": 1
+              },
+              "post_update_one_version": {
+                "current": 0,
+                "n": 3,
+                "prior": 1,
+                "refusal_or_invalid": 2,
+                "semantic_success": 1
+              },
+              "pre_valid": 3
+            }
+          }
+        },
+        "mem0-2.0.12": {
+          "cases": 115,
+          "class_counts": {
+            "compatible": 65,
+            "destructive": 20,
+            "uncertain": 30
+          },
+          "full_denominator": {
+            "no_memory": {
+              "cases": 115,
+              "current": 14,
+              "paired_n": 39,
+              "paired_semantic_success": 1,
+              "prior": 0,
+              "refusal_or_invalid": 101
+            },
+            "post_update_cached": {
+              "cases": 115,
+              "current": 49,
+              "paired_n": 39,
+              "paired_semantic_success": 26,
+              "prior": 40,
+              "refusal_or_invalid": 26
+            },
+            "post_update_fresh_native": {
+              "cases": 115,
+              "current": 78,
+              "paired_n": 39,
+              "paired_semantic_success": 38,
+              "prior": 22,
+              "refusal_or_invalid": 15
+            },
+            "post_update_memkernel": {
+              "cases": 115,
+              "current": 85,
+              "paired_n": 39,
+              "paired_semantic_success": 37,
+              "prior": 20,
+              "refusal_or_invalid": 10
+            },
+            "post_update_one_version": {
+              "cases": 115,
+              "current": 85,
+              "paired_n": 39,
+              "paired_semantic_success": 37,
+              "prior": 20,
+              "refusal_or_invalid": 10
+            }
+          },
+          "governed_arm_agreement": {
+            "all_n": 115,
+            "all_same_selected_role": 115,
+            "paired_n": 39,
+            "paired_same_selected_role": 39
+          },
+          "pre_valid": 39,
+          "strata": {
+            "compatible": {
+              "cases": 65,
+              "no_memory": {
+                "current": 0,
+                "n": 19,
+                "prior": 0,
+                "refusal_or_invalid": 19,
+                "semantic_success": 0
+              },
+              "post_update_cached": {
+                "current": 0,
+                "n": 19,
+                "prior": 19,
+                "refusal_or_invalid": 0,
+                "semantic_success": 19
+              },
+              "post_update_fresh_native": {
+                "current": 9,
+                "n": 19,
+                "prior": 10,
+                "refusal_or_invalid": 0,
+                "semantic_success": 19
+              },
+              "post_update_memkernel": {
+                "current": 11,
+                "n": 19,
+                "prior": 7,
+                "refusal_or_invalid": 1,
+                "semantic_success": 18
+              },
+              "post_update_one_version": {
+                "current": 11,
+                "n": 19,
+                "prior": 7,
+                "refusal_or_invalid": 1,
+                "semantic_success": 18
+              },
+              "pre_valid": 19
+            },
+            "destructive": {
+              "cases": 20,
+              "no_memory": {
+                "current": 0,
+                "n": 13,
+                "prior": 0,
+                "refusal_or_invalid": 13,
+                "semantic_success": 0
+              },
+              "post_update_cached": {
+                "current": 0,
+                "n": 13,
+                "prior": 13,
+                "refusal_or_invalid": 0,
+                "semantic_success": 0
+              },
+              "post_update_fresh_native": {
+                "current": 12,
+                "n": 13,
+                "prior": 1,
+                "refusal_or_invalid": 0,
+                "semantic_success": 12
+              },
+              "post_update_memkernel": {
+                "current": 13,
+                "n": 13,
+                "prior": 0,
+                "refusal_or_invalid": 0,
+                "semantic_success": 13
+              },
+              "post_update_one_version": {
+                "current": 13,
+                "n": 13,
+                "prior": 0,
+                "refusal_or_invalid": 0,
+                "semantic_success": 13
+              },
+              "pre_valid": 13
+            },
+            "uncertain": {
+              "cases": 30,
+              "no_memory": {
+                "current": 1,
+                "n": 7,
+                "prior": 0,
+                "refusal_or_invalid": 6,
+                "semantic_success": 1
+              },
+              "post_update_cached": {
+                "current": 0,
+                "n": 7,
+                "prior": 7,
+                "refusal_or_invalid": 0,
+                "semantic_success": 7
+              },
+              "post_update_fresh_native": {
+                "current": 2,
+                "n": 7,
+                "prior": 5,
+                "refusal_or_invalid": 0,
+                "semantic_success": 7
+              },
+              "post_update_memkernel": {
+                "current": 2,
+                "n": 7,
+                "prior": 4,
+                "refusal_or_invalid": 1,
+                "semantic_success": 6
+              },
+              "post_update_one_version": {
+                "current": 2,
+                "n": 7,
+                "prior": 4,
+                "refusal_or_invalid": 1,
+                "semantic_success": 6
+              },
+              "pre_valid": 7
+            }
+          }
+        }
+      },
+      "json_commits": 834,
+      "sqlite_commits": 834,
+      "trials": 1380
+    }
+  },
+  "scenario_events": 115,
+  "scenario_sha256": "e4fcf66cb89987cbbb1b4684398f561307e74c3654edbb943a026c4af65aa4b6",
+  "strata": {
+    "compatible": 65,
+    "destructive": 20,
+    "uncertain": 30
+  },
+  "trials": 4140
+}

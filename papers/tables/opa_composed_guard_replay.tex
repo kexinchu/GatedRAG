@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Decision/enforcement path & Stale allowed & Fault allowed & Fresh allowed & Agreement & Effect rows \\
+\midrule
+OPA 1.17.0 Rego & 0/2426 & 0/17172 & 1908/1908 & 21506/21506 & Replay only\\
+SQLite PEP + dispatch revalidation & 0/2426 & 0/17172 & 1908/1908 & OPA matched & 1908 fresh; 0 other\\
+Cached pre-fault decision (negative) & --- & 17172/17172 & --- & Not revalidated & 17172 faulted\\
+\bottomrule
+\end{tabular*}
+\caption{General-PDP differential and persistent-PEP replay. OPA receives 4,334 database-verified stale/fresh PIP snapshots plus nine single-field faults for each of 1,908 fresh cases: noncurrent/nonoperational memory, revoked evidence, expired lease, receiver mismatch, revoked/updated contract, omitted support, and invalid action schema. Rego independently encodes the main-paper authorization conjunction and matches the reference on all 21,506 decisions. A separate SQLite PEP persists every decision and effect; dispatch-time revalidation permits all 1,908 fresh effects and no stale/fault effect. Caching the pre-fault allow decision is a deliberate TOCTOU negative control. Faults are controlled factorial mutations and the PEP database is separate from the source lifecycle database, so this is not a production atomicity claim.}
+\label{tab:opa-composed-guard}
+\end{table*}

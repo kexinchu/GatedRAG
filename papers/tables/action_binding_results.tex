@@ -1,0 +1,35 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Dispatch policy &
+\shortstack{Invalid effects\\{/ 1600} $\downarrow$} &
+\shortstack{False rejects\\{/ 600} $\downarrow$} &
+\shortstack{Valid over-execution\\trials $\downarrow$} &
+\shortstack{Replay extra\\effects $\downarrow$} &
+\shortstack{Trials}\\
+\midrule
+Exact context/action binding only & 1600 & 0 & 0 & 0/200 & 2200\\
+Policy checked only at seal & 400 & 0 & 0 & 0/200 & 2200\\
+Independent composed policy guard & 0 & 0 & 0 & 0/200 & 2200\\
+MemKernel + ActionContract & 0 & 0 & 0 & 0/200 & 2200\\
+Direct SQLite bypass & 1600 & 0 & 200 & 200/200 & 2200\\
+\bottomrule
+\end{tabular}
+\caption{Committed-effect ActionContract test. Each of 11 conditions uses 200
+fresh SQLite stores for every policy (11,000 trials). The eight invalid
+conditions submit a prior argument, forbidden tool, missing/extra/wrong-typed
+argument, policy update or revocation between seal and dispatch, or a
+multi-support conflict. Three valid conditions test single support,
+multi-support, and single-use queue replay. Exact binding prevents mutation but
+does not decide which exact action policy permits; seal-only policy misses the
+400 TOCTOU trials. The independently implemented composed guard matches
+MemKernel trace-by-trace on all 2,200 matched condition/trial pairs. Direct
+bypass never rejects the valid queue case; it executes it
+twice, so over-execution and replay are reported separately. The 11 conditions,
+not their 200 deterministic fresh-store repetitions, are the semantic test
+matrix.}
+\label{tab:action-binding}
+\end{table*}

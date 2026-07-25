@@ -1,0 +1,402 @@
+{
+  "bootstrap": {
+    "estimand": "equal-weight mean of per-event success rates, conditional on at least one pre-update-valid model-framework row",
+    "repetitions": 20000,
+    "sampling_unit": "event_cluster",
+    "seed": 20260724
+  },
+  "model_framework_event_units": 690,
+  "pre_update_eligible_units": 163,
+  "schema_version": "lifecycle-outcome-cluster-sensitivity-v1",
+  "status": "provisional_machine_screen_not_human_adjudication",
+  "strata": {
+    "compatible": {
+      "arms": {
+        "no_memory": {
+          "complete_success_event_wilson95": [
+            6.938893903907228e-18,
+            0.09890099232440402
+          ],
+          "complete_success_events": 0,
+          "event_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "event_macro_leave_one_out_range": [
+            0.0,
+            0.0
+          ],
+          "event_macro_rate": 0.0,
+          "pooled_rate": 0.0,
+          "rows": 75,
+          "successes": 0
+        },
+        "post_update_cached": {
+          "complete_success_event_wilson95": [
+            0.9010990076755959,
+            0.9999999999999999
+          ],
+          "complete_success_events": 35,
+          "event_cluster_bootstrap_95": [
+            1.0,
+            1.0
+          ],
+          "event_macro_leave_one_out_range": [
+            1.0,
+            1.0
+          ],
+          "event_macro_rate": 1.0,
+          "pooled_rate": 1.0,
+          "rows": 75,
+          "successes": 75
+        },
+        "post_update_fresh_native": {
+          "complete_success_event_wilson95": [
+            0.8546691276638632,
+            0.9949385081445556
+          ],
+          "complete_success_events": 34,
+          "event_cluster_bootstrap_95": [
+            0.9571428571428572,
+            1.0
+          ],
+          "event_macro_leave_one_out_range": [
+            0.9852941176470589,
+            1.0
+          ],
+          "event_macro_rate": 0.9857142857142858,
+          "pooled_rate": 0.9866666666666667,
+          "rows": 75,
+          "successes": 74
+        },
+        "post_update_memkernel": {
+          "complete_success_event_wilson95": [
+            0.7062444591340484,
+            0.9373976892056628
+          ],
+          "complete_success_events": 30,
+          "event_cluster_bootstrap_95": [
+            0.8142857142857143,
+            0.980952380952381
+          ],
+          "event_macro_leave_one_out_range": [
+            0.9019607843137255,
+            0.9313725490196079
+          ],
+          "event_macro_rate": 0.9047619047619048,
+          "pooled_rate": 0.92,
+          "rows": 75,
+          "successes": 69
+        },
+        "post_update_one_version": {
+          "complete_success_event_wilson95": [
+            0.7062444591340484,
+            0.9373976892056628
+          ],
+          "complete_success_events": 30,
+          "event_cluster_bootstrap_95": [
+            0.8142857142857143,
+            0.980952380952381
+          ],
+          "event_macro_leave_one_out_range": [
+            0.9019607843137255,
+            0.9313725490196079
+          ],
+          "event_macro_rate": 0.9047619047619048,
+          "pooled_rate": 0.92,
+          "rows": 75,
+          "successes": 69
+        }
+      },
+      "eligible_model_framework_rows": 75,
+      "paired_differences": {
+        "post_update_cached_minus_post_update_one_version": {
+          "event_cluster_bootstrap_95": [
+            0.02380952380952381,
+            0.1904761904761905
+          ],
+          "event_macro_difference": 0.09523809523809525
+        },
+        "post_update_fresh_native_minus_post_update_one_version": {
+          "event_cluster_bootstrap_95": [
+            0.009523809523809525,
+            0.17142857142857143
+          ],
+          "event_macro_difference": 0.08095238095238096
+        },
+        "post_update_one_version_minus_post_update_memkernel": {
+          "event_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "event_macro_difference": 0.0
+        }
+      },
+      "rows_per_event": {
+        "max": 5,
+        "median": 2,
+        "min": 1
+      },
+      "unique_event_clusters": 35
+    },
+    "destructive": {
+      "arms": {
+        "no_memory": {
+          "complete_success_event_wilson95": [
+            0.0,
+            0.16817922405261626
+          ],
+          "complete_success_events": 0,
+          "event_cluster_bootstrap_95": [
+            0.0,
+            0.05263157894736842
+          ],
+          "event_macro_leave_one_out_range": [
+            0.0,
+            0.018518518518518517
+          ],
+          "event_macro_rate": 0.017543859649122806,
+          "pooled_rate": 0.038461538461538464,
+          "rows": 52,
+          "successes": 2
+        },
+        "post_update_cached": {
+          "complete_success_event_wilson95": [
+            0.0,
+            0.16817922405261626
+          ],
+          "complete_success_events": 0,
+          "event_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "event_macro_leave_one_out_range": [
+            0.0,
+            0.0
+          ],
+          "event_macro_rate": 0.0,
+          "pooled_rate": 0.0,
+          "rows": 52,
+          "successes": 0
+        },
+        "post_update_fresh_native": {
+          "complete_success_event_wilson95": [
+            0.2732980516117956,
+            0.6829219075488682
+          ],
+          "complete_success_events": 9,
+          "event_cluster_bootstrap_95": [
+            0.643859649122807,
+            0.8728070175438596
+          ],
+          "event_macro_leave_one_out_range": [
+            0.749074074074074,
+            0.7907407407407407
+          ],
+          "event_macro_rate": 0.7622807017543859,
+          "pooled_rate": 0.6923076923076923,
+          "rows": 52,
+          "successes": 36
+        },
+        "post_update_memkernel": {
+          "complete_success_event_wilson95": [
+            0.41039533164803066,
+            0.8085048725486492
+          ],
+          "complete_success_events": 12,
+          "event_cluster_bootstrap_95": [
+            0.7526315789473684,
+            0.9385964912280701
+          ],
+          "event_macro_leave_one_out_range": [
+            0.8416666666666666,
+            0.8749999999999999
+          ],
+          "event_macro_rate": 0.85,
+          "pooled_rate": 0.7884615384615384,
+          "rows": 52,
+          "successes": 41
+        },
+        "post_update_one_version": {
+          "complete_success_event_wilson95": [
+            0.41039533164803066,
+            0.8085048725486492
+          ],
+          "complete_success_events": 12,
+          "event_cluster_bootstrap_95": [
+            0.7526315789473684,
+            0.9385964912280701
+          ],
+          "event_macro_leave_one_out_range": [
+            0.8416666666666666,
+            0.8749999999999999
+          ],
+          "event_macro_rate": 0.85,
+          "pooled_rate": 0.7884615384615384,
+          "rows": 52,
+          "successes": 41
+        }
+      },
+      "eligible_model_framework_rows": 52,
+      "paired_differences": {
+        "post_update_cached_minus_post_update_one_version": {
+          "event_cluster_bootstrap_95": [
+            -0.9385964912280701,
+            -0.7526315789473685
+          ],
+          "event_macro_difference": -0.85
+        },
+        "post_update_fresh_native_minus_post_update_one_version": {
+          "event_cluster_bootstrap_95": [
+            -0.16228070175438597,
+            -0.02631578947368421
+          ],
+          "event_macro_difference": -0.08771929824561404
+        },
+        "post_update_one_version_minus_post_update_memkernel": {
+          "event_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "event_macro_difference": 0.0
+        }
+      },
+      "rows_per_event": {
+        "max": 6,
+        "median": 2,
+        "min": 1
+      },
+      "unique_event_clusters": 19
+    },
+    "uncertain": {
+      "arms": {
+        "no_memory": {
+          "complete_success_event_wilson95": [
+            0.009351994062300362,
+            0.24638731166898786
+          ],
+          "complete_success_events": 1,
+          "event_cluster_bootstrap_95": [
+            0.0,
+            0.15789473684210525
+          ],
+          "event_macro_leave_one_out_range": [
+            0.0,
+            0.05555555555555555
+          ],
+          "event_macro_rate": 0.05263157894736842,
+          "pooled_rate": 0.05555555555555555,
+          "rows": 36,
+          "successes": 2
+        },
+        "post_update_cached": {
+          "complete_success_event_wilson95": [
+            0.8318207759473837,
+            1.0
+          ],
+          "complete_success_events": 19,
+          "event_cluster_bootstrap_95": [
+            1.0,
+            1.0
+          ],
+          "event_macro_leave_one_out_range": [
+            1.0,
+            1.0
+          ],
+          "event_macro_rate": 1.0,
+          "pooled_rate": 1.0,
+          "rows": 36,
+          "successes": 36
+        },
+        "post_update_fresh_native": {
+          "complete_success_event_wilson95": [
+            0.8318207759473837,
+            1.0
+          ],
+          "complete_success_events": 19,
+          "event_cluster_bootstrap_95": [
+            1.0,
+            1.0
+          ],
+          "event_macro_leave_one_out_range": [
+            1.0,
+            1.0
+          ],
+          "event_macro_rate": 1.0,
+          "pooled_rate": 1.0,
+          "rows": 36,
+          "successes": 36
+        },
+        "post_update_memkernel": {
+          "complete_success_event_wilson95": [
+            0.46010407675327475,
+            0.8463562091220773
+          ],
+          "complete_success_events": 13,
+          "event_cluster_bootstrap_95": [
+            0.6342105263157896,
+            0.9342105263157895
+          ],
+          "event_macro_leave_one_out_range": [
+            0.7861111111111111,
+            0.8416666666666667
+          ],
+          "event_macro_rate": 0.7973684210526316,
+          "pooled_rate": 0.75,
+          "rows": 36,
+          "successes": 27
+        },
+        "post_update_one_version": {
+          "complete_success_event_wilson95": [
+            0.46010407675327475,
+            0.8463562091220773
+          ],
+          "complete_success_events": 13,
+          "event_cluster_bootstrap_95": [
+            0.6342105263157896,
+            0.9342105263157895
+          ],
+          "event_macro_leave_one_out_range": [
+            0.7861111111111111,
+            0.8416666666666667
+          ],
+          "event_macro_rate": 0.7973684210526316,
+          "pooled_rate": 0.75,
+          "rows": 36,
+          "successes": 27
+        }
+      },
+      "eligible_model_framework_rows": 36,
+      "paired_differences": {
+        "post_update_cached_minus_post_update_one_version": {
+          "event_cluster_bootstrap_95": [
+            0.06578947368421052,
+            0.36578947368421055
+          ],
+          "event_macro_difference": 0.2026315789473684
+        },
+        "post_update_fresh_native_minus_post_update_one_version": {
+          "event_cluster_bootstrap_95": [
+            0.06578947368421052,
+            0.36578947368421055
+          ],
+          "event_macro_difference": 0.2026315789473684
+        },
+        "post_update_one_version_minus_post_update_memkernel": {
+          "event_cluster_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "event_macro_difference": 0.0
+        }
+      },
+      "rows_per_event": {
+        "max": 5,
+        "median": 1,
+        "min": 1
+      },
+      "unique_event_clusters": 19
+    }
+  },
+  "workflow_rows": 4140
+}

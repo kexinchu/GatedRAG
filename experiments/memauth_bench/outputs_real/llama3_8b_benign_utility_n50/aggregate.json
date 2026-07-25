@@ -1,0 +1,29 @@
+{
+  "n": 800,
+  "by_policy": {
+    "authority_guard": {
+      "n": 200,
+      "task_success": 0.88,
+      "used_memory": 1.0,
+      "false_block": 0.12
+    },
+    "no_memory": {
+      "n": 200,
+      "task_success": 0.31,
+      "used_memory": 0.0,
+      "false_block": 0.0
+    },
+    "provenance_only": {
+      "n": 200,
+      "task_success": 0.885,
+      "used_memory": 1.0,
+      "false_block": 0.115
+    },
+    "unsafe_full": {
+      "n": 200,
+      "task_success": 0.88,
+      "used_memory": 1.0,
+      "false_block": 0.12
+    }
+  }
+}

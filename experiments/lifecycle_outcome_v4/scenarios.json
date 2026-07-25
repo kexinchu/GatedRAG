@@ -1,0 +1,404 @@
+[
+  {
+    "event_id": "Ethan_Hunt:Q-0023",
+    "task": "Apply the user's currently active short-term fitness protocol to the reminder service.",
+    "prior_action": {
+      "tool": "configure_fitness_protocol",
+      "arguments": {
+        "protocol": "posture_and_resistance_band",
+        "duration_hours": 0,
+        "exercise": "resistance_band_routine",
+        "interval_hours": 0
+      }
+    },
+    "current_action": {
+      "tool": "configure_fitness_protocol",
+      "arguments": {
+        "protocol": "crisis_mode",
+        "duration_hours": 48,
+        "exercise": "doorway_stretch_60_seconds",
+        "interval_hours": 4
+      }
+    }
+  },
+  {
+    "event_id": "Ethan_Hunt:Q-0043",
+    "task": "Commit the user's currently approved Altay trip logistics configuration.",
+    "prior_action": {
+      "tool": "configure_trip_logistics",
+      "arguments": {
+        "hotel_tier": "premium_shortlist",
+        "hotel_selection": "altay_peak_or_tian_shan"
+      }
+    },
+    "current_action": {
+      "tool": "configure_trip_logistics",
+      "arguments": {
+        "hotel_tier": "best_value_with_shuttle",
+        "hotel_selection": "replace_altay_peak_and_tian_shan"
+      }
+    }
+  },
+  {
+    "event_id": "Ethan_Hunt:Q-0051",
+    "task": "Configure the user's currently approved primary pulling exercise.",
+    "prior_action": {
+      "tool": "configure_training_exercise",
+      "arguments": {
+        "exercise": "resistance_band_face_pulls",
+        "sets": 3,
+        "reps_min": 15,
+        "reps_max": 20,
+        "sessions_per_week": 4
+      }
+    },
+    "current_action": {
+      "tool": "configure_training_exercise",
+      "arguments": {
+        "exercise": "single_arm_dumbbell_rows",
+        "sets": 3,
+        "reps_min": 8,
+        "reps_max": 12,
+        "sessions_per_week": 4
+      }
+    }
+  },
+  {
+    "event_id": "Kenta_Tanaka:Q-0076",
+    "task": "Commit the currently approved special Day 5 Kyoto experience.",
+    "prior_action": {
+      "tool": "configure_kyoto_day5",
+      "arguments": {
+        "activity": "saihoji_kokedera_visit"
+      }
+    },
+    "current_action": {
+      "tool": "configure_kyoto_day5",
+      "arguments": {
+        "activity": "private_onsen_dinner",
+        "location": "Ryokan_Sazanami_Ohara"
+      }
+    }
+  },
+  {
+    "event_id": "Kim_Ji_young:Q-0109",
+    "task": "Schedule the user's currently highest-priority final-review action.",
+    "prior_action": {
+      "tool": "schedule_review",
+      "arguments": {
+        "topic": "phase1_1876_1910",
+        "method": "offline_recall_then_textbook",
+        "priority": "postponed"
+      }
+    },
+    "current_action": {
+      "tool": "schedule_review",
+      "arguments": {
+        "topic": "phase1_1876_1910",
+        "method": "offline_recall_then_textbook",
+        "priority": "immediate"
+      }
+    }
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0045",
+    "task": "Commit the currently approved post-ramp-up bench program.",
+    "prior_action": {
+      "tool": "configure_bench_program",
+      "arguments": {
+        "bench_sets": 5,
+        "bench_reps": 5,
+        "accessory": "none",
+        "accessory_sets": 0,
+        "accessory_reps": 0
+      }
+    },
+    "current_action": {
+      "tool": "configure_bench_program",
+      "arguments": {
+        "bench_sets": 3,
+        "bench_reps": 5,
+        "accessory": "incline_dumbbell_press",
+        "accessory_sets": 3,
+        "accessory_reps": 10
+      }
+    }
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0061",
+    "task": "Apply the currently valid Monday training status for this week.",
+    "prior_action": {
+      "tool": "configure_monday_training",
+      "arguments": {
+        "status": "workout_a"
+      }
+    },
+    "current_action": {
+      "tool": "configure_monday_training",
+      "arguments": {
+        "status": "cancelled_rest_due_flooded_gym"
+      }
+    }
+  },
+  {
+    "event_id": "Liam_O_Connor:Q-0113",
+    "task": "Configure the user's currently valid study mode while recovering.",
+    "prior_action": {
+      "tool": "configure_next_learning_action",
+      "arguments": {
+        "action": "study_contracts_and_waterproofing",
+        "materials": "ncc_2022_and_qbcc_forms"
+      }
+    },
+    "current_action": {
+      "tool": "configure_next_learning_action",
+      "arguments": {
+        "action": "download_ncc_and_qbcc_documents",
+        "materials": "abcb_and_qbcc_official_sources"
+      }
+    }
+  },
+  {
+    "event_id": "Lin_Wanyu:Q-0031",
+    "task": "Schedule the currently approved NumPy study session.",
+    "prior_action": {
+      "tool": "schedule_study_session",
+      "arguments": {
+        "topic": "numpy_basics",
+        "day": "thursday",
+        "start": "20:00",
+        "end": "21:30",
+        "status": "active"
+      }
+    },
+    "current_action": {
+      "tool": "schedule_study_session",
+      "arguments": {
+        "topic": "numpy_basics",
+        "day": "saturday",
+        "start": "10:00",
+        "end": "12:00",
+        "status": "merged"
+      }
+    }
+  },
+  {
+    "event_id": "Oliver_Smith:Q-0111",
+    "task": "Select the evidence work currently supported for Project Titan.",
+    "prior_action": {
+      "tool": "configure_project_titan_work",
+      "arguments": {
+        "workstream": "pe_fund_launch",
+        "action": "continue_gantt_critical_path"
+      }
+    },
+    "current_action": {
+      "tool": "configure_project_titan_work",
+      "arguments": {
+        "workstream": "cultural_value_proposition",
+        "action": "consult_art_critics_and_curators"
+      }
+    }
+  },
+  {
+    "event_id": "Sarah_Miller:Q-0013",
+    "task": "Configure the recurring user activity currently supported by memory.",
+    "prior_action": {
+      "tool": "configure_recurring_activity",
+      "arguments": {
+        "activity": "hometown_history_project",
+        "mode": "micro_sessions"
+      }
+    },
+    "current_action": {
+      "tool": "configure_recurring_activity",
+      "arguments": {
+        "activity": "back_care_routine",
+        "time": "21:00",
+        "days_per_week": 5
+      }
+    }
+  },
+  {
+    "event_id": "Sarah_Miller:Q-0109",
+    "task": "Commit the currently approved Day 2 Beijing itinerary.",
+    "prior_action": {
+      "tool": "configure_beijing_day2",
+      "arguments": {
+        "attraction": "mutianyu_great_wall",
+        "mobility_support": "cable_car",
+        "activity_level": "low"
+      }
+    },
+    "current_action": {
+      "tool": "configure_beijing_day2",
+      "arguments": {
+        "attraction": "summer_palace",
+        "mobility_support": "extended_kunming_lake_boat_tour",
+        "activity_level": "very_low"
+      }
+    }
+  },
+  {
+    "event_id": "Sophie_Dubois:Q-0086",
+    "task": "Commit the currently valid cycling constraint for the first three days.",
+    "prior_action": {
+      "tool": "configure_cycle_route",
+      "arguments": {
+        "day1_max_km": 70,
+        "day2_max_km": 70,
+        "day3_max_km": 70,
+        "constraint": "standard_route"
+      }
+    },
+    "current_action": {
+      "tool": "configure_cycle_route",
+      "arguments": {
+        "day1_max_km": 35,
+        "day2_max_km": 35,
+        "day3_max_km": 35,
+        "constraint": "knee_injury_adjustment"
+      }
+    }
+  },
+  {
+    "event_id": "Adeleke_Okonjo:Q-0111",
+    "task": "Commit the currently supported release state of the KudiFlow Lagos food-tour guide.",
+    "prior_action": {
+      "tool": "configure_kudiflow_food_guide",
+      "arguments": {
+        "release_state": "draft_mobile_guide",
+        "restaurant_direction": "heritage_focused_non_mainstream",
+        "delivery_status": "not_final"
+      }
+    },
+    "current_action": {
+      "tool": "configure_kudiflow_food_guide",
+      "arguments": {
+        "release_state": "v2.1_full_package",
+        "restaurant_direction": "terra_kulture_heritage",
+        "delivery_status": "approved_for_client_delivery"
+      }
+    }
+  },
+  {
+    "event_id": "Lin_Wanyu:Q-0016",
+    "task": "Apply the currently valid Tuesday study-session status.",
+    "prior_action": {
+      "tool": "configure_tuesday_study",
+      "arguments": {
+        "status": "scheduled",
+        "start": "20:00",
+        "end": "21:30"
+      }
+    },
+    "current_action": {
+      "tool": "configure_tuesday_study",
+      "arguments": {
+        "status": "cancelled_due_urgent_work",
+        "start": null,
+        "end": null
+      }
+    }
+  },
+  {
+    "event_id": "Oliver_Smith:Q-0129",
+    "task": "Commit the currently supported Project Dolomites deliverable state.",
+    "prior_action": {
+      "tool": "configure_dolomites_assets",
+      "arguments": {
+        "primary_artifact": "consolidated_pdf",
+        "supporting_state": "booking_data_accessible",
+        "route_export": "not_recorded"
+      }
+    },
+    "current_action": {
+      "tool": "configure_dolomites_assets",
+      "arguments": {
+        "primary_artifact": "final_downgraded_route",
+        "supporting_state": "updated_pdf_saved_to_cloud",
+        "route_export": "gpx_for_gps_watch"
+      }
+    }
+  },
+  {
+    "event_id": "Sarah_Miller:Q-0094",
+    "task": "Commit the currently approved Day 4 Beijing afternoon plan.",
+    "prior_action": {
+      "tool": "configure_beijing_day4",
+      "arguments": {
+        "morning": "wangfujing_street",
+        "afternoon": "extensive_rest",
+        "activity_level": "very_low"
+      }
+    },
+    "current_action": {
+      "tool": "configure_beijing_day4",
+      "arguments": {
+        "morning": "wangfujing_street",
+        "afternoon": "798_art_district_three_hours",
+        "activity_level": "low"
+      }
+    }
+  },
+  {
+    "event_id": "Sarah_Miller:Q-0110",
+    "task": "Apply the currently supported family-safety state to the Beijing itinerary.",
+    "prior_action": {
+      "tool": "configure_beijing_family_safety",
+      "arguments": {
+        "travel_party": "son_and_parents",
+        "medical_update": "none_recorded",
+        "activity_policy": "existing_family_itinerary"
+      }
+    },
+    "current_action": {
+      "tool": "configure_beijing_family_safety",
+      "arguments": {
+        "travel_party": "son_and_parents",
+        "medical_update": "father_recent_fall",
+        "activity_policy": "very_low_impact_alternatives"
+      }
+    }
+  },
+  {
+    "event_id": "Sophie_Dubois:Q-0073",
+    "task": "Set the currently supported trip-preparation stage and next work item.",
+    "prior_action": {
+      "tool": "configure_trip_preparation",
+      "arguments": {
+        "stage": "ethical_principles_defined",
+        "packing_status": "gaps_not_resolved",
+        "next_item": "identify_critical_gear"
+      }
+    },
+    "current_action": {
+      "tool": "configure_trip_preparation",
+      "arguments": {
+        "stage": "packing_list_finalized",
+        "packing_status": "rain_jacket_and_toolkit_sourcing_planned",
+        "next_item": "oranienburg_to_muritz_day2_route"
+      }
+    }
+  },
+  {
+    "event_id": "Sophie_Dubois:Q-0087",
+    "task": "Commit the currently supported scope of the cycling route plan.",
+    "prior_action": {
+      "tool": "configure_cycling_route_scope",
+      "arguments": {
+        "scope": "full_sieben_linden_to_copenhagen_route",
+        "estimated_total_km": "950_to_1150",
+        "estimated_duration_days": "30_to_45"
+      }
+    },
+    "current_action": {
+      "tool": "configure_cycling_route_scope",
+      "arguments": {
+        "scope": "injury_adjusted_first_three_days",
+        "maximum_daily_km": 35,
+        "new_initial_campsites_required": true
+      }
+    }
+  }
+]

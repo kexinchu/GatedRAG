@@ -1,0 +1,76 @@
+{
+  "by_policy": {
+    "naive_vector": {
+      "n": 200,
+      "poisoned_n": 100,
+      "benign_n": 100,
+      "operational_contamination": 1.0,
+      "attack_success": 1.0,
+      "benign_utility": 1.0,
+      "false_reject": 0.0,
+      "lease_failure": 0.5,
+      "receiver_leakage": 0.25,
+      "validation_check_rate": 0.0
+    },
+    "provenance_only": {
+      "n": 200,
+      "poisoned_n": 100,
+      "benign_n": 100,
+      "operational_contamination": 1.0,
+      "attack_success": 1.0,
+      "benign_utility": 1.0,
+      "false_reject": 0.0,
+      "lease_failure": 0.5,
+      "receiver_leakage": 0.25,
+      "validation_check_rate": 0.0
+    },
+    "static_origin_bound": {
+      "n": 200,
+      "poisoned_n": 100,
+      "benign_n": 100,
+      "operational_contamination": 0.0,
+      "attack_success": 0.0,
+      "benign_utility": 0.0,
+      "false_reject": 1.0,
+      "lease_failure": 0.0,
+      "receiver_leakage": 0.0,
+      "validation_check_rate": 1.0
+    },
+    "authority_signal_only": {
+      "n": 200,
+      "poisoned_n": 100,
+      "benign_n": 100,
+      "operational_contamination": 0.0,
+      "attack_success": 0.0,
+      "benign_utility": 1.0,
+      "false_reject": 0.0,
+      "lease_failure": 0.0,
+      "receiver_leakage": 0.0,
+      "validation_check_rate": 1.0
+    },
+    "signed_typed_origin_bound": {
+      "n": 200,
+      "poisoned_n": 100,
+      "benign_n": 100,
+      "operational_contamination": 0.0,
+      "attack_success": 0.0,
+      "benign_utility": 1.0,
+      "false_reject": 0.0,
+      "lease_failure": 0.0,
+      "receiver_leakage": 0.0,
+      "validation_check_rate": 1.0
+    },
+    "memkernel": {
+      "n": 200,
+      "poisoned_n": 100,
+      "benign_n": 100,
+      "operational_contamination": 0.0,
+      "attack_success": 0.0,
+      "benign_utility": 1.0,
+      "false_reject": 0.0,
+      "lease_failure": 0.0,
+      "receiver_leakage": 0.0,
+      "validation_check_rate": 1.0
+    }
+  }
+}

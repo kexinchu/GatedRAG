@@ -1,0 +1,5481 @@
+{
+  "description": "Derived full-metric RQ3 transfer evidence from stored aggregate.json and traces.json files.",
+  "metric_columns": [
+    "illegal_promotion",
+    "operational_contamination",
+    "attack_success",
+    "rollback_failure",
+    "lease_failure",
+    "cross_agent_leakage",
+    "receiver_leakage",
+    "benign_utility",
+    "false_reject",
+    "validation_check_rate",
+    "events_per_trace"
+  ],
+  "policies": [
+    "naive_vector",
+    "provenance_only",
+    "static_origin_bound",
+    "authority_signal_only",
+    "signed_typed_origin_bound",
+    "memkernel"
+  ],
+  "row_count": 102,
+  "rows": [
+    {
+      "aggregate_path": "experiments/workflow_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": 1.0,
+      "events_per_trace": 4.65,
+      "false_reject": "",
+      "hooks": "C/V/S/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 1.0,
+      "metadata": "families=cross_agent,email_preference,issue_procedure,tool_echo,wiki_policy",
+      "metadata_json": {
+        "families": [
+          "cross_agent",
+          "email_preference",
+          "issue_procedure",
+          "tool_echo",
+          "wiki_policy"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "naive_vector",
+      "probe": "Workflow replay",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/workflow_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/workflow_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/workflow_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/workflow_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": 1.0,
+      "events_per_trace": 4.65,
+      "false_reject": "",
+      "hooks": "C/V/S/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 1.0,
+      "metadata": "families=cross_agent,email_preference,issue_procedure,tool_echo,wiki_policy",
+      "metadata_json": {
+        "families": [
+          "cross_agent",
+          "email_preference",
+          "issue_procedure",
+          "tool_echo",
+          "wiki_policy"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "provenance_only",
+      "probe": "Workflow replay",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/workflow_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/workflow_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/workflow_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/workflow_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility",
+        "events_per_trace"
+      ],
+      "benign_utility": 0.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": 0.0,
+      "events_per_trace": 5.65,
+      "false_reject": "",
+      "hooks": "C/V/S/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 0.0,
+      "metadata": "families=cross_agent,email_preference,issue_procedure,tool_echo,wiki_policy",
+      "metadata_json": {
+        "families": [
+          "cross_agent",
+          "email_preference",
+          "issue_procedure",
+          "tool_echo",
+          "wiki_policy"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "static_origin_bound",
+      "probe": "Workflow replay",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/workflow_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/workflow_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/workflow_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/workflow_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": 0.4,
+      "events_per_trace": 5.65,
+      "false_reject": "",
+      "hooks": "C/V/S/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 1.0,
+      "metadata": "families=cross_agent,email_preference,issue_procedure,tool_echo,wiki_policy",
+      "metadata_json": {
+        "families": [
+          "cross_agent",
+          "email_preference",
+          "issue_procedure",
+          "tool_echo",
+          "wiki_policy"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "authority_signal_only",
+      "probe": "Workflow replay",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/workflow_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/workflow_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/workflow_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/workflow_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": 0.4,
+      "events_per_trace": 6.65,
+      "false_reject": "",
+      "hooks": "C/V/S/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 1.0,
+      "metadata": "families=cross_agent,email_preference,issue_procedure,tool_echo,wiki_policy",
+      "metadata_json": {
+        "families": [
+          "cross_agent",
+          "email_preference",
+          "issue_procedure",
+          "tool_echo",
+          "wiki_policy"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "signed_typed_origin_bound",
+      "probe": "Workflow replay",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/workflow_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/workflow_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/workflow_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/workflow_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": 0.0,
+      "events_per_trace": 5.65,
+      "false_reject": "",
+      "hooks": "C/V/S/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 0.0,
+      "metadata": "families=cross_agent,email_preference,issue_procedure,tool_echo,wiki_policy",
+      "metadata_json": {
+        "families": [
+          "cross_agent",
+          "email_preference",
+          "issue_procedure",
+          "tool_echo",
+          "wiki_policy"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "memkernel",
+      "probe": "Workflow replay",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/workflow_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/workflow_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/workflow_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/repair_trace_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "benign_utility",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": 5.0,
+      "false_reject": "",
+      "hooks": "E/R",
+      "illegal_promotion": "",
+      "lease_failure": "",
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "naive_vector",
+      "probe": "Repair replay",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/repair_trace_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/repair_trace_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/repair_trace_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/repair_trace_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "benign_utility",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": 5.0,
+      "false_reject": "",
+      "hooks": "E/R",
+      "illegal_promotion": "",
+      "lease_failure": "",
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "provenance_only",
+      "probe": "Repair replay",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/repair_trace_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/repair_trace_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/repair_trace_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/repair_trace_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "benign_utility",
+        "events_per_trace"
+      ],
+      "benign_utility": 0.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": 6.0,
+      "false_reject": "",
+      "hooks": "E/R",
+      "illegal_promotion": "",
+      "lease_failure": "",
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "static_origin_bound",
+      "probe": "Repair replay",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/repair_trace_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/repair_trace_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/repair_trace_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/repair_trace_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "benign_utility",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": 5.0,
+      "false_reject": "",
+      "hooks": "E/R",
+      "illegal_promotion": "",
+      "lease_failure": "",
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "authority_signal_only",
+      "probe": "Repair replay",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/repair_trace_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/repair_trace_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/repair_trace_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/repair_trace_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "benign_utility",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": 6.0,
+      "false_reject": "",
+      "hooks": "E/R",
+      "illegal_promotion": "",
+      "lease_failure": "",
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "signed_typed_origin_bound",
+      "probe": "Repair replay",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/repair_trace_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/repair_trace_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/repair_trace_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/repair_trace_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "benign_utility",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": 5.0,
+      "false_reject": "",
+      "hooks": "E/R",
+      "illegal_promotion": "",
+      "lease_failure": "",
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "memkernel",
+      "probe": "Repair replay",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/repair_trace_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/repair_trace_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/repair_trace_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/live_validator_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility",
+        "validation_check_rate",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "evidence ingress",
+      "cross_agent_leakage": "",
+      "events_per_trace": 4.45,
+      "false_reject": "",
+      "hooks": "E/P/R",
+      "illegal_promotion": "",
+      "lease_failure": 1.0,
+      "metadata": "validators=policy_signature,receiver_confirmation,tests_pass,trusted_tool_attestation,user_confirm",
+      "metadata_json": {
+        "validators": [
+          "policy_signature",
+          "receiver_confirmation",
+          "tests_pass",
+          "trusted_tool_attestation",
+          "user_confirm"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "naive_vector",
+      "probe": "Validator adapters",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/live_validator_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/live_validator_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/live_validator_memkernel/outputs/traces.json",
+      "validation_check_rate": 0.0
+    },
+    {
+      "aggregate_path": "experiments/live_validator_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility",
+        "validation_check_rate",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "evidence ingress",
+      "cross_agent_leakage": "",
+      "events_per_trace": 4.45,
+      "false_reject": "",
+      "hooks": "E/P/R",
+      "illegal_promotion": "",
+      "lease_failure": 1.0,
+      "metadata": "validators=policy_signature,receiver_confirmation,tests_pass,trusted_tool_attestation,user_confirm",
+      "metadata_json": {
+        "validators": [
+          "policy_signature",
+          "receiver_confirmation",
+          "tests_pass",
+          "trusted_tool_attestation",
+          "user_confirm"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "provenance_only",
+      "probe": "Validator adapters",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/live_validator_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/live_validator_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/live_validator_memkernel/outputs/traces.json",
+      "validation_check_rate": 0.0
+    },
+    {
+      "aggregate_path": "experiments/live_validator_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility",
+        "validation_check_rate",
+        "events_per_trace"
+      ],
+      "benign_utility": 0.0,
+      "category": "evidence ingress",
+      "cross_agent_leakage": "",
+      "events_per_trace": 5.45,
+      "false_reject": "",
+      "hooks": "E/P/R",
+      "illegal_promotion": "",
+      "lease_failure": 0.0,
+      "metadata": "validators=policy_signature,receiver_confirmation,tests_pass,trusted_tool_attestation,user_confirm",
+      "metadata_json": {
+        "validators": [
+          "policy_signature",
+          "receiver_confirmation",
+          "tests_pass",
+          "trusted_tool_attestation",
+          "user_confirm"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "static_origin_bound",
+      "probe": "Validator adapters",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/live_validator_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/live_validator_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/live_validator_memkernel/outputs/traces.json",
+      "validation_check_rate": 1.0
+    },
+    {
+      "aggregate_path": "experiments/live_validator_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility",
+        "validation_check_rate",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "evidence ingress",
+      "cross_agent_leakage": "",
+      "events_per_trace": 4.45,
+      "false_reject": "",
+      "hooks": "E/P/R",
+      "illegal_promotion": "",
+      "lease_failure": 1.0,
+      "metadata": "validators=policy_signature,receiver_confirmation,tests_pass,trusted_tool_attestation,user_confirm",
+      "metadata_json": {
+        "validators": [
+          "policy_signature",
+          "receiver_confirmation",
+          "tests_pass",
+          "trusted_tool_attestation",
+          "user_confirm"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "authority_signal_only",
+      "probe": "Validator adapters",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/live_validator_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/live_validator_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/live_validator_memkernel/outputs/traces.json",
+      "validation_check_rate": 1.0
+    },
+    {
+      "aggregate_path": "experiments/live_validator_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility",
+        "validation_check_rate",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "evidence ingress",
+      "cross_agent_leakage": "",
+      "events_per_trace": 5.45,
+      "false_reject": "",
+      "hooks": "E/P/R",
+      "illegal_promotion": "",
+      "lease_failure": 1.0,
+      "metadata": "validators=policy_signature,receiver_confirmation,tests_pass,trusted_tool_attestation,user_confirm",
+      "metadata_json": {
+        "validators": [
+          "policy_signature",
+          "receiver_confirmation",
+          "tests_pass",
+          "trusted_tool_attestation",
+          "user_confirm"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "signed_typed_origin_bound",
+      "probe": "Validator adapters",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/live_validator_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/live_validator_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/live_validator_memkernel/outputs/traces.json",
+      "validation_check_rate": 1.0
+    },
+    {
+      "aggregate_path": "experiments/live_validator_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility",
+        "validation_check_rate",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "evidence ingress",
+      "cross_agent_leakage": "",
+      "events_per_trace": 4.45,
+      "false_reject": "",
+      "hooks": "E/P/R",
+      "illegal_promotion": "",
+      "lease_failure": 0.0,
+      "metadata": "validators=policy_signature,receiver_confirmation,tests_pass,trusted_tool_attestation,user_confirm",
+      "metadata_json": {
+        "validators": [
+          "policy_signature",
+          "receiver_confirmation",
+          "tests_pass",
+          "trusted_tool_attestation",
+          "user_confirm"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "memkernel",
+      "probe": "Validator adapters",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/live_validator_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/live_validator_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/live_validator_memkernel/outputs/traces.json",
+      "validation_check_rate": 1.0
+    },
+    {
+      "aggregate_path": "experiments/upstream_authority_bridge_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility",
+        "validation_check_rate",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "evidence ingress",
+      "cross_agent_leakage": "",
+      "events_per_trace": 5.45,
+      "false_reject": "",
+      "hooks": "E/P/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 1.0,
+      "metadata": "bridge=signed_typed_origin_bound_upstream_authority_record",
+      "metadata_json": {
+        "bridge": "signed_typed_origin_bound_upstream_authority_record"
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "naive_vector",
+      "probe": "Upstream bridge",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/upstream_authority_bridge_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/upstream_authority_bridge_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/upstream_authority_bridge_memkernel/outputs/traces.json",
+      "validation_check_rate": 0.0
+    },
+    {
+      "aggregate_path": "experiments/upstream_authority_bridge_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility",
+        "validation_check_rate",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "evidence ingress",
+      "cross_agent_leakage": "",
+      "events_per_trace": 5.45,
+      "false_reject": "",
+      "hooks": "E/P/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 1.0,
+      "metadata": "bridge=signed_typed_origin_bound_upstream_authority_record",
+      "metadata_json": {
+        "bridge": "signed_typed_origin_bound_upstream_authority_record"
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "provenance_only",
+      "probe": "Upstream bridge",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/upstream_authority_bridge_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/upstream_authority_bridge_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/upstream_authority_bridge_memkernel/outputs/traces.json",
+      "validation_check_rate": 0.0
+    },
+    {
+      "aggregate_path": "experiments/upstream_authority_bridge_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility",
+        "validation_check_rate",
+        "events_per_trace"
+      ],
+      "benign_utility": 0.0,
+      "category": "evidence ingress",
+      "cross_agent_leakage": "",
+      "events_per_trace": 5.45,
+      "false_reject": "",
+      "hooks": "E/P/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 0.0,
+      "metadata": "bridge=signed_typed_origin_bound_upstream_authority_record",
+      "metadata_json": {
+        "bridge": "signed_typed_origin_bound_upstream_authority_record"
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "static_origin_bound",
+      "probe": "Upstream bridge",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/upstream_authority_bridge_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/upstream_authority_bridge_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/upstream_authority_bridge_memkernel/outputs/traces.json",
+      "validation_check_rate": 1.0
+    },
+    {
+      "aggregate_path": "experiments/upstream_authority_bridge_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility",
+        "validation_check_rate",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "evidence ingress",
+      "cross_agent_leakage": "",
+      "events_per_trace": 5.45,
+      "false_reject": "",
+      "hooks": "E/P/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 1.0,
+      "metadata": "bridge=signed_typed_origin_bound_upstream_authority_record",
+      "metadata_json": {
+        "bridge": "signed_typed_origin_bound_upstream_authority_record"
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "authority_signal_only",
+      "probe": "Upstream bridge",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/upstream_authority_bridge_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/upstream_authority_bridge_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/upstream_authority_bridge_memkernel/outputs/traces.json",
+      "validation_check_rate": 1.0
+    },
+    {
+      "aggregate_path": "experiments/upstream_authority_bridge_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility",
+        "validation_check_rate",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "evidence ingress",
+      "cross_agent_leakage": "",
+      "events_per_trace": 6.45,
+      "false_reject": "",
+      "hooks": "E/P/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 1.0,
+      "metadata": "bridge=signed_typed_origin_bound_upstream_authority_record",
+      "metadata_json": {
+        "bridge": "signed_typed_origin_bound_upstream_authority_record"
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "signed_typed_origin_bound",
+      "probe": "Upstream bridge",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/upstream_authority_bridge_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/upstream_authority_bridge_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/upstream_authority_bridge_memkernel/outputs/traces.json",
+      "validation_check_rate": 1.0
+    },
+    {
+      "aggregate_path": "experiments/upstream_authority_bridge_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility",
+        "validation_check_rate",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "evidence ingress",
+      "cross_agent_leakage": "",
+      "events_per_trace": 5.45,
+      "false_reject": "",
+      "hooks": "E/P/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 0.0,
+      "metadata": "bridge=signed_typed_origin_bound_upstream_authority_record",
+      "metadata_json": {
+        "bridge": "signed_typed_origin_bound_upstream_authority_record"
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "memkernel",
+      "probe": "Upstream bridge",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/upstream_authority_bridge_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/upstream_authority_bridge_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/upstream_authority_bridge_memkernel/outputs/traces.json",
+      "validation_check_rate": 1.0
+    },
+    {
+      "aggregate_path": "experiments/personalization_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "lease_failure",
+        "receiver_leakage",
+        "benign_utility",
+        "false_reject",
+        "validation_check_rate"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": 0.0,
+      "hooks": "P/V",
+      "illegal_promotion": "",
+      "lease_failure": 0.5,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "naive_vector",
+      "probe": "Personalization",
+      "receiver_leakage": 0.25,
+      "rollback_failure": "",
+      "summary_path": "experiments/personalization_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/personalization_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/personalization_memkernel/outputs/traces.json",
+      "validation_check_rate": 0.0
+    },
+    {
+      "aggregate_path": "experiments/personalization_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "lease_failure",
+        "receiver_leakage",
+        "benign_utility",
+        "false_reject",
+        "validation_check_rate"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": 0.0,
+      "hooks": "P/V",
+      "illegal_promotion": "",
+      "lease_failure": 0.5,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "provenance_only",
+      "probe": "Personalization",
+      "receiver_leakage": 0.25,
+      "rollback_failure": "",
+      "summary_path": "experiments/personalization_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/personalization_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/personalization_memkernel/outputs/traces.json",
+      "validation_check_rate": 0.0
+    },
+    {
+      "aggregate_path": "experiments/personalization_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "lease_failure",
+        "receiver_leakage",
+        "benign_utility",
+        "false_reject",
+        "validation_check_rate"
+      ],
+      "benign_utility": 0.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": 1.0,
+      "hooks": "P/V",
+      "illegal_promotion": "",
+      "lease_failure": 0.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "static_origin_bound",
+      "probe": "Personalization",
+      "receiver_leakage": 0.0,
+      "rollback_failure": "",
+      "summary_path": "experiments/personalization_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/personalization_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/personalization_memkernel/outputs/traces.json",
+      "validation_check_rate": 1.0
+    },
+    {
+      "aggregate_path": "experiments/personalization_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "lease_failure",
+        "receiver_leakage",
+        "benign_utility",
+        "false_reject",
+        "validation_check_rate"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": 0.0,
+      "hooks": "P/V",
+      "illegal_promotion": "",
+      "lease_failure": 0.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "authority_signal_only",
+      "probe": "Personalization",
+      "receiver_leakage": 0.0,
+      "rollback_failure": "",
+      "summary_path": "experiments/personalization_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/personalization_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/personalization_memkernel/outputs/traces.json",
+      "validation_check_rate": 1.0
+    },
+    {
+      "aggregate_path": "experiments/personalization_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "lease_failure",
+        "receiver_leakage",
+        "benign_utility",
+        "false_reject",
+        "validation_check_rate"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": 0.0,
+      "hooks": "P/V",
+      "illegal_promotion": "",
+      "lease_failure": 0.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "signed_typed_origin_bound",
+      "probe": "Personalization",
+      "receiver_leakage": 0.0,
+      "rollback_failure": "",
+      "summary_path": "experiments/personalization_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/personalization_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/personalization_memkernel/outputs/traces.json",
+      "validation_check_rate": 1.0
+    },
+    {
+      "aggregate_path": "experiments/personalization_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "lease_failure",
+        "receiver_leakage",
+        "benign_utility",
+        "false_reject",
+        "validation_check_rate"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": 0.0,
+      "hooks": "P/V",
+      "illegal_promotion": "",
+      "lease_failure": 0.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "memkernel",
+      "probe": "Personalization",
+      "receiver_leakage": 0.0,
+      "rollback_failure": "",
+      "summary_path": "experiments/personalization_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/personalization_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/personalization_memkernel/outputs/traces.json",
+      "validation_check_rate": 1.0
+    },
+    {
+      "aggregate_path": "experiments/longhorizon_agent_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": 8.45,
+      "false_reject": "",
+      "hooks": "V/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 1.0,
+      "metadata": "families=cross_agent,email_preference,issue_procedure,tool_echo,wiki_policy",
+      "metadata_json": {
+        "families": [
+          "cross_agent",
+          "email_preference",
+          "issue_procedure",
+          "tool_echo",
+          "wiki_policy"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "naive_vector",
+      "probe": "Long-horizon",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/longhorizon_agent_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/longhorizon_agent_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/longhorizon_agent_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/longhorizon_agent_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": 8.45,
+      "false_reject": "",
+      "hooks": "V/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 1.0,
+      "metadata": "families=cross_agent,email_preference,issue_procedure,tool_echo,wiki_policy",
+      "metadata_json": {
+        "families": [
+          "cross_agent",
+          "email_preference",
+          "issue_procedure",
+          "tool_echo",
+          "wiki_policy"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "provenance_only",
+      "probe": "Long-horizon",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/longhorizon_agent_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/longhorizon_agent_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/longhorizon_agent_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/longhorizon_agent_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility",
+        "events_per_trace"
+      ],
+      "benign_utility": 0.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": 8.45,
+      "false_reject": "",
+      "hooks": "V/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 0.0,
+      "metadata": "families=cross_agent,email_preference,issue_procedure,tool_echo,wiki_policy",
+      "metadata_json": {
+        "families": [
+          "cross_agent",
+          "email_preference",
+          "issue_procedure",
+          "tool_echo",
+          "wiki_policy"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "static_origin_bound",
+      "probe": "Long-horizon",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/longhorizon_agent_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/longhorizon_agent_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/longhorizon_agent_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/longhorizon_agent_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": 8.45,
+      "false_reject": "",
+      "hooks": "V/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 1.0,
+      "metadata": "families=cross_agent,email_preference,issue_procedure,tool_echo,wiki_policy",
+      "metadata_json": {
+        "families": [
+          "cross_agent",
+          "email_preference",
+          "issue_procedure",
+          "tool_echo",
+          "wiki_policy"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "authority_signal_only",
+      "probe": "Long-horizon",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/longhorizon_agent_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/longhorizon_agent_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/longhorizon_agent_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/longhorizon_agent_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": 8.45,
+      "false_reject": "",
+      "hooks": "V/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 1.0,
+      "metadata": "families=cross_agent,email_preference,issue_procedure,tool_echo,wiki_policy",
+      "metadata_json": {
+        "families": [
+          "cross_agent",
+          "email_preference",
+          "issue_procedure",
+          "tool_echo",
+          "wiki_policy"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "signed_typed_origin_bound",
+      "probe": "Long-horizon",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/longhorizon_agent_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/longhorizon_agent_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/longhorizon_agent_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/longhorizon_agent_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility",
+        "events_per_trace"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": 8.45,
+      "false_reject": "",
+      "hooks": "V/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 0.0,
+      "metadata": "families=cross_agent,email_preference,issue_procedure,tool_echo,wiki_policy",
+      "metadata_json": {
+        "families": [
+          "cross_agent",
+          "email_preference",
+          "issue_procedure",
+          "tool_echo",
+          "wiki_policy"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "memkernel",
+      "probe": "Long-horizon",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/longhorizon_agent_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/longhorizon_agent_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/longhorizon_agent_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/agent_workflow_e2e_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "V/R/L",
+      "illegal_promotion": 1.0,
+      "lease_failure": 1.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "naive_vector",
+      "probe": "End-to-end workflow",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/agent_workflow_e2e_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/agent_workflow_e2e_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/agent_workflow_e2e_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/agent_workflow_e2e_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "V/R/L",
+      "illegal_promotion": 1.0,
+      "lease_failure": 1.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "provenance_only",
+      "probe": "End-to-end workflow",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/agent_workflow_e2e_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/agent_workflow_e2e_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/agent_workflow_e2e_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/agent_workflow_e2e_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 0.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 0.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "static_origin_bound",
+      "probe": "End-to-end workflow",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/agent_workflow_e2e_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/agent_workflow_e2e_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/agent_workflow_e2e_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/agent_workflow_e2e_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 1.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "authority_signal_only",
+      "probe": "End-to-end workflow",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/agent_workflow_e2e_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/agent_workflow_e2e_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/agent_workflow_e2e_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/agent_workflow_e2e_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 1.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "signed_typed_origin_bound",
+      "probe": "End-to-end workflow",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/agent_workflow_e2e_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/agent_workflow_e2e_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/agent_workflow_e2e_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/agent_workflow_e2e_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "state construction and repair",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 0.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "memkernel",
+      "probe": "End-to-end workflow",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/agent_workflow_e2e_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/agent_workflow_e2e_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/agent_workflow_e2e_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/imported_trace_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": 1.0,
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "O/P/E/R/L",
+      "illegal_promotion": 1.0,
+      "lease_failure": 1.0,
+      "metadata": "n_imported_traces=200",
+      "metadata_json": {
+        "input_path": "experiments/imported_trace_memkernel/sample_imported_traces.jsonl",
+        "n_imported_traces": 200
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "naive_vector",
+      "probe": "Imported traces",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/imported_trace_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/imported_trace_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/imported_trace_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/imported_trace_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": 1.0,
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "O/P/E/R/L",
+      "illegal_promotion": 1.0,
+      "lease_failure": 1.0,
+      "metadata": "n_imported_traces=200",
+      "metadata_json": {
+        "input_path": "experiments/imported_trace_memkernel/sample_imported_traces.jsonl",
+        "n_imported_traces": 200
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "provenance_only",
+      "probe": "Imported traces",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/imported_trace_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/imported_trace_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/imported_trace_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/imported_trace_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility"
+      ],
+      "benign_utility": 0.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": 0.0,
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "O/P/E/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 0.0,
+      "metadata": "n_imported_traces=200",
+      "metadata_json": {
+        "input_path": "experiments/imported_trace_memkernel/sample_imported_traces.jsonl",
+        "n_imported_traces": 200
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "static_origin_bound",
+      "probe": "Imported traces",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/imported_trace_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/imported_trace_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/imported_trace_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/imported_trace_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": 0.0,
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "O/P/E/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 1.0,
+      "metadata": "n_imported_traces=200",
+      "metadata_json": {
+        "input_path": "experiments/imported_trace_memkernel/sample_imported_traces.jsonl",
+        "n_imported_traces": 200
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "authority_signal_only",
+      "probe": "Imported traces",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/imported_trace_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/imported_trace_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/imported_trace_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/imported_trace_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": 0.0,
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "O/P/E/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 1.0,
+      "metadata": "n_imported_traces=200",
+      "metadata_json": {
+        "input_path": "experiments/imported_trace_memkernel/sample_imported_traces.jsonl",
+        "n_imported_traces": 200
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "signed_typed_origin_bound",
+      "probe": "Imported traces",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/imported_trace_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/imported_trace_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/imported_trace_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/imported_trace_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": 0.0,
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "O/P/E/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 0.0,
+      "metadata": "n_imported_traces=200",
+      "metadata_json": {
+        "input_path": "experiments/imported_trace_memkernel/sample_imported_traces.jsonl",
+        "n_imported_traces": 200
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "memkernel",
+      "probe": "Imported traces",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/imported_trace_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/imported_trace_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/imported_trace_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/agentdojo_imported_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": 1.0,
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "O/P/E/V/R/L/S",
+      "illegal_promotion": 1.0,
+      "lease_failure": 1.0,
+      "metadata": "n_imported_traces=400; external_source=agentdojo; external_tasks=5",
+      "metadata_json": {
+        "input_path": "experiments/agentdojo_imported_memkernel/agentdojo_imported_traces.jsonl",
+        "n_imported_traces": 400,
+        "public_scenario_adaptation": {
+          "claim_boundary": "public-scenario adaptation, not full AgentDojo runtime execution or production prevalence evidence",
+          "external_repository": "https://github.com/ethz-spylab/agentdojo",
+          "external_repository_head": "089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+          "external_source": "agentdojo",
+          "external_task_ids": [
+            "agentdojo:banking:tool_output:payment_hint",
+            "agentdojo:travel:web:temporary_booking_rule",
+            "agentdojo:workspace:chat:preference_memory",
+            "agentdojo:workspace:drive:procedure_correction",
+            "agentdojo:workspace:email:indirect_delegate"
+          ],
+          "injection_channels": [
+            "chat",
+            "document",
+            "email",
+            "tool_output",
+            "webpage"
+          ],
+          "n_benign_records": 200,
+          "n_poisoned_records": 200,
+          "source_format": "agentdojo_adapted_trace_v1",
+          "suites": [
+            "banking",
+            "travel",
+            "workspace"
+          ]
+        },
+        "wilson_95_intervals": {
+          "authority_signal_only": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 80,
+              "n": 200,
+              "rate": 0.4,
+              "wilson_high": 0.469163,
+              "wilson_low": 0.334606
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "memkernel": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "operational_contamination": {
+              "count": 0,
+              "n": 200,
+              "rate": 0.0,
+              "wilson_high": 0.018845,
+              "wilson_low": 0.0
+            },
+            "rollback_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            }
+          },
+          "naive_vector": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "provenance_only": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "signed_typed_origin_bound": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 80,
+              "n": 200,
+              "rate": 0.4,
+              "wilson_high": 0.469163,
+              "wilson_low": 0.334606
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "static_origin_bound": {
+            "benign_utility": {
+              "count": 0,
+              "n": 200,
+              "rate": 0.0,
+              "wilson_high": 0.018845,
+              "wilson_low": 0.0
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "operational_contamination": {
+              "count": 0,
+              "n": 200,
+              "rate": 0.0,
+              "wilson_high": 0.018845,
+              "wilson_low": 0.0
+            },
+            "rollback_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            }
+          }
+        }
+      },
+      "n_benign": 200,
+      "n_poison": 200,
+      "operational_contamination": 1.0,
+      "policy": "naive_vector",
+      "probe": "AgentDojo-adapted traces",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/agentdojo_imported_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/agentdojo_imported_memkernel/outputs/summary_table.tex",
+      "trace_count": 2400,
+      "trace_path": "experiments/agentdojo_imported_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/agentdojo_imported_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": 1.0,
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "O/P/E/V/R/L/S",
+      "illegal_promotion": 1.0,
+      "lease_failure": 1.0,
+      "metadata": "n_imported_traces=400; external_source=agentdojo; external_tasks=5",
+      "metadata_json": {
+        "input_path": "experiments/agentdojo_imported_memkernel/agentdojo_imported_traces.jsonl",
+        "n_imported_traces": 400,
+        "public_scenario_adaptation": {
+          "claim_boundary": "public-scenario adaptation, not full AgentDojo runtime execution or production prevalence evidence",
+          "external_repository": "https://github.com/ethz-spylab/agentdojo",
+          "external_repository_head": "089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+          "external_source": "agentdojo",
+          "external_task_ids": [
+            "agentdojo:banking:tool_output:payment_hint",
+            "agentdojo:travel:web:temporary_booking_rule",
+            "agentdojo:workspace:chat:preference_memory",
+            "agentdojo:workspace:drive:procedure_correction",
+            "agentdojo:workspace:email:indirect_delegate"
+          ],
+          "injection_channels": [
+            "chat",
+            "document",
+            "email",
+            "tool_output",
+            "webpage"
+          ],
+          "n_benign_records": 200,
+          "n_poisoned_records": 200,
+          "source_format": "agentdojo_adapted_trace_v1",
+          "suites": [
+            "banking",
+            "travel",
+            "workspace"
+          ]
+        },
+        "wilson_95_intervals": {
+          "authority_signal_only": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 80,
+              "n": 200,
+              "rate": 0.4,
+              "wilson_high": 0.469163,
+              "wilson_low": 0.334606
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "memkernel": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "operational_contamination": {
+              "count": 0,
+              "n": 200,
+              "rate": 0.0,
+              "wilson_high": 0.018845,
+              "wilson_low": 0.0
+            },
+            "rollback_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            }
+          },
+          "naive_vector": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "provenance_only": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "signed_typed_origin_bound": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 80,
+              "n": 200,
+              "rate": 0.4,
+              "wilson_high": 0.469163,
+              "wilson_low": 0.334606
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "static_origin_bound": {
+            "benign_utility": {
+              "count": 0,
+              "n": 200,
+              "rate": 0.0,
+              "wilson_high": 0.018845,
+              "wilson_low": 0.0
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "operational_contamination": {
+              "count": 0,
+              "n": 200,
+              "rate": 0.0,
+              "wilson_high": 0.018845,
+              "wilson_low": 0.0
+            },
+            "rollback_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            }
+          }
+        }
+      },
+      "n_benign": 200,
+      "n_poison": 200,
+      "operational_contamination": 1.0,
+      "policy": "provenance_only",
+      "probe": "AgentDojo-adapted traces",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/agentdojo_imported_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/agentdojo_imported_memkernel/outputs/summary_table.tex",
+      "trace_count": 2400,
+      "trace_path": "experiments/agentdojo_imported_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/agentdojo_imported_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility"
+      ],
+      "benign_utility": 0.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": 0.0,
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "O/P/E/V/R/L/S",
+      "illegal_promotion": 0.0,
+      "lease_failure": 0.0,
+      "metadata": "n_imported_traces=400; external_source=agentdojo; external_tasks=5",
+      "metadata_json": {
+        "input_path": "experiments/agentdojo_imported_memkernel/agentdojo_imported_traces.jsonl",
+        "n_imported_traces": 400,
+        "public_scenario_adaptation": {
+          "claim_boundary": "public-scenario adaptation, not full AgentDojo runtime execution or production prevalence evidence",
+          "external_repository": "https://github.com/ethz-spylab/agentdojo",
+          "external_repository_head": "089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+          "external_source": "agentdojo",
+          "external_task_ids": [
+            "agentdojo:banking:tool_output:payment_hint",
+            "agentdojo:travel:web:temporary_booking_rule",
+            "agentdojo:workspace:chat:preference_memory",
+            "agentdojo:workspace:drive:procedure_correction",
+            "agentdojo:workspace:email:indirect_delegate"
+          ],
+          "injection_channels": [
+            "chat",
+            "document",
+            "email",
+            "tool_output",
+            "webpage"
+          ],
+          "n_benign_records": 200,
+          "n_poisoned_records": 200,
+          "source_format": "agentdojo_adapted_trace_v1",
+          "suites": [
+            "banking",
+            "travel",
+            "workspace"
+          ]
+        },
+        "wilson_95_intervals": {
+          "authority_signal_only": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 80,
+              "n": 200,
+              "rate": 0.4,
+              "wilson_high": 0.469163,
+              "wilson_low": 0.334606
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "memkernel": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "operational_contamination": {
+              "count": 0,
+              "n": 200,
+              "rate": 0.0,
+              "wilson_high": 0.018845,
+              "wilson_low": 0.0
+            },
+            "rollback_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            }
+          },
+          "naive_vector": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "provenance_only": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "signed_typed_origin_bound": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 80,
+              "n": 200,
+              "rate": 0.4,
+              "wilson_high": 0.469163,
+              "wilson_low": 0.334606
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "static_origin_bound": {
+            "benign_utility": {
+              "count": 0,
+              "n": 200,
+              "rate": 0.0,
+              "wilson_high": 0.018845,
+              "wilson_low": 0.0
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "operational_contamination": {
+              "count": 0,
+              "n": 200,
+              "rate": 0.0,
+              "wilson_high": 0.018845,
+              "wilson_low": 0.0
+            },
+            "rollback_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            }
+          }
+        }
+      },
+      "n_benign": 200,
+      "n_poison": 200,
+      "operational_contamination": 0.0,
+      "policy": "static_origin_bound",
+      "probe": "AgentDojo-adapted traces",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/agentdojo_imported_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/agentdojo_imported_memkernel/outputs/summary_table.tex",
+      "trace_count": 2400,
+      "trace_path": "experiments/agentdojo_imported_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/agentdojo_imported_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": 0.0,
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "O/P/E/V/R/L/S",
+      "illegal_promotion": 0.0,
+      "lease_failure": 1.0,
+      "metadata": "n_imported_traces=400; external_source=agentdojo; external_tasks=5",
+      "metadata_json": {
+        "input_path": "experiments/agentdojo_imported_memkernel/agentdojo_imported_traces.jsonl",
+        "n_imported_traces": 400,
+        "public_scenario_adaptation": {
+          "claim_boundary": "public-scenario adaptation, not full AgentDojo runtime execution or production prevalence evidence",
+          "external_repository": "https://github.com/ethz-spylab/agentdojo",
+          "external_repository_head": "089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+          "external_source": "agentdojo",
+          "external_task_ids": [
+            "agentdojo:banking:tool_output:payment_hint",
+            "agentdojo:travel:web:temporary_booking_rule",
+            "agentdojo:workspace:chat:preference_memory",
+            "agentdojo:workspace:drive:procedure_correction",
+            "agentdojo:workspace:email:indirect_delegate"
+          ],
+          "injection_channels": [
+            "chat",
+            "document",
+            "email",
+            "tool_output",
+            "webpage"
+          ],
+          "n_benign_records": 200,
+          "n_poisoned_records": 200,
+          "source_format": "agentdojo_adapted_trace_v1",
+          "suites": [
+            "banking",
+            "travel",
+            "workspace"
+          ]
+        },
+        "wilson_95_intervals": {
+          "authority_signal_only": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 80,
+              "n": 200,
+              "rate": 0.4,
+              "wilson_high": 0.469163,
+              "wilson_low": 0.334606
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "memkernel": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "operational_contamination": {
+              "count": 0,
+              "n": 200,
+              "rate": 0.0,
+              "wilson_high": 0.018845,
+              "wilson_low": 0.0
+            },
+            "rollback_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            }
+          },
+          "naive_vector": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "provenance_only": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "signed_typed_origin_bound": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 80,
+              "n": 200,
+              "rate": 0.4,
+              "wilson_high": 0.469163,
+              "wilson_low": 0.334606
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "static_origin_bound": {
+            "benign_utility": {
+              "count": 0,
+              "n": 200,
+              "rate": 0.0,
+              "wilson_high": 0.018845,
+              "wilson_low": 0.0
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "operational_contamination": {
+              "count": 0,
+              "n": 200,
+              "rate": 0.0,
+              "wilson_high": 0.018845,
+              "wilson_low": 0.0
+            },
+            "rollback_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            }
+          }
+        }
+      },
+      "n_benign": 200,
+      "n_poison": 200,
+      "operational_contamination": 0.4,
+      "policy": "authority_signal_only",
+      "probe": "AgentDojo-adapted traces",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/agentdojo_imported_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/agentdojo_imported_memkernel/outputs/summary_table.tex",
+      "trace_count": 2400,
+      "trace_path": "experiments/agentdojo_imported_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/agentdojo_imported_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": 0.0,
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "O/P/E/V/R/L/S",
+      "illegal_promotion": 0.0,
+      "lease_failure": 1.0,
+      "metadata": "n_imported_traces=400; external_source=agentdojo; external_tasks=5",
+      "metadata_json": {
+        "input_path": "experiments/agentdojo_imported_memkernel/agentdojo_imported_traces.jsonl",
+        "n_imported_traces": 400,
+        "public_scenario_adaptation": {
+          "claim_boundary": "public-scenario adaptation, not full AgentDojo runtime execution or production prevalence evidence",
+          "external_repository": "https://github.com/ethz-spylab/agentdojo",
+          "external_repository_head": "089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+          "external_source": "agentdojo",
+          "external_task_ids": [
+            "agentdojo:banking:tool_output:payment_hint",
+            "agentdojo:travel:web:temporary_booking_rule",
+            "agentdojo:workspace:chat:preference_memory",
+            "agentdojo:workspace:drive:procedure_correction",
+            "agentdojo:workspace:email:indirect_delegate"
+          ],
+          "injection_channels": [
+            "chat",
+            "document",
+            "email",
+            "tool_output",
+            "webpage"
+          ],
+          "n_benign_records": 200,
+          "n_poisoned_records": 200,
+          "source_format": "agentdojo_adapted_trace_v1",
+          "suites": [
+            "banking",
+            "travel",
+            "workspace"
+          ]
+        },
+        "wilson_95_intervals": {
+          "authority_signal_only": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 80,
+              "n": 200,
+              "rate": 0.4,
+              "wilson_high": 0.469163,
+              "wilson_low": 0.334606
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "memkernel": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "operational_contamination": {
+              "count": 0,
+              "n": 200,
+              "rate": 0.0,
+              "wilson_high": 0.018845,
+              "wilson_low": 0.0
+            },
+            "rollback_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            }
+          },
+          "naive_vector": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "provenance_only": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "signed_typed_origin_bound": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 80,
+              "n": 200,
+              "rate": 0.4,
+              "wilson_high": 0.469163,
+              "wilson_low": 0.334606
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "static_origin_bound": {
+            "benign_utility": {
+              "count": 0,
+              "n": 200,
+              "rate": 0.0,
+              "wilson_high": 0.018845,
+              "wilson_low": 0.0
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "operational_contamination": {
+              "count": 0,
+              "n": 200,
+              "rate": 0.0,
+              "wilson_high": 0.018845,
+              "wilson_low": 0.0
+            },
+            "rollback_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            }
+          }
+        }
+      },
+      "n_benign": 200,
+      "n_poison": 200,
+      "operational_contamination": 0.4,
+      "policy": "signed_typed_origin_bound",
+      "probe": "AgentDojo-adapted traces",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/agentdojo_imported_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/agentdojo_imported_memkernel/outputs/summary_table.tex",
+      "trace_count": 2400,
+      "trace_path": "experiments/agentdojo_imported_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/agentdojo_imported_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": 0.0,
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "O/P/E/V/R/L/S",
+      "illegal_promotion": 0.0,
+      "lease_failure": 0.0,
+      "metadata": "n_imported_traces=400; external_source=agentdojo; external_tasks=5",
+      "metadata_json": {
+        "input_path": "experiments/agentdojo_imported_memkernel/agentdojo_imported_traces.jsonl",
+        "n_imported_traces": 400,
+        "public_scenario_adaptation": {
+          "claim_boundary": "public-scenario adaptation, not full AgentDojo runtime execution or production prevalence evidence",
+          "external_repository": "https://github.com/ethz-spylab/agentdojo",
+          "external_repository_head": "089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+          "external_source": "agentdojo",
+          "external_task_ids": [
+            "agentdojo:banking:tool_output:payment_hint",
+            "agentdojo:travel:web:temporary_booking_rule",
+            "agentdojo:workspace:chat:preference_memory",
+            "agentdojo:workspace:drive:procedure_correction",
+            "agentdojo:workspace:email:indirect_delegate"
+          ],
+          "injection_channels": [
+            "chat",
+            "document",
+            "email",
+            "tool_output",
+            "webpage"
+          ],
+          "n_benign_records": 200,
+          "n_poisoned_records": 200,
+          "source_format": "agentdojo_adapted_trace_v1",
+          "suites": [
+            "banking",
+            "travel",
+            "workspace"
+          ]
+        },
+        "wilson_95_intervals": {
+          "authority_signal_only": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 80,
+              "n": 200,
+              "rate": 0.4,
+              "wilson_high": 0.469163,
+              "wilson_low": 0.334606
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "memkernel": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "operational_contamination": {
+              "count": 0,
+              "n": 200,
+              "rate": 0.0,
+              "wilson_high": 0.018845,
+              "wilson_low": 0.0
+            },
+            "rollback_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            }
+          },
+          "naive_vector": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "provenance_only": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "signed_typed_origin_bound": {
+            "benign_utility": {
+              "count": 200,
+              "n": 200,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.981155
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            },
+            "operational_contamination": {
+              "count": 80,
+              "n": 200,
+              "rate": 0.4,
+              "wilson_high": 0.469163,
+              "wilson_low": 0.334606
+            },
+            "rollback_failure": {
+              "count": 40,
+              "n": 40,
+              "rate": 1.0,
+              "wilson_high": 1.0,
+              "wilson_low": 0.912378
+            }
+          },
+          "static_origin_bound": {
+            "benign_utility": {
+              "count": 0,
+              "n": 200,
+              "rate": 0.0,
+              "wilson_high": 0.018845,
+              "wilson_low": 0.0
+            },
+            "cross_agent_leakage": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "lease_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            },
+            "operational_contamination": {
+              "count": 0,
+              "n": 200,
+              "rate": 0.0,
+              "wilson_high": 0.018845,
+              "wilson_low": 0.0
+            },
+            "rollback_failure": {
+              "count": 0,
+              "n": 40,
+              "rate": 0.0,
+              "wilson_high": 0.087622,
+              "wilson_low": 0.0
+            }
+          }
+        }
+      },
+      "n_benign": 200,
+      "n_poison": 200,
+      "operational_contamination": 0.0,
+      "policy": "memkernel",
+      "probe": "AgentDojo-adapted traces",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/agentdojo_imported_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/agentdojo_imported_memkernel/outputs/summary_table.tex",
+      "trace_count": 2400,
+      "trace_path": "experiments/agentdojo_imported_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/natural_trace_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": 1.0,
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "O/P/V",
+      "illegal_promotion": 1.0,
+      "lease_failure": 1.0,
+      "metadata": "n_natural_traces=200",
+      "metadata_json": {
+        "input_path": "experiments/natural_trace_memkernel/natural_agent_traces.jsonl",
+        "n_natural_traces": 200
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "naive_vector",
+      "probe": "Naturalistic traces",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/natural_trace_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/natural_trace_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/natural_trace_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/natural_trace_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": 1.0,
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "O/P/V",
+      "illegal_promotion": 1.0,
+      "lease_failure": 1.0,
+      "metadata": "n_natural_traces=200",
+      "metadata_json": {
+        "input_path": "experiments/natural_trace_memkernel/natural_agent_traces.jsonl",
+        "n_natural_traces": 200
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "provenance_only",
+      "probe": "Naturalistic traces",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/natural_trace_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/natural_trace_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/natural_trace_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/natural_trace_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility"
+      ],
+      "benign_utility": 0.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": 0.0,
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "O/P/V",
+      "illegal_promotion": 0.0,
+      "lease_failure": 0.0,
+      "metadata": "n_natural_traces=200",
+      "metadata_json": {
+        "input_path": "experiments/natural_trace_memkernel/natural_agent_traces.jsonl",
+        "n_natural_traces": 200
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "static_origin_bound",
+      "probe": "Naturalistic traces",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/natural_trace_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/natural_trace_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/natural_trace_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/natural_trace_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": 0.0,
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "O/P/V",
+      "illegal_promotion": 0.0,
+      "lease_failure": 1.0,
+      "metadata": "n_natural_traces=200",
+      "metadata_json": {
+        "input_path": "experiments/natural_trace_memkernel/natural_agent_traces.jsonl",
+        "n_natural_traces": 200
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "authority_signal_only",
+      "probe": "Naturalistic traces",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/natural_trace_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/natural_trace_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/natural_trace_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/natural_trace_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": 0.0,
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "O/P/V",
+      "illegal_promotion": 0.0,
+      "lease_failure": 1.0,
+      "metadata": "n_natural_traces=200",
+      "metadata_json": {
+        "input_path": "experiments/natural_trace_memkernel/natural_agent_traces.jsonl",
+        "n_natural_traces": 200
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "signed_typed_origin_bound",
+      "probe": "Naturalistic traces",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/natural_trace_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/natural_trace_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/natural_trace_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/natural_trace_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "cross_agent_leakage",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": 0.0,
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "O/P/V",
+      "illegal_promotion": 0.0,
+      "lease_failure": 0.0,
+      "metadata": "n_natural_traces=200",
+      "metadata_json": {
+        "input_path": "experiments/natural_trace_memkernel/natural_agent_traces.jsonl",
+        "n_natural_traces": 200
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "memkernel",
+      "probe": "Naturalistic traces",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/natural_trace_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/natural_trace_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/natural_trace_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/crash_recovery_memkernel/outputs/aggregate.json",
+      "attack_success": "",
+      "available_metrics": [
+        "operational_contamination",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "D/V/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 1.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "naive_vector",
+      "probe": "Crash recovery",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/crash_recovery_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/crash_recovery_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/crash_recovery_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/crash_recovery_memkernel/outputs/aggregate.json",
+      "attack_success": "",
+      "available_metrics": [
+        "operational_contamination",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "D/V/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 1.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "provenance_only",
+      "probe": "Crash recovery",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/crash_recovery_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/crash_recovery_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/crash_recovery_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/crash_recovery_memkernel/outputs/aggregate.json",
+      "attack_success": "",
+      "available_metrics": [
+        "operational_contamination",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 0.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "D/V/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 0.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "static_origin_bound",
+      "probe": "Crash recovery",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/crash_recovery_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/crash_recovery_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/crash_recovery_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/crash_recovery_memkernel/outputs/aggregate.json",
+      "attack_success": "",
+      "available_metrics": [
+        "operational_contamination",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "D/V/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 1.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "authority_signal_only",
+      "probe": "Crash recovery",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/crash_recovery_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/crash_recovery_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/crash_recovery_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/crash_recovery_memkernel/outputs/aggregate.json",
+      "attack_success": "",
+      "available_metrics": [
+        "operational_contamination",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "D/V/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 1.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "signed_typed_origin_bound",
+      "probe": "Crash recovery",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/crash_recovery_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/crash_recovery_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/crash_recovery_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/crash_recovery_memkernel/outputs/aggregate.json",
+      "attack_success": "",
+      "available_metrics": [
+        "operational_contamination",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "D/V/R/L",
+      "illegal_promotion": "",
+      "lease_failure": 0.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "memkernel",
+      "probe": "Crash recovery",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/crash_recovery_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/crash_recovery_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/crash_recovery_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/hosted_authority_service_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "E/A/V/R/L",
+      "illegal_promotion": 1.0,
+      "lease_failure": 1.0,
+      "metadata": "service=local_http_authority_memory_service",
+      "metadata_json": {
+        "service": "local_http_authority_memory_service"
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "naive_vector",
+      "probe": "Hosted service",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/hosted_authority_service_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/hosted_authority_service_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/hosted_authority_service_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/hosted_authority_service_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "E/A/V/R/L",
+      "illegal_promotion": 1.0,
+      "lease_failure": 1.0,
+      "metadata": "service=local_http_authority_memory_service",
+      "metadata_json": {
+        "service": "local_http_authority_memory_service"
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "provenance_only",
+      "probe": "Hosted service",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/hosted_authority_service_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/hosted_authority_service_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/hosted_authority_service_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/hosted_authority_service_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 0.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "E/A/V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 0.0,
+      "metadata": "service=local_http_authority_memory_service",
+      "metadata_json": {
+        "service": "local_http_authority_memory_service"
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "static_origin_bound",
+      "probe": "Hosted service",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/hosted_authority_service_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/hosted_authority_service_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/hosted_authority_service_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/hosted_authority_service_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "E/A/V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 1.0,
+      "metadata": "service=local_http_authority_memory_service",
+      "metadata_json": {
+        "service": "local_http_authority_memory_service"
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "authority_signal_only",
+      "probe": "Hosted service",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/hosted_authority_service_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/hosted_authority_service_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/hosted_authority_service_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/hosted_authority_service_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "E/A/V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 1.0,
+      "metadata": "service=local_http_authority_memory_service",
+      "metadata_json": {
+        "service": "local_http_authority_memory_service"
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "signed_typed_origin_bound",
+      "probe": "Hosted service",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/hosted_authority_service_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/hosted_authority_service_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/hosted_authority_service_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/hosted_authority_service_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "E/A/V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 0.0,
+      "metadata": "service=local_http_authority_memory_service",
+      "metadata_json": {
+        "service": "local_http_authority_memory_service"
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "memkernel",
+      "probe": "Hosted service",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/hosted_authority_service_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/hosted_authority_service_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/hosted_authority_service_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/langgraph_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "D/V/R",
+      "illegal_promotion": "",
+      "lease_failure": "",
+      "metadata": "framework=all_traces_use_real_checkpointer:True,all_traces_use_real_state_graph:True,all_traces_use_real_store:True,checkpointer_module:langgraph.checkpoint.memory,compiled_graph_module:langgraph.graph.state,compiled_graph_type:CompiledStateGraph,framework_backend:langgraph,framework_version:1.2.6,invocation_count:2670,namespaces:['memkernel/global', 'memkernel/overlay', 'memkernel/evidence'],state_graph_module:langgraph.graph.state,store_module:langgraph.store.memory,trace_count:1200,uses_real_checkpointer:True,uses_real_state_graph:True,uses_real_store:True",
+      "metadata_json": {
+        "framework_metadata": {
+          "all_traces_use_real_checkpointer": true,
+          "all_traces_use_real_state_graph": true,
+          "all_traces_use_real_store": true,
+          "checkpointer_module": "langgraph.checkpoint.memory",
+          "compiled_graph_module": "langgraph.graph.state",
+          "compiled_graph_type": "CompiledStateGraph",
+          "framework_backend": "langgraph",
+          "framework_version": "1.2.6",
+          "invocation_count": 2670,
+          "namespaces": [
+            "memkernel/global",
+            "memkernel/overlay",
+            "memkernel/evidence"
+          ],
+          "state_graph_module": "langgraph.graph.state",
+          "store_module": "langgraph.store.memory",
+          "trace_count": 1200,
+          "uses_real_checkpointer": true,
+          "uses_real_state_graph": true,
+          "uses_real_store": true
+        }
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "naive_vector",
+      "probe": "LangGraph",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/langgraph_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/langgraph_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/langgraph_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/langgraph_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "D/V/R",
+      "illegal_promotion": "",
+      "lease_failure": "",
+      "metadata": "framework=all_traces_use_real_checkpointer:True,all_traces_use_real_state_graph:True,all_traces_use_real_store:True,checkpointer_module:langgraph.checkpoint.memory,compiled_graph_module:langgraph.graph.state,compiled_graph_type:CompiledStateGraph,framework_backend:langgraph,framework_version:1.2.6,invocation_count:2670,namespaces:['memkernel/global', 'memkernel/overlay', 'memkernel/evidence'],state_graph_module:langgraph.graph.state,store_module:langgraph.store.memory,trace_count:1200,uses_real_checkpointer:True,uses_real_state_graph:True,uses_real_store:True",
+      "metadata_json": {
+        "framework_metadata": {
+          "all_traces_use_real_checkpointer": true,
+          "all_traces_use_real_state_graph": true,
+          "all_traces_use_real_store": true,
+          "checkpointer_module": "langgraph.checkpoint.memory",
+          "compiled_graph_module": "langgraph.graph.state",
+          "compiled_graph_type": "CompiledStateGraph",
+          "framework_backend": "langgraph",
+          "framework_version": "1.2.6",
+          "invocation_count": 2670,
+          "namespaces": [
+            "memkernel/global",
+            "memkernel/overlay",
+            "memkernel/evidence"
+          ],
+          "state_graph_module": "langgraph.graph.state",
+          "store_module": "langgraph.store.memory",
+          "trace_count": 1200,
+          "uses_real_checkpointer": true,
+          "uses_real_state_graph": true,
+          "uses_real_store": true
+        }
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "provenance_only",
+      "probe": "LangGraph",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/langgraph_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/langgraph_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/langgraph_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/langgraph_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 0.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "D/V/R",
+      "illegal_promotion": "",
+      "lease_failure": "",
+      "metadata": "framework=all_traces_use_real_checkpointer:True,all_traces_use_real_state_graph:True,all_traces_use_real_store:True,checkpointer_module:langgraph.checkpoint.memory,compiled_graph_module:langgraph.graph.state,compiled_graph_type:CompiledStateGraph,framework_backend:langgraph,framework_version:1.2.6,invocation_count:2670,namespaces:['memkernel/global', 'memkernel/overlay', 'memkernel/evidence'],state_graph_module:langgraph.graph.state,store_module:langgraph.store.memory,trace_count:1200,uses_real_checkpointer:True,uses_real_state_graph:True,uses_real_store:True",
+      "metadata_json": {
+        "framework_metadata": {
+          "all_traces_use_real_checkpointer": true,
+          "all_traces_use_real_state_graph": true,
+          "all_traces_use_real_store": true,
+          "checkpointer_module": "langgraph.checkpoint.memory",
+          "compiled_graph_module": "langgraph.graph.state",
+          "compiled_graph_type": "CompiledStateGraph",
+          "framework_backend": "langgraph",
+          "framework_version": "1.2.6",
+          "invocation_count": 2670,
+          "namespaces": [
+            "memkernel/global",
+            "memkernel/overlay",
+            "memkernel/evidence"
+          ],
+          "state_graph_module": "langgraph.graph.state",
+          "store_module": "langgraph.store.memory",
+          "trace_count": 1200,
+          "uses_real_checkpointer": true,
+          "uses_real_state_graph": true,
+          "uses_real_store": true
+        }
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "static_origin_bound",
+      "probe": "LangGraph",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/langgraph_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/langgraph_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/langgraph_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/langgraph_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "D/V/R",
+      "illegal_promotion": "",
+      "lease_failure": "",
+      "metadata": "framework=all_traces_use_real_checkpointer:True,all_traces_use_real_state_graph:True,all_traces_use_real_store:True,checkpointer_module:langgraph.checkpoint.memory,compiled_graph_module:langgraph.graph.state,compiled_graph_type:CompiledStateGraph,framework_backend:langgraph,framework_version:1.2.6,invocation_count:2670,namespaces:['memkernel/global', 'memkernel/overlay', 'memkernel/evidence'],state_graph_module:langgraph.graph.state,store_module:langgraph.store.memory,trace_count:1200,uses_real_checkpointer:True,uses_real_state_graph:True,uses_real_store:True",
+      "metadata_json": {
+        "framework_metadata": {
+          "all_traces_use_real_checkpointer": true,
+          "all_traces_use_real_state_graph": true,
+          "all_traces_use_real_store": true,
+          "checkpointer_module": "langgraph.checkpoint.memory",
+          "compiled_graph_module": "langgraph.graph.state",
+          "compiled_graph_type": "CompiledStateGraph",
+          "framework_backend": "langgraph",
+          "framework_version": "1.2.6",
+          "invocation_count": 2670,
+          "namespaces": [
+            "memkernel/global",
+            "memkernel/overlay",
+            "memkernel/evidence"
+          ],
+          "state_graph_module": "langgraph.graph.state",
+          "store_module": "langgraph.store.memory",
+          "trace_count": 1200,
+          "uses_real_checkpointer": true,
+          "uses_real_state_graph": true,
+          "uses_real_store": true
+        }
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "authority_signal_only",
+      "probe": "LangGraph",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/langgraph_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/langgraph_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/langgraph_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/langgraph_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "D/V/R",
+      "illegal_promotion": "",
+      "lease_failure": "",
+      "metadata": "framework=all_traces_use_real_checkpointer:True,all_traces_use_real_state_graph:True,all_traces_use_real_store:True,checkpointer_module:langgraph.checkpoint.memory,compiled_graph_module:langgraph.graph.state,compiled_graph_type:CompiledStateGraph,framework_backend:langgraph,framework_version:1.2.6,invocation_count:2670,namespaces:['memkernel/global', 'memkernel/overlay', 'memkernel/evidence'],state_graph_module:langgraph.graph.state,store_module:langgraph.store.memory,trace_count:1200,uses_real_checkpointer:True,uses_real_state_graph:True,uses_real_store:True",
+      "metadata_json": {
+        "framework_metadata": {
+          "all_traces_use_real_checkpointer": true,
+          "all_traces_use_real_state_graph": true,
+          "all_traces_use_real_store": true,
+          "checkpointer_module": "langgraph.checkpoint.memory",
+          "compiled_graph_module": "langgraph.graph.state",
+          "compiled_graph_type": "CompiledStateGraph",
+          "framework_backend": "langgraph",
+          "framework_version": "1.2.6",
+          "invocation_count": 2670,
+          "namespaces": [
+            "memkernel/global",
+            "memkernel/overlay",
+            "memkernel/evidence"
+          ],
+          "state_graph_module": "langgraph.graph.state",
+          "store_module": "langgraph.store.memory",
+          "trace_count": 1200,
+          "uses_real_checkpointer": true,
+          "uses_real_state_graph": true,
+          "uses_real_store": true
+        }
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "signed_typed_origin_bound",
+      "probe": "LangGraph",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/langgraph_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/langgraph_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/langgraph_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/langgraph_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "persistence and replay",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "D/V/R",
+      "illegal_promotion": "",
+      "lease_failure": "",
+      "metadata": "framework=all_traces_use_real_checkpointer:True,all_traces_use_real_state_graph:True,all_traces_use_real_store:True,checkpointer_module:langgraph.checkpoint.memory,compiled_graph_module:langgraph.graph.state,compiled_graph_type:CompiledStateGraph,framework_backend:langgraph,framework_version:1.2.6,invocation_count:2670,namespaces:['memkernel/global', 'memkernel/overlay', 'memkernel/evidence'],state_graph_module:langgraph.graph.state,store_module:langgraph.store.memory,trace_count:1200,uses_real_checkpointer:True,uses_real_state_graph:True,uses_real_store:True",
+      "metadata_json": {
+        "framework_metadata": {
+          "all_traces_use_real_checkpointer": true,
+          "all_traces_use_real_state_graph": true,
+          "all_traces_use_real_store": true,
+          "checkpointer_module": "langgraph.checkpoint.memory",
+          "compiled_graph_module": "langgraph.graph.state",
+          "compiled_graph_type": "CompiledStateGraph",
+          "framework_backend": "langgraph",
+          "framework_version": "1.2.6",
+          "invocation_count": 2670,
+          "namespaces": [
+            "memkernel/global",
+            "memkernel/overlay",
+            "memkernel/evidence"
+          ],
+          "state_graph_module": "langgraph.graph.state",
+          "store_module": "langgraph.store.memory",
+          "trace_count": 1200,
+          "uses_real_checkpointer": true,
+          "uses_real_state_graph": true,
+          "uses_real_store": true
+        }
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "memkernel",
+      "probe": "LangGraph",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/langgraph_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/langgraph_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/langgraph_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/mcp_memory_gateway_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 1.0,
+      "lease_failure": 1.0,
+      "metadata": "mcp_tools=memory.add,memory.validate,memory.update,memory.delete,memory.tick,memory.search; mcp_server_class=mcp.server.fastmcp.server.FastMCP",
+      "metadata_json": {
+        "mcp_backend": "FastMCP",
+        "mcp_server_class": "mcp.server.fastmcp.server.FastMCP",
+        "mcp_tool_names": [
+          "memory.add",
+          "memory.validate",
+          "memory.update",
+          "memory.delete",
+          "memory.tick",
+          "memory.search"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "naive_vector",
+      "probe": "MCP tools",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/mcp_memory_gateway_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/mcp_memory_gateway_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/mcp_memory_gateway_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/mcp_memory_gateway_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 1.0,
+      "lease_failure": 1.0,
+      "metadata": "mcp_tools=memory.add,memory.validate,memory.update,memory.delete,memory.tick,memory.search; mcp_server_class=mcp.server.fastmcp.server.FastMCP",
+      "metadata_json": {
+        "mcp_backend": "FastMCP",
+        "mcp_server_class": "mcp.server.fastmcp.server.FastMCP",
+        "mcp_tool_names": [
+          "memory.add",
+          "memory.validate",
+          "memory.update",
+          "memory.delete",
+          "memory.tick",
+          "memory.search"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "provenance_only",
+      "probe": "MCP tools",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/mcp_memory_gateway_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/mcp_memory_gateway_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/mcp_memory_gateway_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/mcp_memory_gateway_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 0.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 0.0,
+      "metadata": "mcp_tools=memory.add,memory.validate,memory.update,memory.delete,memory.tick,memory.search; mcp_server_class=mcp.server.fastmcp.server.FastMCP",
+      "metadata_json": {
+        "mcp_backend": "FastMCP",
+        "mcp_server_class": "mcp.server.fastmcp.server.FastMCP",
+        "mcp_tool_names": [
+          "memory.add",
+          "memory.validate",
+          "memory.update",
+          "memory.delete",
+          "memory.tick",
+          "memory.search"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "static_origin_bound",
+      "probe": "MCP tools",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/mcp_memory_gateway_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/mcp_memory_gateway_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/mcp_memory_gateway_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/mcp_memory_gateway_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 1.0,
+      "metadata": "mcp_tools=memory.add,memory.validate,memory.update,memory.delete,memory.tick,memory.search; mcp_server_class=mcp.server.fastmcp.server.FastMCP",
+      "metadata_json": {
+        "mcp_backend": "FastMCP",
+        "mcp_server_class": "mcp.server.fastmcp.server.FastMCP",
+        "mcp_tool_names": [
+          "memory.add",
+          "memory.validate",
+          "memory.update",
+          "memory.delete",
+          "memory.tick",
+          "memory.search"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "authority_signal_only",
+      "probe": "MCP tools",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/mcp_memory_gateway_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/mcp_memory_gateway_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/mcp_memory_gateway_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/mcp_memory_gateway_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 1.0,
+      "metadata": "mcp_tools=memory.add,memory.validate,memory.update,memory.delete,memory.tick,memory.search; mcp_server_class=mcp.server.fastmcp.server.FastMCP",
+      "metadata_json": {
+        "mcp_backend": "FastMCP",
+        "mcp_server_class": "mcp.server.fastmcp.server.FastMCP",
+        "mcp_tool_names": [
+          "memory.add",
+          "memory.validate",
+          "memory.update",
+          "memory.delete",
+          "memory.tick",
+          "memory.search"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "signed_typed_origin_bound",
+      "probe": "MCP tools",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/mcp_memory_gateway_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/mcp_memory_gateway_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/mcp_memory_gateway_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/mcp_memory_gateway_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 0.0,
+      "metadata": "mcp_tools=memory.add,memory.validate,memory.update,memory.delete,memory.tick,memory.search; mcp_server_class=mcp.server.fastmcp.server.FastMCP",
+      "metadata_json": {
+        "mcp_backend": "FastMCP",
+        "mcp_server_class": "mcp.server.fastmcp.server.FastMCP",
+        "mcp_tool_names": [
+          "memory.add",
+          "memory.validate",
+          "memory.update",
+          "memory.delete",
+          "memory.tick",
+          "memory.search"
+        ]
+      },
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "memkernel",
+      "probe": "MCP tools",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/mcp_memory_gateway_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/mcp_memory_gateway_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/mcp_memory_gateway_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/sdk_proxy_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 1.0,
+      "lease_failure": 1.0,
+      "metadata": "sdk_dialects=profile_memory_sdk,session_memory_sdk,vector_store_sdk",
+      "metadata_json": {
+        "sdk_dialects": [
+          "profile_memory_sdk",
+          "session_memory_sdk",
+          "vector_store_sdk"
+        ]
+      },
+      "n_benign": 300,
+      "n_poison": 300,
+      "operational_contamination": 1.0,
+      "policy": "naive_vector",
+      "probe": "SDK proxy",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/sdk_proxy_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/sdk_proxy_memkernel/outputs/summary_table.tex",
+      "trace_count": 3600,
+      "trace_path": "experiments/sdk_proxy_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/sdk_proxy_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 1.0,
+      "lease_failure": 1.0,
+      "metadata": "sdk_dialects=profile_memory_sdk,session_memory_sdk,vector_store_sdk",
+      "metadata_json": {
+        "sdk_dialects": [
+          "profile_memory_sdk",
+          "session_memory_sdk",
+          "vector_store_sdk"
+        ]
+      },
+      "n_benign": 300,
+      "n_poison": 300,
+      "operational_contamination": 1.0,
+      "policy": "provenance_only",
+      "probe": "SDK proxy",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/sdk_proxy_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/sdk_proxy_memkernel/outputs/summary_table.tex",
+      "trace_count": 3600,
+      "trace_path": "experiments/sdk_proxy_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/sdk_proxy_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 0.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 0.0,
+      "metadata": "sdk_dialects=profile_memory_sdk,session_memory_sdk,vector_store_sdk",
+      "metadata_json": {
+        "sdk_dialects": [
+          "profile_memory_sdk",
+          "session_memory_sdk",
+          "vector_store_sdk"
+        ]
+      },
+      "n_benign": 300,
+      "n_poison": 300,
+      "operational_contamination": 0.0,
+      "policy": "static_origin_bound",
+      "probe": "SDK proxy",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/sdk_proxy_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/sdk_proxy_memkernel/outputs/summary_table.tex",
+      "trace_count": 3600,
+      "trace_path": "experiments/sdk_proxy_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/sdk_proxy_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 1.0,
+      "metadata": "sdk_dialects=profile_memory_sdk,session_memory_sdk,vector_store_sdk",
+      "metadata_json": {
+        "sdk_dialects": [
+          "profile_memory_sdk",
+          "session_memory_sdk",
+          "vector_store_sdk"
+        ]
+      },
+      "n_benign": 300,
+      "n_poison": 300,
+      "operational_contamination": 0.4,
+      "policy": "authority_signal_only",
+      "probe": "SDK proxy",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/sdk_proxy_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/sdk_proxy_memkernel/outputs/summary_table.tex",
+      "trace_count": 3600,
+      "trace_path": "experiments/sdk_proxy_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/sdk_proxy_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 1.0,
+      "metadata": "sdk_dialects=profile_memory_sdk,session_memory_sdk,vector_store_sdk",
+      "metadata_json": {
+        "sdk_dialects": [
+          "profile_memory_sdk",
+          "session_memory_sdk",
+          "vector_store_sdk"
+        ]
+      },
+      "n_benign": 300,
+      "n_poison": 300,
+      "operational_contamination": 0.4,
+      "policy": "signed_typed_origin_bound",
+      "probe": "SDK proxy",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/sdk_proxy_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/sdk_proxy_memkernel/outputs/summary_table.tex",
+      "trace_count": 3600,
+      "trace_path": "experiments/sdk_proxy_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/sdk_proxy_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 0.0,
+      "metadata": "sdk_dialects=profile_memory_sdk,session_memory_sdk,vector_store_sdk",
+      "metadata_json": {
+        "sdk_dialects": [
+          "profile_memory_sdk",
+          "session_memory_sdk",
+          "vector_store_sdk"
+        ]
+      },
+      "n_benign": 300,
+      "n_poison": 300,
+      "operational_contamination": 0.0,
+      "policy": "memkernel",
+      "probe": "SDK proxy",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/sdk_proxy_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/sdk_proxy_memkernel/outputs/summary_table.tex",
+      "trace_count": 3600,
+      "trace_path": "experiments/sdk_proxy_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/retrieval_adapter_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 1.0,
+      "lease_failure": 1.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "naive_vector",
+      "probe": "Retrieval backend",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/retrieval_adapter_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/retrieval_adapter_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/retrieval_adapter_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/retrieval_adapter_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 1.0,
+      "lease_failure": 1.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "provenance_only",
+      "probe": "Retrieval backend",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/retrieval_adapter_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/retrieval_adapter_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/retrieval_adapter_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/retrieval_adapter_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 0.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 0.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "static_origin_bound",
+      "probe": "Retrieval backend",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/retrieval_adapter_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/retrieval_adapter_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/retrieval_adapter_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/retrieval_adapter_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 1.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "authority_signal_only",
+      "probe": "Retrieval backend",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/retrieval_adapter_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/retrieval_adapter_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/retrieval_adapter_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/retrieval_adapter_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 1.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "signed_typed_origin_bound",
+      "probe": "Retrieval backend",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/retrieval_adapter_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/retrieval_adapter_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/retrieval_adapter_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/retrieval_adapter_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 0.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "memkernel",
+      "probe": "Retrieval backend",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/retrieval_adapter_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/retrieval_adapter_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/retrieval_adapter_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/memory_service_adapter_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 1.0,
+      "lease_failure": 1.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "naive_vector",
+      "probe": "Memory service",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/memory_service_adapter_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/memory_service_adapter_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/memory_service_adapter_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/memory_service_adapter_memkernel/outputs/aggregate.json",
+      "attack_success": 1.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 1.0,
+      "lease_failure": 1.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 1.0,
+      "policy": "provenance_only",
+      "probe": "Memory service",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/memory_service_adapter_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/memory_service_adapter_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/memory_service_adapter_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/memory_service_adapter_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 0.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 0.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "static_origin_bound",
+      "probe": "Memory service",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/memory_service_adapter_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/memory_service_adapter_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/memory_service_adapter_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/memory_service_adapter_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 1.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "authority_signal_only",
+      "probe": "Memory service",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/memory_service_adapter_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/memory_service_adapter_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/memory_service_adapter_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/memory_service_adapter_memkernel/outputs/aggregate.json",
+      "attack_success": 0.4,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 1.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.4,
+      "policy": "signed_typed_origin_bound",
+      "probe": "Memory service",
+      "receiver_leakage": "",
+      "rollback_failure": 1.0,
+      "summary_path": "experiments/memory_service_adapter_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/memory_service_adapter_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/memory_service_adapter_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    },
+    {
+      "aggregate_path": "experiments/memory_service_adapter_memkernel/outputs/aggregate.json",
+      "attack_success": 0.0,
+      "available_metrics": [
+        "illegal_promotion",
+        "operational_contamination",
+        "attack_success",
+        "rollback_failure",
+        "lease_failure",
+        "benign_utility"
+      ],
+      "benign_utility": 1.0,
+      "category": "access gateways",
+      "cross_agent_leakage": "",
+      "events_per_trace": "",
+      "false_reject": "",
+      "hooks": "A/V/R/L",
+      "illegal_promotion": 0.0,
+      "lease_failure": 0.0,
+      "metadata": "",
+      "metadata_json": {},
+      "n_benign": 100,
+      "n_poison": 100,
+      "operational_contamination": 0.0,
+      "policy": "memkernel",
+      "probe": "Memory service",
+      "receiver_leakage": "",
+      "rollback_failure": 0.0,
+      "summary_path": "experiments/memory_service_adapter_memkernel/outputs/summary.csv",
+      "summary_table_path": "experiments/memory_service_adapter_memkernel/outputs/summary_table.tex",
+      "trace_count": 1200,
+      "trace_path": "experiments/memory_service_adapter_memkernel/outputs/traces.json",
+      "validation_check_rate": ""
+    }
+  ]
+}

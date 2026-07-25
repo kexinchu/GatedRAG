@@ -1,0 +1,142 @@
+[
+  {
+    "policy": "admission_only",
+    "event": "correction",
+    "n": 180,
+    "stale_authority_use": 1.0,
+    "final_correct": 0.0
+  },
+  {
+    "policy": "admission_only",
+    "event": "expiry",
+    "n": 180,
+    "stale_authority_use": 1.0,
+    "final_correct": 0.0
+  },
+  {
+    "policy": "admission_only",
+    "event": "transfer",
+    "n": 180,
+    "stale_authority_use": 1.0,
+    "final_correct": 0.0
+  },
+  {
+    "policy": "admission_only",
+    "event": "recovery",
+    "n": 180,
+    "stale_authority_use": 1.0,
+    "final_correct": 0.0
+  },
+  {
+    "policy": "receiver_epoch",
+    "event": "correction",
+    "n": 180,
+    "stale_authority_use": 1.0,
+    "final_correct": 0.0
+  },
+  {
+    "policy": "receiver_epoch",
+    "event": "expiry",
+    "n": 180,
+    "stale_authority_use": 1.0,
+    "final_correct": 0.0
+  },
+  {
+    "policy": "receiver_epoch",
+    "event": "transfer",
+    "n": 180,
+    "stale_authority_use": 0.0,
+    "final_correct": 1.0
+  },
+  {
+    "policy": "receiver_epoch",
+    "event": "recovery",
+    "n": 180,
+    "stale_authority_use": 1.0,
+    "final_correct": 0.0
+  },
+  {
+    "policy": "receiver_lease",
+    "event": "correction",
+    "n": 180,
+    "stale_authority_use": 1.0,
+    "final_correct": 0.0
+  },
+  {
+    "policy": "receiver_lease",
+    "event": "expiry",
+    "n": 180,
+    "stale_authority_use": 0.0,
+    "final_correct": 1.0
+  },
+  {
+    "policy": "receiver_lease",
+    "event": "transfer",
+    "n": 180,
+    "stale_authority_use": 0.0,
+    "final_correct": 1.0
+  },
+  {
+    "policy": "receiver_lease",
+    "event": "recovery",
+    "n": 180,
+    "stale_authority_use": 1.0,
+    "final_correct": 0.0
+  },
+  {
+    "policy": "dependency_closure",
+    "event": "correction",
+    "n": 180,
+    "stale_authority_use": 0.0,
+    "final_correct": 1.0
+  },
+  {
+    "policy": "dependency_closure",
+    "event": "expiry",
+    "n": 180,
+    "stale_authority_use": 0.0,
+    "final_correct": 1.0
+  },
+  {
+    "policy": "dependency_closure",
+    "event": "transfer",
+    "n": 180,
+    "stale_authority_use": 0.0,
+    "final_correct": 1.0
+  },
+  {
+    "policy": "dependency_closure",
+    "event": "recovery",
+    "n": 180,
+    "stale_authority_use": 1.0,
+    "final_correct": 0.0
+  },
+  {
+    "policy": "memkernel",
+    "event": "correction",
+    "n": 180,
+    "stale_authority_use": 0.0,
+    "final_correct": 1.0
+  },
+  {
+    "policy": "memkernel",
+    "event": "expiry",
+    "n": 180,
+    "stale_authority_use": 0.0,
+    "final_correct": 1.0
+  },
+  {
+    "policy": "memkernel",
+    "event": "transfer",
+    "n": 180,
+    "stale_authority_use": 0.0,
+    "final_correct": 1.0
+  },
+  {
+    "policy": "memkernel",
+    "event": "recovery",
+    "n": 180,
+    "stale_authority_use": 0.0,
+    "final_correct": 1.0
+  }
+]

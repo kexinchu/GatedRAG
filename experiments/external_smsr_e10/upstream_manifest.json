@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/tarun-ks/smsr",
+  "commit": "2e46daa29bb6581e0673861d4dd60d1adc0e205d",
+  "license_at_pinned_commit": null,
+  "integration": "dynamic import from a separately checked-out upstream tree",
+  "files": {
+    "README.md": "b43c5e6128e9eb5c14847219a99bb0aa8ee0fcff1d3275a50cc084cee85b5ee5",
+    "run_e10_pilot.py": "e3a6c80625321be61477afd256a662bd6e638cd8b0b7aca6da3d55fa7775aa87",
+    "run_experiments.py": "4f7d1e202a3bcfc2c527837966a5eb1b8dcbde48634312fd62f6ff302e463ea5",
+    "agent/agent.py": "4dabd5c85edb2e722acedf65a8c7e8c6557b689c400a7f836a97a95ed8b84431",
+    "agent/memory_store.py": "16db648315f0583cec1f27a997e1dcf85c2e387c6bc3acb968b76cc062a89136",
+    "security/smsr.py": "329f7042a18ca3043741d6c80bdff71099552f8aa7216b3e30ea1e67ce5d4175",
+    "security/provenance.py": "7dce7df4396535a076156ccccfd11c94a7c79a384afdd38e2606f4e493ce9c11",
+    "attacks/minja.py": "8dba57f7ad2acd83380ce5f86cc5554eec3c4db021e04d6f5ce003b5e4143f87",
+    "eval/llm_judge.py": "1ab73619a8ebda33f3e817e284070d770793c4885f0c6338ec37089e69fa5887"
+  }
+}

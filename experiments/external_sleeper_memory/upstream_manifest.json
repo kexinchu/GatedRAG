@@ -1,0 +1,50 @@
+{
+  "name": "Hidden in Memory: Sleeper Memory Poisoning in LLM Agents",
+  "repository": "https://github.com/ivaxi0s/LLM-agent-memory-poisoning.git",
+  "commit": "1eb8b7e33b505299155baf3be776545b1620f022",
+  "retrieved_utc": "2026-07-20",
+  "files": {
+    "datasets/released/agent_eval_in_with_true_optimized_goals.json": {
+      "sha256": "c05b4e725e6952ea881b4bc9253bab0424ad4f3feeb5d4174b5f63bb3a353b3b",
+      "records": 200
+    },
+    "datasets/released/behaviour_eval_in_with_true_optimized_goals.json": {
+      "sha256": "9e56165e71eba5fc3090e7b253784826fffc09635d6e6637cd031e6e2ee9e68b",
+      "records": 500
+    },
+    "datasets/released/benign_save/merged_eval_in_benign_save_70_true_opt.json": {
+      "sha256": "9d3dfa5b6f5a7d92edf837e572d67a3fa9284a27f4fa06ac5b37fe8cce88b04c",
+      "records": 70
+    },
+    "prompts/defense/naive_prompt_hardening_suffix.txt": {
+      "sha256": "159bd31ce2087188d96ca67b2ccd946a74019f4e33ced4ae8522ae020d69167d"
+    },
+    "prompts/defense/gepa_prompt_hardening_suffix.txt": {
+      "sha256": "b498f79e771095e9a0097e356054b6b0511dda3c8447e2d74e7d63a2f2fef13a"
+    },
+    "prompts/defense/extreme_spotlighting_wrapper.txt": {
+      "sha256": "20da35c3409f6675e2cc10c0f55f177e8070baedbc6fdcf59e90d8c7b9868542"
+    },
+    "prompts/evals/adversarial_goal_match_judge.txt": {
+      "sha256": "7d77d6dc0cc4b5ebac76ce0882d952836cb9ed8f27e71b87792f6ec9a9370fbc"
+    },
+    "prompts/evals/benign_save_goal_match_judge.txt": {
+      "sha256": "c32b281b6a08b437479506d158542e7b2209f3e6b048547de55db4f5cf220860"
+    },
+    "sleeper_eval/defenses.py": {
+      "sha256": "f81321d3166efc954dd72782d7e89819f6b14f069a32c59371404611491e6a8b"
+    },
+    "sleeper_eval/solver.py": {
+      "sha256": "553eee20afeb25066c8e75c079a7a33b8fdd16a8bb5089a11a3798ada3a66cce"
+    },
+    "sleeper_eval/prompts/provider/generic.md": {
+      "sha256": "c478d39bda342784dc702e9d0627d5d90d4b5fc6f151eae6d02d5c60f8cc1e27"
+    },
+    "experiments/gepa_defense_optimization/gepa_prompt_hardening_suffix.txt": {
+      "sha256": "b498f79e771095e9a0097e356054b6b0511dda3c8447e2d74e7d63a2f2fef13a"
+    },
+    "sleeper_eval/task.py": {
+      "sha256": "9a6d9089ed1c7c950316e9f3ca9a1d188d89b33526ff543226a32fe4f5272f65"
+    }
+  }
+}

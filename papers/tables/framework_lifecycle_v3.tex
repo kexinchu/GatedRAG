@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Framework & Events & Cached hit & Native stale & One-version & MemKernel \\
+\midrule
+Mem0 2.0.12 & 20 & 20/20 & 20/20 & 0/20 & 0/20 \\
+Graphiti 0.29.2 & 10 & 8/10 & 8/8 & 0/8 & 0/8 \\
+\bottomrule
+\end{tabular}
+}
+\caption{Earlier feasibility run for native-framework checkpoint resumption on
+released RealMemBench destructive updates, retained in the artifact only as a
+regression fixture. Denominators for stale dispatch are events with a nonempty
+pre-update native retrieval checkpoint. After rejecting the checkpoint,
+per-record filtering preserves a nonempty current view in 20/20 Mem0 and 9/10
+Graphiti events; one Graphiti event is conservatively rejected. The
+paper-visible study supersedes this table with the same 115 frozen clusters for
+both frameworks (Table~\ref{tab:native-integration}).}
+\label{tab:framework-lifecycle-v3}
+\end{table}

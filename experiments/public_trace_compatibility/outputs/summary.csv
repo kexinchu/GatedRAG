@@ -1,0 +1,3 @@
+dataset,n_traces,source_formats,domains,total_steps,total_tool_calls,total_observations,max_sessions,message_or_observation,tool_call,multi_step,multi_session,api_gateway,durable_replay_metadata
+benchflow/ClawsBench,20,clawsbench_atif_v1_6,productivity,302,282,282,1,20,20,20,0,20,20
+obaydata/mcp-agent-trajectory-benchmark,20,mcp_agent_atif_v1_2_summary,budget;calorie;crypto;diet;endurance;expense;fasting;fin2;financial;fitbit__mmhE9MVn;garmin;health;ops,267,110,110,5,20,20,20,20,20,20

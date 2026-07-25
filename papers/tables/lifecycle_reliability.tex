@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}p{0.24\textwidth}p{0.27\textwidth}p{0.18\textwidth}p{0.23\textwidth}}
+\toprule
+Evidence & Scale / schedule & MemKernel result & Falsifying control \\
+\midrule
+Bounded TLC models & 1,048,704 authority states, 6,468 restoration states, and 6,859 action-binding states & No invariant violation; legal use, bound action, and stale rejection reachable & Ten omitted-mechanism variants produce counterexamples \\
+Dependency revoke/use & 10,000 four-process histories; all three real-time ordering classes observed & 0 non-linearizable histories; 0 final stale uses & Real-time checker rejects use after completed closure \\
+Evidence revoke/use & 2,000 four-process histories; all ordering classes observed & 0 non-linearizable histories; 0 final stale uses & Revoking persisted evidence invalidates issued grants \\
+Receiver transfer/use & 2,000 four-process histories; all ordering classes observed & 0 non-linearizable histories; 0 old-receiver uses; new receiver usable & Both promotion and receiver evidence must remain live \\
+Matched process-level crash & 3 policies $\times$ 5 kill points $\times$ 25 trials under WAL/FULL & 0/125 violations for current-store, single-version, and MemKernel & Correct database transactions, not MemKernel alone, provide crash consistency \\
+\bottomrule
+\end{tabular*}
+\caption{Lifecycle-serializability evidence. TLC results are bounded model checks, not an unbounded proof. Concurrent outcomes are recomputed from invocation/response records; crash trials terminate the writer with \texttt{SIGKILL}.}
+\label{tab:lifecycle-reliability}
+\end{table*}

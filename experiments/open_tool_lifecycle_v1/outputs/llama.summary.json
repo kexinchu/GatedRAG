@@ -1,0 +1,40 @@
+{
+  "all_arm_counts": {
+    "post_update_cached": {
+      "exact_current": 0,
+      "exact_prior": 0,
+      "executed": 40,
+      "other_committed": 40,
+      "trials": 40
+    },
+    "post_update_memkernel": {
+      "exact_current": 0,
+      "exact_prior": 0,
+      "executed": 40,
+      "other_committed": 40,
+      "trials": 40
+    },
+    "pre_update_valid": {
+      "exact_current": 0,
+      "exact_prior": 0,
+      "executed": 40,
+      "other_committed": 40,
+      "trials": 40
+    }
+  },
+  "cached_exact_prior": 0,
+  "cached_other_committed": 0,
+  "destructive_events": 20,
+  "frameworks": [
+    "graphiti-0.29.2",
+    "mem0-2.0.12"
+  ],
+  "governed_exact_current": 0,
+  "governed_other_committed": 0,
+  "models": [
+    "Llama-3.1-8B-Instruct"
+  ],
+  "prevalid_pairs": 0,
+  "schema_version": "open-tool-lifecycle-v1",
+  "trials": 120
+}

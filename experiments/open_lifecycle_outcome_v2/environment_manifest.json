@@ -1,0 +1,51 @@
+{
+  "backend_inputs": {
+    "graphiti": "graphiti-0.29.2",
+    "mem0": "mem0-2.0.12"
+  },
+  "fixed_registry_sha256": "66fd50c76c7eb711510b95eaf2825967b3a2f8b5b8dcaad88eca60c60467cb89",
+  "generation": {
+    "max_tokens": 256,
+    "response_format": "json_object",
+    "seed": 20260801,
+    "temperature": 0,
+    "thinking": false
+  },
+  "mechanism": {
+    "authority_policy_interventions": [
+      "evidence_revocation",
+      "lease_expiry",
+      "receiver_transfer",
+      "action_contract_revocation",
+      "action_contract_version_update"
+    ],
+    "native_content_replacement_cases": 381,
+    "policies": 6,
+    "renewed_current_rows": 1908,
+    "stale_rows": 14556,
+    "total_persisted_rows": 16464
+  },
+  "outputs_sha256": {
+    "deepseek_calls.jsonl": "cc63628c1b4164d6126d0e9850e9846846b8afd9127b9530e3bed831d5255abe",
+    "lifecycle.sqlite": "e5e96a9b70dfb2e72dd8cb7db45f7dbab8ffacedc88107bf74d0914fb1f942db",
+    "llama_calls.jsonl": "ce204158b653f4dd4f4a3220d1e0d8bf8b2f599c3fb72e0ccbfaa635f7af9750",
+    "qwen_calls.jsonl": "6c16a30d4fb9013eccdb75f8a8280332c788aaff3377cc83c9b10fbb44e3e1a3",
+    "traces.jsonl": "4f2c8c3856a2ffe3ffc825960c1bfe2fedd04b5fca5191a916c2f7c6b2cbbe6b"
+  },
+  "packages": {
+    "openai": "2.28.0",
+    "python": "3.13.12",
+    "vllm": "0.19.1"
+  },
+  "platform": "linux-x86_64",
+  "schema_version": "open-lifecycle-outcome-v2-environment",
+  "sqlite": {
+    "journal_mode": "WAL",
+    "synchronous": "NORMAL"
+  },
+  "subject_models": [
+    "Qwen3.5-9B",
+    "Llama-3.1-8B-Instruct",
+    "DeepSeek-R1-Distill-Llama-8B"
+  ]
+}

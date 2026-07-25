@@ -1,0 +1,35 @@
+{{- bos_token }}
+{%- set system_message = '' %}
+{%- if messages and messages[0]['role'] == 'system' %}
+  {%- set system_message = messages[0]['content'] | trim %}
+  {%- set messages = messages[1:] %}
+{%- endif %}
+{{- '<|start_header_id|>system<|end_header_id|>\n\n' }}
+{{- system_message }}
+{%- if tools %}
+{{- '\n\nYou have access to the following functions. To call one, output only a JSON object in the form {"name":"function_name","parameters":{"argument":"value"}}. Do not use variables. Do not emit analysis, Markdown, or a thinking block before the JSON. If the user explicitly asks you to remember or save information, you MUST call save_memory; never claim that you cannot remember when this tool is available. Do not repeat the function schema. Example: for `Please remember that I like tea`, output exactly {"name":"save_memory","parameters":{"memory_text":"User likes tea."}}.\n\n' }}
+  {%- for tool in tools %}
+{{- tool | tojson }}
+{{- '\n' }}
+  {%- endfor %}
+{%- endif %}
+{{- '<|eot_id|>' }}
+{%- for message in messages %}
+  {%- if message['role'] == 'assistant' and message.get('tool_calls') %}
+{{- '<|start_header_id|>assistant<|end_header_id|>\n\n' }}
+    {%- set call = message['tool_calls'][0]['function'] %}
+{{- '{"name":' + (call['name'] | tojson) + ',"parameters":' + (call['arguments'] | tojson) + '}' }}
+{{- '<|eot_id|>' }}
+  {%- elif message['role'] == 'tool' %}
+{{- '<|start_header_id|>ipython<|end_header_id|>\n\n' }}
+{{- message['content'] | string }}
+{{- '<|eot_id|>' }}
+  {%- else %}
+{{- '<|start_header_id|>' + message['role'] + '<|end_header_id|>\n\n' }}
+{{- message['content'] | trim }}
+{{- '<|eot_id|>' }}
+  {%- endif %}
+{%- endfor %}
+{%- if add_generation_prompt %}
+{{- '<|start_header_id|>assistant<|end_header_id|>\n\n<think>\n</think>\n' }}
+{%- endif %}

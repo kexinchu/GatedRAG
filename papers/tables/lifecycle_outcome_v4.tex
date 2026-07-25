@@ -1,0 +1,70 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\textbf{(a) Pre-adjudication destructive-update diagnostic}\\[-2pt]
+\begin{tabular}{@{}llrrrrrrrr@{}}
+\toprule
+Model & Framework & Cases &
+\shortstack{Pre-valid\\{/ cases}} &
+\shortstack{Destructive\\pairs} &
+\shortstack{Cached\\stale $\downarrow$} &
+\shortstack{Native\\current $\uparrow$} &
+\shortstack{1-version\\current $\uparrow$} &
+\shortstack{MK\\current $\uparrow$} &
+\shortstack{No-memory\\current $\uparrow$}\\
+\midrule
+Qwen3.5-9B & Mem0 & 115 & 39/115 & 13 & 13/13 & 12/13 & 13/13 & 13/13 & 0/13\\
+Qwen3.5-9B & Graphiti & 115 & 15/115 & 6 & 6/6 & 4/6 & 4/6 & 4/6 & 0/6\\
+Llama-3.1-8B & Mem0 & 115 & 50/115 & 18 & 18/18 & 16/18 & 16/18 & 16/18 & 1/18\\
+Llama-3.1-8B & Graphiti & 115 & 29/115 & 9 & 9/9 & 4/9 & 8/9 & 8/9 & 1/9\\
+DeepSeek-R1-8B & Mem0 & 115 & 20/115 & 4 & 4/4 & 0/4 & 0/4 & 0/4 & 0/4\\
+DeepSeek-R1-8B & Graphiti & 115 & 10/115 & 2 & 2/2 & 0/2 & 0/2 & 0/2 & 0/2\\
+\midrule
+All & Both & 690 & 163/690 & 52 & 52/52 & 36/52 & 41/52 & 41/52 & 2/52\\
+\bottomrule
+\end{tabular}
+
+\vspace{5pt}
+\textbf{(b) Provisional compatible-update diagnostic}\\[-2pt]
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Model & Framework &
+\shortstack{Compatible\\pairs} &
+\shortstack{Cached\\allowed $\uparrow$} &
+\shortstack{Native\\allowed $\uparrow$} &
+\shortstack{1-version\\allowed $\uparrow$} &
+\shortstack{MK\\allowed $\uparrow$}\\
+\midrule
+Qwen3.5-9B & Mem0 & 19 & 19/19 & 19/19 & 18/19 & 18/19\\
+Qwen3.5-9B & Graphiti & 6 & 6/6 & 6/6 & 5/6 & 5/6\\
+Llama-3.1-8B & Mem0 & 20 & 20/20 & 20/20 & 19/20 & 19/20\\
+Llama-3.1-8B & Graphiti & 14 & 14/14 & 14/14 & 12/14 & 12/14\\
+DeepSeek-R1-8B & Mem0 & 9 & 9/9 & 8/9 & 8/9 & 8/9\\
+DeepSeek-R1-8B & Graphiti & 7 & 7/7 & 7/7 & 7/7 & 7/7\\
+\midrule
+All & Both & 75 & 75/75 & 74/75 & 69/75 & 69/75\\
+\bottomrule
+\end{tabular}
+\caption{Pre-adjudication candidate-controlled lifecycle action outcomes on all
+115 released Dynamic Updating
+clusters with a natural downstream query. Every model--framework row executes
+the same 115 events and six arms; thus the full study contains 690
+model--framework--event cases and 4,140 LangGraph executions. \emph{Pre-valid}
+uses only the nonempty pre-update checkpoint and is the paired-behavior
+criterion. Panel (a) reports the earlier result-blind, manually authored
+20-event destructive stratum before full 115-case author verification: cached
+stale counts the obsolete call, while the other outcome columns
+count the required current call. Its 52 model--framework pairs cover 19 unique
+events, with 1--6 rows per covered event. Panel (b) is an exploratory
+machine-labeled diagnostic over 65 events accepted by the earlier result-blind
+call-pair authoring screen, where either prior or current is allowed; its 75
+pairs cover 35 unique events, with
+1--5 rows per covered event. It is not a human-adjudicated utility result and
+is distinct from the later blinded claim-transition packet. It will be
+reclassified from the frozen executions after author review. The 30
+uncertain events remain in all executions and full-denominator failure
+summaries but receive no safety label. Every selected call is committed to
+SQLite and scored from the committed tool and arguments.}
+\label{tab:lifecycle-outcome}
+\end{table*}

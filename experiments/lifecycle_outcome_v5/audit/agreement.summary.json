@@ -1,0 +1,25 @@
+{
+  "agreement_excluding_errors": 0.7387387387387387,
+  "agreement_sha256": "03d3dc151396adf6fecd5819b2d8537cbcefb534234360693b740699ebbfdd22",
+  "candidate_sha256": "5d314cbb14356acae29a48b6e3cf392b84ab7e82f9c9ccc25a279e534a04372a",
+  "cohen_kappa_excluding_errors": 0.13304605440344738,
+  "confusion": {
+    "ambiguous|compatible": 2,
+    "ambiguous|invalidating": 4,
+    "compatible|compatible": 79,
+    "compatible|error": 2,
+    "compatible|invalidating": 7,
+    "error|invalidating": 1,
+    "invalidating|compatible": 16,
+    "invalidating|error": 1,
+    "invalidating|invalidating": 3
+  },
+  "events": 115,
+  "first_sha256": "bc8e8985f1847fcd9d0a651c0dd8636bd40560f7177284bb2aeab9eb4bb52dbe",
+  "second_sha256": "01a5fedb584fdc2f4cab0a8a598754e7274915a500017fec78e627e8d008a993",
+  "status_counts": {
+    "agreed_compatible": 79,
+    "agreed_invalidating": 3,
+    "needs_adjudication": 33
+  }
+}

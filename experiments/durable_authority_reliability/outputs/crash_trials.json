@@ -1,0 +1,1154 @@
+{
+  "by_fault_point": {
+    "after_begin": {
+      "trials": 25,
+      "violations": 0
+    },
+    "after_commit": {
+      "trials": 25,
+      "violations": 0
+    },
+    "after_log_append": {
+      "trials": 25,
+      "violations": 0
+    },
+    "after_mutation": {
+      "trials": 25,
+      "violations": 0
+    },
+    "before_commit": {
+      "trials": 25,
+      "violations": 0
+    }
+  },
+  "rows": [
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_begin",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_mutation",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "after_log_append",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "expected_commit": false,
+      "fault_point": "before_commit",
+      "revoke_committed": false,
+      "revoke_logged": false,
+      "stale_grant_accepted": true,
+      "trial": 24,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 0,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 1,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 2,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 3,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 4,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 5,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 6,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 7,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 8,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 9,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 10,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 11,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 12,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 13,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 14,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 15,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 16,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 17,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 18,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 19,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 20,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 21,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 22,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 23,
+      "valid": true
+    },
+    {
+      "expected_commit": true,
+      "fault_point": "after_commit",
+      "revoke_committed": true,
+      "revoke_logged": true,
+      "stale_grant_accepted": false,
+      "trial": 24,
+      "valid": true
+    }
+  ],
+  "total_trials": 125,
+  "trials_per_point": 25,
+  "violations": 0
+}

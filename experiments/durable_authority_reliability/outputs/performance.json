@@ -1,0 +1,268 @@
+{
+  "contention": [
+    {
+      "clients": 1,
+      "operations": 100,
+      "round_trip": {
+        "median_ms": 0.298504,
+        "n": 100,
+        "p95_ms": 0.446727,
+        "p99_ms": 0.985238
+      },
+      "synchronous": "NORMAL",
+      "throughput_ops_s": 480.517
+    },
+    {
+      "clients": 4,
+      "operations": 400,
+      "round_trip": {
+        "median_ms": 0.313652,
+        "n": 400,
+        "p95_ms": 0.470809,
+        "p99_ms": 79.754495
+      },
+      "synchronous": "NORMAL",
+      "throughput_ops_s": 731.955
+    },
+    {
+      "clients": 8,
+      "operations": 800,
+      "round_trip": {
+        "median_ms": 0.327657,
+        "n": 800,
+        "p95_ms": 0.494315,
+        "p99_ms": 102.246264
+      },
+      "synchronous": "NORMAL",
+      "throughput_ops_s": 867.633
+    },
+    {
+      "clients": 1,
+      "operations": 100,
+      "round_trip": {
+        "median_ms": 66.987125,
+        "n": 100,
+        "p95_ms": 92.374625,
+        "p99_ms": 191.967148
+      },
+      "synchronous": "FULL",
+      "throughput_ops_s": 14.623
+    },
+    {
+      "clients": 4,
+      "operations": 400,
+      "round_trip": {
+        "median_ms": 66.813412,
+        "n": 400,
+        "p95_ms": 100.306314,
+        "p99_ms": 217.061929
+      },
+      "synchronous": "FULL",
+      "throughput_ops_s": 14.904
+    },
+    {
+      "clients": 8,
+      "operations": 800,
+      "round_trip": {
+        "median_ms": 234.340059,
+        "n": 800,
+        "p95_ms": 2643.999129,
+        "p99_ms": 9830.118001
+      },
+      "synchronous": "FULL",
+      "throughput_ops_s": 9.286
+    }
+  ],
+  "dependency_scaling": [
+    {
+      "depth": 1,
+      "median_ms": 0.63315,
+      "n": 20,
+      "p95_ms": 0.657735,
+      "p99_ms": 0.665986,
+      "repeats": 20
+    },
+    {
+      "depth": 4,
+      "median_ms": 0.94355,
+      "n": 20,
+      "p95_ms": 0.970432,
+      "p99_ms": 0.973836,
+      "repeats": 20
+    },
+    {
+      "depth": 16,
+      "median_ms": 1.858157,
+      "n": 20,
+      "p95_ms": 2.129811,
+      "p99_ms": 2.161252,
+      "repeats": 20
+    },
+    {
+      "depth": 64,
+      "median_ms": 6.443722,
+      "n": 20,
+      "p95_ms": 6.580039,
+      "p99_ms": 6.697033,
+      "repeats": 20
+    }
+  ],
+  "direct_logged_latency": [
+    {
+      "logged_revoke": {
+        "median_ms": 0.057076,
+        "n": 200,
+        "p95_ms": 0.08205,
+        "p99_ms": 0.095659
+      },
+      "logged_write": {
+        "median_ms": 0.072396,
+        "n": 200,
+        "p95_ms": 0.108935,
+        "p99_ms": 0.189905
+      },
+      "read": {
+        "median_ms": 0.016378,
+        "n": 200,
+        "p95_ms": 0.017963,
+        "p99_ms": 0.033681
+      },
+      "samples": 200,
+      "synchronous": "NORMAL"
+    },
+    {
+      "logged_revoke": {
+        "median_ms": 33.407962,
+        "n": 200,
+        "p95_ms": 50.08401,
+        "p99_ms": 115.755891
+      },
+      "logged_write": {
+        "median_ms": 33.445076,
+        "n": 200,
+        "p95_ms": 50.235148,
+        "p99_ms": 150.644075
+      },
+      "read": {
+        "median_ms": 0.055489,
+        "n": 200,
+        "p95_ms": 0.076834,
+        "p99_ms": 0.082373
+      },
+      "samples": 200,
+      "synchronous": "FULL"
+    }
+  ],
+  "operation_latency": [
+    {
+      "commit": {
+        "median_ms": 0.160377,
+        "n": 200,
+        "p95_ms": 0.330303,
+        "p99_ms": 0.566945
+      },
+      "consume_grant": {
+        "median_ms": 0.099894,
+        "n": 200,
+        "p95_ms": 0.209906,
+        "p99_ms": 0.248624
+      },
+      "issue_grant": {
+        "median_ms": 0.105742,
+        "n": 200,
+        "p95_ms": 0.222155,
+        "p99_ms": 0.360229
+      },
+      "propose": {
+        "median_ms": 0.101247,
+        "n": 200,
+        "p95_ms": 0.221579,
+        "p99_ms": 33.310911
+      },
+      "revoke": {
+        "median_ms": 0.177901,
+        "n": 200,
+        "p95_ms": 0.375517,
+        "p99_ms": 138.251199
+      },
+      "samples": 200,
+      "synchronous": "NORMAL"
+    },
+    {
+      "commit": {
+        "median_ms": 33.402044,
+        "n": 200,
+        "p95_ms": 50.022825,
+        "p99_ms": 83.564852
+      },
+      "consume_grant": {
+        "median_ms": 33.38693,
+        "n": 200,
+        "p95_ms": 50.014596,
+        "p99_ms": 66.855187
+      },
+      "issue_grant": {
+        "median_ms": 33.391939,
+        "n": 200,
+        "p95_ms": 41.772765,
+        "p99_ms": 99.314504
+      },
+      "propose": {
+        "median_ms": 33.360967,
+        "n": 200,
+        "p95_ms": 49.966014,
+        "p99_ms": 83.441767
+      },
+      "revoke": {
+        "median_ms": 33.404984,
+        "n": 200,
+        "p95_ms": 58.308735,
+        "p99_ms": 113.889389
+      },
+      "samples": 200,
+      "synchronous": "FULL"
+    }
+  ],
+  "recovery_scaling": [
+    {
+      "grant_round_trips": 0,
+      "reopen": {
+        "median_ms": 0.813623,
+        "n": 10,
+        "p95_ms": 1.116801,
+        "p99_ms": 1.116801
+      },
+      "transaction_log_rows": 2
+    },
+    {
+      "grant_round_trips": 100,
+      "reopen": {
+        "median_ms": 0.826642,
+        "n": 10,
+        "p95_ms": 1.110486,
+        "p99_ms": 1.110486
+      },
+      "transaction_log_rows": 202
+    },
+    {
+      "grant_round_trips": 1000,
+      "reopen": {
+        "median_ms": 0.808639,
+        "n": 10,
+        "p95_ms": 0.92942,
+        "p99_ms": 0.92942
+      },
+      "transaction_log_rows": 2002
+    },
+    {
+      "grant_round_trips": 5000,
+      "reopen": {
+        "median_ms": 0.816036,
+        "n": 10,
+        "p95_ms": 1.183738,
+        "p99_ms": 1.183738
+      },
+      "transaction_log_rows": 10002
+    }
+  ]
+}

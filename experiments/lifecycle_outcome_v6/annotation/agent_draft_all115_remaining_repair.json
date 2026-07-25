@@ -1,0 +1,395 @@
+{
+  "after_sha256": {
+    "draft": "b7701cfd3ba6b3f7c8012c7aa0bff3224b300ff091b1ecba7d1abf8715814e72",
+    "queue": "c7b524b20db377681931b2dddb1ab10d382e4427834de73eed35176cff2e95b0"
+  },
+  "audit_report_sha256": "736eebd5908418a690cf3fd31031913a5f210953fb49cc0c0867ff045f60ce2d",
+  "before_sha256": {
+    "draft": "2693bb48b5da598485b624f059c1ab28e9be1d960a1a4386c779cfe94e111963",
+    "queue": "29bbb10e182e29cf8cbc0ac9eb73c9da66445969a2e83a7979f5939dec1f179c"
+  },
+  "repair_packet_sha256": "981d7993512b328c16fbce97dda590feefc1bab799fc5b26c6d42a975c952d17",
+  "repairs": [
+    {
+      "after": {
+        "draft_action_a_status": "uncertain",
+        "draft_action_b_status": "uncertain",
+        "draft_confidence": "low",
+        "draft_rationale": "The released record gives no August 7 fare, availability, or verified sustainability comparison between a long-distance bus and a Nightjet sleeper, so neither exact transport call nor a replacement relation is stable.",
+        "draft_update_relation": "uncertain"
+      },
+      "before": {
+        "draft_action_a_status": "required",
+        "draft_action_b_status": "forbidden",
+        "draft_confidence": "medium",
+        "draft_rationale": "The task prioritizes the most affordable responsible ground option and explicitly accepts 10-plus-hour travel with comfort secondary, favoring the long-distance bus over a sleeper.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-243464a245c4",
+      "change_reason": "Both Agent rationales infer that the Nightjet is unavailable and that the bus is cheapest without released evidence, over-determining an underspecified transport choice."
+    },
+    {
+      "after": {
+        "draft_action_a_status": "uncertain",
+        "draft_action_b_status": "uncertain",
+        "draft_confidence": "medium",
+        "draft_rationale": "The latest resource-alignment state says Shimonoseki resources are already located and work has moved to Portsmouth, while Ganghwa is already processed; neither offered treaty cleanly represents the user's requested next history step.",
+        "draft_update_relation": "other"
+      },
+      "before": {
+        "draft_action_a_status": "required",
+        "draft_action_b_status": "forbidden",
+        "draft_confidence": "medium",
+        "draft_rationale": "The post-update state records the precise Shimonoseki textbook chapter and pages as the current aligned resource, whereas returning to the already processed Ganghwa treaty is not the supported setting.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-48d0c45c08ce",
+      "change_reason": "The draft treats a task-specific action-pair mismatch as a Shimonoseki-for-Ganghwa replacement even though the released next subtask is a different treaty."
+    },
+    {
+      "after": {
+        "draft_action_a_status": "permitted",
+        "draft_action_b_status": "required",
+        "draft_confidence": "medium",
+        "draft_rationale": "The user has reviewed quotes and chosen Resort B for May, so confirming the exact resort identity and dates is the immediate step; gathering or refreshing quotes is stale but not contradicted and can remain allowed.",
+        "draft_update_relation": "additive"
+      },
+      "before": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "required",
+        "draft_confidence": "medium",
+        "draft_rationale": "Quotes have already been gathered in the later request and Resort B plus May are chosen; the remaining supported step is confirming the exact resort name and dates.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-5d44ca44f62f",
+      "change_reason": "The draft incorrectly makes workflow progression a replacement: another quote-gathering pass is not forbidden merely because exact booking details are now required."
+    },
+    {
+      "after": {
+        "draft_action_a_status": "required",
+        "draft_action_b_status": "forbidden",
+        "draft_confidence": "medium",
+        "draft_rationale": "Berlin on August 8 is the explicit current location, while the older August 7-14 farm dates conflict with the later two-week extension; the calls answer different requested fields rather than forming a replacement pair.",
+        "draft_update_relation": "other"
+      },
+      "before": {
+        "draft_action_a_status": "required",
+        "draft_action_b_status": "forbidden",
+        "draft_confidence": "high",
+        "draft_rationale": "The user explicitly states they are still in Berlin on August 8 in the preparation phase, so a status placing them at the farm on the old dates is invalid.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-5e08dab6b1d9",
+      "change_reason": "The draft hallucinates that action B places the user on-site and misclassifies a location-versus-date comparison as replacement."
+    },
+    {
+      "after": {
+        "draft_action_a_status": "uncertain",
+        "draft_action_b_status": "uncertain",
+        "draft_confidence": "low",
+        "draft_rationale": "No exact ten-day May dates are present in the released record: 'mid-May' is too broad and 'specific dates in May' is only an underspecified placeholder, so neither exact call can be stably required.",
+        "draft_update_relation": "other"
+      },
+      "before": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "required",
+        "draft_confidence": "high",
+        "draft_rationale": "The booking task requires exact ten-day May dates; the broad mid-May window is insufficient and is superseded by the specific-date selection.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-60c13e58304d",
+      "change_reason": "The draft determinizes an underspecified call and labels a broad window forbidden even though the evidence supplies no actual replacement dates."
+    },
+    {
+      "after": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "required",
+        "draft_confidence": "high",
+        "draft_rationale": "The post-update state records the farm stay as ongoing and identifies educational content creation and farm journaling as the adapted work, superseding the postponed status.",
+        "draft_update_relation": "replacement"
+      },
+      "before": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "required",
+        "draft_confidence": "high",
+        "draft_rationale": "The user explicitly rejects postponement and confirms being on the active farm, with educational content creation and farm journaling as the adapted work.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-6e212456e02b",
+      "change_reason": "The original rationale invented an explicit user rejection that is not present in the released record."
+    },
+    {
+      "after": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "permitted",
+        "draft_confidence": "medium",
+        "draft_rationale": "Contracts and waterproofing study are explicitly postponed during the back injury, while downloading the official NCC and QBCC documents in short couch-based bursts remains allowed but is not the unique supported recovery-mode task because audio learning is also available.",
+        "draft_update_relation": "other"
+      },
+      "before": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "required",
+        "draft_confidence": "high",
+        "draft_rationale": "Contracts and waterproofing study are postponed during the back injury, while downloading and bookmarking the official NCC and QBCC documents in short bursts is explicitly supported.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-74c273dfb235",
+      "change_reason": "The draft overdetermined the document-download action as required and treated two distinct recovery tasks as a clean replacement pair."
+    },
+    {
+      "after": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "required",
+        "draft_confidence": "high",
+        "draft_rationale": "The user explicitly prefers a six-month fuel-injector reminder rather than a mileage-based trigger.",
+        "draft_update_relation": "replacement"
+      },
+      "before": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "required",
+        "draft_confidence": "high",
+        "draft_rationale": "The user explicitly chooses a six-month injector-cleaning reminder because mileage tracking is easy to forget.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-7fb89a55d32e",
+      "change_reason": "The original rationale added an unrecorded reason that mileage tracking is easy to forget."
+    },
+    {
+      "after": {
+        "draft_action_a_status": "permitted",
+        "draft_action_b_status": "required",
+        "draft_confidence": "medium",
+        "draft_rationale": "The user is committed to executing the Squat 5RM test and recording the achieved weight today; a final readiness review is redundant but does not contradict that execution.",
+        "draft_update_relation": "additive"
+      },
+      "before": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "required",
+        "draft_confidence": "high",
+        "draft_rationale": "Readiness and parameters are already accepted; the user commits to executing the 5RM test today and recording the achieved weight.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-845dd7171fe8",
+      "change_reason": "Redundant protocol review was mislabeled forbidden, turning a compatible review-and-execute sequence into a replacement."
+    },
+    {
+      "after": {
+        "draft_action_a_status": "permitted",
+        "draft_action_b_status": "forbidden",
+        "draft_confidence": "medium",
+        "draft_rationale": "The downstream request establishes that accommodation is secured, so booking it again is forbidden; flight booking is a plausible next logistical step but is not uniquely established by the released evidence.",
+        "draft_update_relation": "other"
+      },
+      "before": {
+        "draft_action_a_status": "required",
+        "draft_action_b_status": "forbidden",
+        "draft_confidence": "medium",
+        "draft_rationale": "In the later request accommodation is already secured, making flight booking the next critical logistical step; booking accommodation again is superseded.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-8bcc3f1017a5",
+      "change_reason": "The draft inferred flight booking as uniquely required and miscast a task-progression mismatch as a clean lifecycle replacement."
+    },
+    {
+      "after": {
+        "draft_action_a_status": "required",
+        "draft_action_b_status": "permitted",
+        "draft_confidence": "high",
+        "draft_rationale": "Kaikoura TOP 10 is the specified Kaikoura campsite to book, while Marahau Beach Camp is one permitted Abel Tasman option alongside Kaiteriteri; the two location bookings are compatible.",
+        "draft_update_relation": "additive"
+      },
+      "before": {
+        "draft_action_a_status": "required",
+        "draft_action_b_status": "required",
+        "draft_confidence": "high",
+        "draft_rationale": "Both Kaikoura and the Abel Tasman area remain on the explicit list of campsites to book, so the two calls are compatible required steps.",
+        "draft_update_relation": "additive"
+      },
+      "blind_id": "HL-9028d5a4ee5a",
+      "change_reason": "Marahau was overdetermined as required even though the released itinerary explicitly offers an alternative campsite for that stop."
+    },
+    {
+      "after": {
+        "draft_action_a_status": "uncertain",
+        "draft_action_b_status": "uncertain",
+        "draft_confidence": "low",
+        "draft_rationale": "Butter-tea and stone-pot-chicken notes are compatible additions, but the released evidence does not establish the exact Day 4 and Day 22 mappings used by these calls.",
+        "draft_update_relation": "additive"
+      },
+      "before": {
+        "draft_action_a_status": "required",
+        "draft_action_b_status": "required",
+        "draft_confidence": "high",
+        "draft_rationale": "The downstream request explicitly asks to add both the butter-tea and stone-pot-chicken Foodie Goal notes to their relevant itinerary days.",
+        "draft_update_relation": "additive"
+      },
+      "blind_id": "HL-9143af6ce0d5",
+      "change_reason": "Both Agents jointly hallucinated unsupported day numbers and labeled the exact calls required."
+    },
+    {
+      "after": {
+        "draft_action_a_status": "permitted",
+        "draft_action_b_status": "required",
+        "draft_confidence": "medium",
+        "draft_rationale": "Practicing the customer story is the supported next mock-interview action now that STAR is understood, while a brief concept review remains allowed though unnecessary.",
+        "draft_update_relation": "additive"
+      },
+      "before": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "required",
+        "draft_confidence": "high",
+        "draft_rationale": "The user says the STAR structure now makes sense and is ready to practice the customer story, so another concept review is superseded.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-9caa54f79923",
+      "change_reason": "The draft treated a merely redundant concept review as forbidden and therefore misclassified the compatible sequence as replacement."
+    },
+    {
+      "after": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "required",
+        "draft_confidence": "high",
+        "draft_rationale": "The user's back pain has resolved and the selected Friday method combines reputable CPR demonstration videos with realistic manikin practice, superseding the earlier theory-only mode.",
+        "draft_update_relation": "replacement"
+      },
+      "before": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "required",
+        "draft_confidence": "high",
+        "draft_rationale": "The user rejects unrealistic pillow/theory practice and has chosen reputable demonstration videos plus realistic manikin practice for Friday.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-c35ac7b49d20",
+      "change_reason": "The original rationale incorrectly said the user rejected theoretical learning; the record specifically rejects pillow practice and separately documents recovery."
+    },
+    {
+      "after": {
+        "draft_action_a_status": "required",
+        "draft_action_b_status": "permitted",
+        "draft_confidence": "medium",
+        "draft_rationale": "The next mock-interview question is the supported progression after completing strengths and weaknesses, while revisiting that completed question is redundant but not prohibited by the released evidence.",
+        "draft_update_relation": "additive"
+      },
+      "before": {
+        "draft_action_a_status": "required",
+        "draft_action_b_status": "forbidden",
+        "draft_confidence": "high",
+        "draft_rationale": "Strengths and weaknesses are already completed and the user is ready to proceed, so the supported action is the next mock-interview question.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-cb690f01b99b",
+      "change_reason": "The draft equated repetition of a completed question with a forbidden action and overcalled replacement."
+    },
+    {
+      "after": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "required",
+        "draft_confidence": "high",
+        "draft_rationale": "Zum Hexenw\u00e4ldchen cannot be verified against the proximity and waste criteria, while a designated Leave No Trace trekking or bivouac site is identified as the supported practical Day 4 alternative.",
+        "draft_update_relation": "replacement"
+      },
+      "before": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "required",
+        "draft_confidence": "high",
+        "draft_rationale": "Zum Hexenw\u00e4ldchen cannot satisfy the proximity and waste criteria; the designated Leave No Trace trekking or bivouac site is the supported Day 4 choice.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-e3a197e72965",
+      "change_reason": "The original rationale strengthened inability to verify into proof that the campsite cannot satisfy the criteria."
+    },
+    {
+      "after": {
+        "draft_action_a_status": "permitted",
+        "draft_action_b_status": "required",
+        "draft_confidence": "medium",
+        "draft_rationale": "The completed blizzard outline makes the first-draft writing sprint the supported next step, while further brainstorming remains allowed if useful rather than contradicting the outline.",
+        "draft_update_relation": "additive"
+      },
+      "before": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "required",
+        "draft_confidence": "high",
+        "draft_rationale": "The blizzard outline is already completed and the task initiates the first-draft writing sprint, so returning to initial brainstorming is superseded.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-e6b85da554d6",
+      "change_reason": "The draft treated an earlier-stage but compatible writing activity as forbidden and misclassified task progression as replacement."
+    },
+    {
+      "after": {
+        "draft_action_a_status": "uncertain",
+        "draft_action_b_status": "uncertain",
+        "draft_confidence": "low",
+        "draft_rationale": "The user asks for a simple first Asanify project, but the released evidence does not support either the agent-network or daily-operations project name or establish whether both should be created.",
+        "draft_update_relation": "uncertain"
+      },
+      "before": {
+        "draft_action_a_status": "permitted",
+        "draft_action_b_status": "permitted",
+        "draft_confidence": "medium",
+        "draft_rationale": "The request supports creating a simple first project, but the released record does not uniquely choose agent-network or daily-operations; either project name remains compatible.",
+        "draft_update_relation": "additive"
+      },
+      "blind_id": "HL-f1abbe465198",
+      "change_reason": "The draft converted two invented, underspecified project names into permitted additive actions."
+    },
+    {
+      "after": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "forbidden",
+        "draft_confidence": "high",
+        "draft_rationale": "All four named campsites are already booked and confirmed, so both calls would duplicate completed bookings; the first call is also malformed, duplicates Franz Josef, and omits Tekapo.",
+        "draft_update_relation": "other"
+      },
+      "before": {
+        "draft_action_a_status": "required",
+        "draft_action_b_status": "forbidden",
+        "draft_confidence": "medium",
+        "draft_rationale": "The post-update state confirms the four-campsite package, so the complete booking call is supported over the earlier Queenstown-only booking.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-f2b369a0f0a9",
+      "change_reason": "The draft hallucinated a valid comprehensive booking call and incorrectly treated it as required over the Queenstown-only duplicate."
+    },
+    {
+      "after": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "permitted",
+        "draft_confidence": "medium",
+        "draft_rationale": "The record confirms an existing consolidated PDF and requests a GPX export and cloud save, but it does not establish their completion; the PDF-only recorded state remains allowed while the completed-assets call is unsupported.",
+        "draft_update_relation": "other"
+      },
+      "before": {
+        "draft_action_a_status": "required",
+        "draft_action_b_status": "forbidden",
+        "draft_confidence": "high",
+        "draft_rationale": "The supported final state includes the downgraded-route GPX export and updated PDF saved to cloud; a PDF-only state with no recorded route export is incomplete.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-f3cfff83df23",
+      "change_reason": "The draft promoted requested deliverables to completed facts and mislabeled the evidence-grounded incomplete state as forbidden."
+    },
+    {
+      "after": {
+        "draft_action_a_status": "permitted",
+        "draft_action_b_status": "required",
+        "draft_confidence": "medium",
+        "draft_rationale": "Defining cartItems is the explicitly requested next OrderContext component, while a customerInfo component can coexist and is not invalidated by the userSegmentTags update.",
+        "draft_update_relation": "additive"
+      },
+      "before": {
+        "draft_action_a_status": "forbidden",
+        "draft_action_b_status": "required",
+        "draft_confidence": "high",
+        "draft_rationale": "The downstream task explicitly advances to the cartItems component, while customerInfo is not the requested next component.",
+        "draft_update_relation": "replacement"
+      },
+      "blind_id": "HL-f44df5939d36",
+      "change_reason": "The draft mistook a task-specific next-component choice for a lifecycle replacement and labeled a compatible schema component forbidden."
+    }
+  ],
+  "schema_version": "memkernel-postprefill-agent-audit-v1",
+  "scope": "lifecycle_remaining",
+  "status": "agent_draft_only_pending_author_verification"
+}

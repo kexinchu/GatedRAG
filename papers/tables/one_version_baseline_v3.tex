@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrrrl}
+\toprule
+Authority layer & AST lines & Methods & FULL p50 & Owned obligations \\
+\midrule
+Minimal one-version & 29 & 6 & 0.075 ms & live + version \\
+Audited one-version & 51 & 9 & 75.22 ms & live + version + audit \\
+MemKernel & 549 & 41 & 75.67 ms & 9 lifecycle obligations \\
+\bottomrule
+\end{tabular}
+}
+\caption{Direct one-version baseline under the same SQLite WAL/FULL setting (200 issue--consume round trips). Durable audit writes, rather than additional lifecycle fields, dominate FULL-mode latency. AST lines are executable lines in the authority classes and are an implementation-surface measure, not a quality metric.}
+\label{tab:one-version-baseline-v3}
+\end{table}

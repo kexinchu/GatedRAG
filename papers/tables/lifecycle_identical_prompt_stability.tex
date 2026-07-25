@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Comparison level & Agreement & Difference\\
+\midrule
+Prompt hash & 690/690 & 0/690\\
+Record count/nonempty & 690/690 & 0/690\\
+Raw response bytes & 680/690 & 10/690\\
+Parsed candidate ID & 684/690 & 6/690\\
+Candidate role & 686/690 & 4/690\\
+Committed/not committed & 686/690 & 4/690\\
+\bottomrule
+\end{tabular}
+\caption{Repeat stability for 690 separately generated one-version/MemKernel pairs with byte-identical prompts and record state at temperature zero. Ten raw responses, six parsed IDs, and four roles/commit decisions differ. This is a transport-repeatability audit, not a treatment effect or semantic comparison; machine-readable output identifies every differing event.}
+\label{tab:lifecycle-identical-prompt}
+\end{table}

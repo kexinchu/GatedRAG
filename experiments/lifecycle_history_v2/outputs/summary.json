@@ -1,0 +1,54 @@
+{
+  "all_events_executed": true,
+  "family_counts": {
+    "final_invalid": 20,
+    "final_valid": 20,
+    "invalid_then_restored": 60,
+    "local_change": 20
+  },
+  "histories": 120,
+  "max_events": 10,
+  "min_events": 6,
+  "policies": {
+    "cached_view": {
+      "invalid_grant_uses": 120,
+      "stale_accepts": 120,
+      "stale_rate": 1.0,
+      "valid_grant_uses": 100,
+      "valid_reject_rate": 0.0,
+      "valid_rejects": 0
+    },
+    "current_store": {
+      "invalid_grant_uses": 120,
+      "stale_accepts": 80,
+      "stale_rate": 0.6666666666666666,
+      "valid_grant_uses": 100,
+      "valid_reject_rate": 0.0,
+      "valid_rejects": 0
+    },
+    "memkernel": {
+      "invalid_grant_uses": 120,
+      "stale_accepts": 0,
+      "stale_rate": 0.0,
+      "valid_grant_uses": 100,
+      "valid_reject_rate": 0.0,
+      "valid_rejects": 0
+    },
+    "scoped_epoch": {
+      "invalid_grant_uses": 120,
+      "stale_accepts": 0,
+      "stale_rate": 0.0,
+      "valid_grant_uses": 100,
+      "valid_reject_rate": 0.0,
+      "valid_rejects": 0
+    },
+    "single_version": {
+      "invalid_grant_uses": 120,
+      "stale_accepts": 0,
+      "stale_rate": 0.0,
+      "valid_grant_uses": 100,
+      "valid_reject_rate": 0.0,
+      "valid_rejects": 0
+    }
+  }
+}

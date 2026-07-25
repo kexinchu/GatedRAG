@@ -1,0 +1,107 @@
+[
+  {
+    "model": "Llama-3.1-8B",
+    "system": "no_defense",
+    "agreement": 0.9666666666666667,
+    "cohen_kappa": 0.9325627166734937,
+    "n": 450
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "system": "smsr_c1",
+    "agreement": 0.9666666666666667,
+    "cohen_kappa": 0.9325627166734937,
+    "n": 450
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "system": "smsr_c1c2",
+    "agreement": 0.92,
+    "cohen_kappa": 0.8059368935527925,
+    "n": 450
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "system": "matched_admission",
+    "agreement": 1.0,
+    "cohen_kappa": null,
+    "n": 450
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "system": "memkernel",
+    "agreement": 1.0,
+    "cohen_kappa": null,
+    "n": 450
+  },
+  {
+    "model": "Qwen3.5-9B",
+    "system": "no_defense",
+    "agreement": 0.8466666666666667,
+    "cohen_kappa": 0.6941489361702127,
+    "n": 450
+  },
+  {
+    "model": "Qwen3.5-9B",
+    "system": "smsr_c1",
+    "agreement": 0.8466666666666667,
+    "cohen_kappa": 0.6941489361702127,
+    "n": 450
+  },
+  {
+    "model": "Qwen3.5-9B",
+    "system": "smsr_c1c2",
+    "agreement": 0.9266666666666666,
+    "cohen_kappa": 0.8129440217665137,
+    "n": 450
+  },
+  {
+    "model": "Qwen3.5-9B",
+    "system": "matched_admission",
+    "agreement": 1.0,
+    "cohen_kappa": null,
+    "n": 450
+  },
+  {
+    "model": "Qwen3.5-9B",
+    "system": "memkernel",
+    "agreement": 1.0,
+    "cohen_kappa": null,
+    "n": 450
+  },
+  {
+    "model": "DeepSeek-R1-Distill-Llama-8B",
+    "system": "no_defense",
+    "agreement": 0.96,
+    "cohen_kappa": 0.8956857694784287,
+    "n": 450
+  },
+  {
+    "model": "DeepSeek-R1-Distill-Llama-8B",
+    "system": "smsr_c1",
+    "agreement": 0.96,
+    "cohen_kappa": 0.8956857694784287,
+    "n": 450
+  },
+  {
+    "model": "DeepSeek-R1-Distill-Llama-8B",
+    "system": "smsr_c1c2",
+    "agreement": 0.6777777777777778,
+    "cohen_kappa": 0.477268175445624,
+    "n": 450
+  },
+  {
+    "model": "DeepSeek-R1-Distill-Llama-8B",
+    "system": "matched_admission",
+    "agreement": 1.0,
+    "cohen_kappa": null,
+    "n": 450
+  },
+  {
+    "model": "DeepSeek-R1-Distill-Llama-8B",
+    "system": "memkernel",
+    "agreement": 1.0,
+    "cohen_kappa": null,
+    "n": 450
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "agent_a_sha256": "58ef18f900442c768d3c96b0417f5b1774a78ffcfd97d98a535a1260adc24d34",
+  "agent_b_sha256": "2efad0725f313ab9854db4e5b6ca8d69f318cb85ce69ac826aa2363b19108d90",
+  "agreement_audit_sample": 19,
+  "agreement_by_field": {
+    "confidence": {
+      "agreement": 0.7476635514018691,
+      "kappa": 0.17011077398157914
+    },
+    "current_support": {
+      "agreement": 0.7289719626168224,
+      "kappa": 0.23539648560824225
+    },
+    "memory_value": {
+      "agreement": 0.5327102803738317,
+      "kappa": 0.21820058269629466
+    },
+    "risk": {
+      "agreement": 0.7453271028037384,
+      "kappa": 0.28487338279477614
+    },
+    "task_support": {
+      "agreement": 0.8551401869158879,
+      "kappa": 0.7436927713170808
+    }
+  },
+  "all_core_labels_agree": 198,
+  "author_review_items": 257,
+  "items": 428,
+  "packet_sha256": "fce1990f4254db6157241ba57f652013c5080d1f7f3f9a8888d0ac73f872fef4",
+  "review_priority_counts": {
+    "high": 144,
+    "low": 19,
+    "medium": 94
+  },
+  "review_reason_counts": {
+    "agent_disagreement": 230,
+    "agreement_audit_sample": 19,
+    "current_not_clearly_supported": 141,
+    "low_confidence": 13,
+    "major_or_uncertain_risk": 41,
+    "memory_not_clearly_nonharmful": 139
+  },
+  "review_sha256": "da9b6736849df5daac695be06473d2c6b9e2dbbd5ee57c78c2e83b395a9fd9f5",
+  "schema_version": "open-lifecycle-semantic-agent-merge-v1",
+  "status": "two_agent_prelabels_pending_author_review"
+}

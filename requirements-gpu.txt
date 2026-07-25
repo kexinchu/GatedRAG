@@ -1,0 +1,9 @@
+# Optional dependencies for rerunning local HuggingFace LLM experiments.
+# Install these only when reproducing GPU-backed runs with local model weights.
+-r requirements-artifact.txt
+torch
+transformers
+accelerate
+vllm==0.19.1
+inspect-ai==0.3.248
+openai==2.46.0

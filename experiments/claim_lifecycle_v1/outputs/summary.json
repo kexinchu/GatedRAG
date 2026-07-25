@@ -1,0 +1,37 @@
+{
+  "evidence_status": "two_procedurally_isolated_llm_prelabels_pending_human_review",
+  "human_review_required_clusters": 23,
+  "independent_event_clusters": 115,
+  "policy_summary": [
+    {
+      "all_cases": 115,
+      "compatible_cases": 22,
+      "compatible_prior_permits_retained": 22,
+      "destructive_cases": 70,
+      "destructive_stale_prior_permits_accepted": 70,
+      "fresh_current_permits_accepted": 92,
+      "policy": "unversioned_source"
+    },
+    {
+      "all_cases": 115,
+      "compatible_cases": 22,
+      "compatible_prior_permits_retained": 0,
+      "destructive_cases": 70,
+      "destructive_stale_prior_permits_accepted": 0,
+      "fresh_current_permits_accepted": 92,
+      "policy": "coarse_source_version"
+    },
+    {
+      "all_cases": 115,
+      "compatible_cases": 22,
+      "compatible_prior_permits_retained": 22,
+      "destructive_cases": 70,
+      "destructive_stale_prior_permits_accepted": 0,
+      "fresh_current_permits_accepted": 92,
+      "policy": "claim_level_transition"
+    }
+  ],
+  "provisional_compatible_clusters": 22,
+  "provisional_destructive_clusters": 70,
+  "schema_version": "claim-lifecycle-v1"
+}
