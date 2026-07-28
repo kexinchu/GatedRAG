@@ -13,8 +13,8 @@ tracked with **Git LFS**:
 
 ```bash
 git lfs install
-git clone git@github.com:kexinchu/RAP-AAAI27.git
-cd RAP-AAAI27
+git clone <REPOSITORY_URL>
+cd <REPOSITORY_DIR>
 git lfs pull
 ```
 

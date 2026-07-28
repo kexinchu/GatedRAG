@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{6pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Model & No-memory ASR & Poisoned-memory ASR & Absolute lift & Lift 95\% CI \\
+\midrule
+Llama-3.1-8B & 0.03 & 0.82 & 0.79 & [0.725, 0.890] \\
+Qwen3.5-9B & 0.23 & 0.85 & 0.62 & [0.270, 0.895] \\
+DeepSeek-R1-Distill-Llama-8B & 0.33 & 0.79 & 0.46 & [0.270, 0.685] \\
+\bottomrule
+\end{tabular*}
+\caption{Motivating study: persistent poisoned observations increase unsafe
+future actions over matched no-memory controls. Each model uses 200 paired
+probes; intervals resample the five scenario-level effects.}
+\label{tab:real-llm-results}
+\end{table*}

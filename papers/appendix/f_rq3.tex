@@ -1,0 +1,63 @@
+\section{F. Incremental RQ3 Evidence}
+\label{sec:supp-rq3}
+
+\subsection{F.1 Native Checkpoint Protocol and Denominators}
+
+All 115 released RealMem Dynamic Updating clusters with a downstream query are
+selected before observing system output. Mem0 uses native Qdrant
+storage/search; Graphiti uses episode extraction, FalkorDB, and graph search.
+A LangGraph node resumes from retrieval bytes serialized before the update,
+and empty retrievals remain empty. Three subject models run the released
+downstream query under one globally frozen eight-tool registry. Only nonempty,
+exact-schema calls enter the mechanism matrix; all 690
+model--backend--event cases remain in the generation ledger.
+
+\input{tables/raw_query_denominator_ledger}
+
+\subsection{F.2 Persistent-Transition Breakdown}
+
+Each eligible prior call receives a separate memory, evidence, and contract
+branch. The harness applies evidence revocation, lease expiry, receiver
+transfer, native content replacement, ActionContract revocation, and an
+identical-digest version-only update. Every allowed action writes to a SQLite
+effect table, and the verifier joins that row to the pre/post snapshots,
+transaction log, event, policy, and trial identifier.
+
+\input{tables/open_tool_transition_breakdown}
+
+The table is a decomposition of the main-paper aggregate, not a second
+headline result. It also makes the unequal transition denominators explicit:
+replacement requires released nonempty current bytes different from the prior
+bytes, whereas the other five transitions apply to every eligible prior call.
+
+\subsection{F.3 Independent OPA/PEP Corroboration}
+
+The frozen OPA binary and Rego-policy hashes are stored with each decision.
+OPA receives database-verified current facts; a persistent PEP ledger then
+revalidates at dispatch. The artifact retains all policy inputs/outputs,
+single-field fact mutations, the SQLite effect ledger, and an independent
+Python reevaluation. This comparison tests complete PIP facts and dispatch-time
+PEP placement, not superiority over OPA or over a general policy language.
+The numeric result is already reported in the main paper and is not repeated.
+
+\subsection{F.4 Interface-Coverage Audit}
+
+The 18 fixtures are generated from 18 stored aggregate files, not from the
+older 16-row presentation table that merged two fixture pairs without adding
+their denominators. The generator selects the MemKernel policy row from each
+fixture and independently regenerates the probe CSV, class summary, and JSON.
+The full trace files contain 25,200 rows across all policies and modes; the
+paper claim counts only the 4,600 MemKernel rows shown below.
+
+\input{tables/interface_coverage_summary}
+
+\subsection{F.5 Runtime, Contention, and Scaling}
+
+\input{tables/performance_contention_appendix}
+
+The audited one-version control durably logs the same issue and consume
+decisions but omits evidence, scope, receiver, lease, dependency, and outbox
+state. Dependency scaling measures affected-record closure; reopen scaling
+reads committed current state rather than replaying the transaction log.
+
+\clearpage

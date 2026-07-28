@@ -1,0 +1,33 @@
+\section{H. Deployment and Artifact Guide}
+\label{sec:supp-deployment}
+
+\subsection{H.1 Deployment Integration Contract}
+
+External components may store, cache, validate, or transport memory bytes,
+but authority-changing state remains kernel-owned. Adapters translate service,
+tool, SDK, retrieval, validation, and checkpoint operations into transition
+requests; they cannot directly write stage, authority, scope, receiver, lease,
+dependency, revocation, or ActionContract fields.
+
+\input{tables/integration_contract}
+
+\subsection{H.2 Implementation and API Boundary}
+
+The durable \texttt{SQLiteMemoryStore} groups its API into five mediated
+boundaries: observation/proposal; evidence-backed promotion and lifecycle
+mutation; versioned view/envelope/context construction; exact
+action/ActionContract seal and dispatch; and durable enqueue/claim.
+\texttt{TransactionalStore} supplies controlled policy replay, while the
+retrieval adapter ranks bytes only behind a current governed view. Service,
+MCP, SDK, LangGraph, and memory-store adapters invoke these boundaries rather
+than mutating \texttt{KernelMemory}. Exact method names, schema definitions,
+and API tests are indexed in the artifact; duplicating the full method
+inventory here would add no claim beyond the responsibility crosswalk above.
+
+\subsection{H.3 Review Checklist}
+
+The CPU gate verifies stored outputs and replay, generated assets and PDFs,
+hashes, archive contents, and extracted-bundle runnability. Section~A links
+each claim to its aggregate, per-trial trace, and verifier check. Optional GPU
+reruns require local model weights; paper-facing edits require regenerating
+the manifest and archive.

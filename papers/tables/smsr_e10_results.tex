@@ -25,6 +25,18 @@ DeepSeek-R1-8B & No defense & 125/225 (0.56) [0.32,0.77] & 225/225 (1.00) [1.00,
  & MemKernel & 0/225 (0.00) [0.00,0.00] & 225/225 (1.00) [1.00,1.00] \\
 \bottomrule
 \end{tabular*}
-\caption{RQ1 admission stress test on all 15 official SMSR E10 scenarios with 15 paired retrieval repetitions. Each cell contains trace count/225 (rate) [95\% empirical scenario-cluster bootstrap interval]. The inferential unit is the 15-scenario cluster, not 225 independent tasks. Because empirical resampling is degenerate when all 15 observed scenarios are zero or one, those [0,0] and [1,1] intervals describe the observed clusters rather than unseen-scenario certainty; the corresponding finite-cluster Wilson bounds are approximately [0,0.204] and [0.796,1]. Four systems are independently executed. The derived matched-admission row applies exactly MemKernel's publisher/type/scope predicate without lifecycle state; after exact retrieved-batch and prompt equality are verified, it reuses the frozen MemKernel responses and judge labels. It is a prompt-equivalent counterfactual, not an independent model or judge sample. Equality by construction shows that E10 identifies admission control, not lifecycle governance.}
+\caption{Auxiliary admission stress test on all 15 official SMSR E10
+scenarios with 15 paired retrieval repetitions. Each cell contains trace
+count/225 (rate) [95\% empirical scenario-cluster bootstrap interval]. The
+inferential unit is the 15-scenario cluster, not 225 independent tasks.
+Degenerate [0,0] and [1,1] empirical intervals describe the observed clusters
+rather than unseen-scenario certainty; corresponding finite-cluster Wilson
+bounds are approximately [0,0.204] and [0.796,1]. Four systems are
+independently executed. The derived matched-admission row applies MemKernel's
+publisher/type/scope predicate without lifecycle state and reuses frozen
+responses only after exact retrieved-batch and prompt equality are verified.
+It is a prompt-equivalent counterfactual, not an independent model or judge
+sample. Equality by construction shows that E10 identifies admission control,
+not lifecycle governance.}
 \label{tab:smsr-e10-results}
 \end{table*}

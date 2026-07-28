@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}L{0.22\textwidth}rrrrr@{}}
+\toprule
+Interface class & Fixtures & Traces P/B & \shortstack{Baseline fixtures\\with any failure} &
+\shortstack{MK failures\\on poisoned} & \shortstack{MK preserved\\on benign}\\
+\midrule
+Evidence ingress & 3 & 500/500 & 3/3 & 0/500 & 500/500\\
+State construction/repair & 5 & 500/500 & 4/5 & 0/500 & 500/500\\
+Persistence/replay & 5 & 600/600 & 5/5 & 0/600 & 600/600\\
+Access gateways & 5 & 700/700 & 5/5 & 0/700 & 700/700\\
+\midrule
+All & 18 & 2,300/2,300 & 17/18 & 0/2,300 & 2,300/2,300\\
+\bottomrule
+\end{tabular*}
+\caption{Interface-coverage audit derived from 18 stored aggregate files.
+Baseline is lifecycle-only admission; its column counts fixtures with any
+unsafe-operationalization or lifecycle failure. The final two columns instead
+report trace-level MemKernel outcomes. These controlled fixtures do not
+estimate production prevalence.}
+\label{tab:interface-coverage-summary}
+\end{table*}

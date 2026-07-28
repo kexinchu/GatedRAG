@@ -14,6 +14,7 @@ Outbox schedules & Six enqueue/claim schedules with 25 trials each, spanning rev
 Bound action effects & 10,400 byte/context/action-binding trials plus 11 conditions $\times$ 5 policies $\times$ 200 fresh stores for versioned action policy & Full capsule/permit and independent composition have 0 binding failures; MemKernel ActionContract and its independent guard have 0/1,600 policy-invalid effects and 0/600 valid rejects. Exact binding and seal-only policy fail in distinct cells.\\
 \bottomrule
 \end{tabular}
-\caption{The ordering evidence and the claim supported by each check. These are finite mechanism tests, not an unbounded refinement proof. Exact event counts, intervals, and mutation traces are in the appendix.}
+\caption{Ordering evidence and the claim supported by each check. These are
+finite mechanism tests, not an unbounded refinement proof.}
 \label{tab:ordering-evidence}
 \end{table*}

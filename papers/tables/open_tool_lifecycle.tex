@@ -22,21 +22,8 @@ MemKernel dispatch & Yes & Yes & 0/1,608 & 0/818 & 0/2,426\\
 \multicolumn{3}{r@{}}{1,908/1,908 committed effects $\uparrow$}\\
 \bottomrule
 \end{tabular}
-\caption{Raw-query authorization-effect matrix. Three models receive each
-released query with native prior memory, native current memory, and no memory
-under one globally fixed eight-tool registry; no gold answer or candidate call
-enters generation. Nonempty, schema-valid prior calls (409 of 690
-model--framework--event cases) are each crossed with five authority-policy
-transitions; 381 cases with different nonempty native current memory also
-undergo native-byte same-ID content replacement. All use six paths in one WAL SQLite
-store. Every numerator is a sandbox effect
-persisted after the transition; every denominator has a transaction trace
-proving the old authority invalid. The 318 cases with both eligible prior and
-current calls additionally receive a fresh current permit after each
-transition. Models and frameworks repeat 115 events nested in 10 personas, so
-these deterministic mechanism counts are not treated as independent semantic
-trials. The five non-replacement transitions are injected authority-policy
-interventions; only the 381 content replacements use the released native
-prior/current update, and no row is a semantic-correctness judgment.}
+\caption{Committed effects after persisted lifecycle transitions. Stale and
+fresh denominators are 2,426 and 1,908; counts are deterministic mechanism
+outcomes.}
 \label{tab:open-authority-intervention}
 \end{table*}

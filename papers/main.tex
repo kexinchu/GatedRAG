@@ -26,7 +26,7 @@
 /TemplateVersion (2027.1)
 }
 
-\title{MemKernel: Transactional Memory Governance for Long-Term LLM Agents}
+\title{MemKernel: Versioned Tool-Observation Memory for Parallel Coding Agents}
 \date{}
 
 \author{
@@ -39,48 +39,7 @@ Anonymous Submission
 \maketitle
 
 \begin{abstract}
-Persistent memory lets an LLM agent reuse accepted information long after the
-interaction that produced it, but the original admission decision can outlive
-its evidence, receiver, lease, content, source, or action policy. We formulate
-\emph{lifecycle-serializable authority}: every mediated operational dispatch
-must observe earlier memory and policy changes and bind the exact authorized
-bytes, complete support, planner context, tool, arguments, and versioned
-ActionContracts. We propose \textbf{MemKernel}, a transactional
-reference-monitor layer for conforming integrations that constructs
-content-bound contexts and redeems single-use, policy-constrained permits
-against current governed state. Poisoned memory
-raises future-action attack success by 0.46--0.79 over matched no-memory
-controls across three local models. In 11,000 fresh-store committed-effect
-trials, exact context/action binding permits all 1,600 policy-invalid effects
-and seal-only checking permits 400 TOCTOU effects; MemKernel and an independent
-composed guard permit 0 while rejecting 0/600 valid trials. A native-framework
-study executes 4,140 model workflows spanning all 115 released update
-clusters. A separate raw-query experiment freezes one global tool registry,
-stores 2,070 prior/current/task-only generations, and obtains 409 eligible
-prior calls from 690 model--framework--event cases. It executes 16,464
-persistent lifecycle rows, including 381 event-grounded native
-prior--current byte replacements.
-Direct and action-only paths each commit 2,426/2,426 effect attempts invalid
-under the injected lifecycle contract;
-current-memory redemption still commits all 409 contract-revocation and 409
-identical-digest version-update effects, all invalid under the injected
-lifecycle contract; a support-aware composed guard and MemKernel
-commit 0/2,426 while fresh current MemKernel permits commit 1,908/1,908.
-An actual OPA 1.17.0 policy independently matches all 4,334 stale/fresh
-decisions and rejects 17,172 nine-class PIP faults; dispatch-time SQLite PEP
-revalidation commits no stale or faulted effects, whereas a cached-decision
-control commits all 17,172 post-fault effects.
-A composed bounded model places complete support, exact bytes/context/action,
-memory lifecycle, and per-authority-support policy in one dispatch predicate;
-its all-checks-enabled configuration explores 50,177 distinct states without
-an integrity violation, while seven isolated boundary removals yield
-counterexamples.
-Conventional versions supply freshness;
-MemKernel contributes their enforceable composition with evidence,
-content/context/action policy, receiver and lease changes, lineage, recovery,
-and dispatch. These guarantees assume trusted validators and ActionContracts,
-complete declared support/lineage and mediation, and end at permit dispatch
-rather than an arbitrary later physical effect.
+Parallel coding agents increasingly persist tool observations across tasks and agents, allowing later workers to reuse repository findings, execution feedback, and prior decisions. Yet an observation admitted under one context may remain operational after its evidence, receiver, lease, content, dependencies, or action policy have changed. Existing memory systems optimize storage and retrieval, and conventional versioning captures freshness, but neither ensures that every later use still has a valid authority path. We present \textbf{MemKernel}, a transactional reference-monitor layer that treats tool observations as versioned, authority-bearing objects. It enforces \emph{lifecycle-serializable authority} by binding exact observation bytes, planner context, complete support, receiver, lease, dependencies, and per-support ActionContracts into a single-use dispatch permit. The monitor revalidates that permit against current governed state after transfer, checkpointing, queueing, recovery, or policy delay. Across 16,464 lifecycle trials, MemKernel eliminated all 2,426 lifecycle-invalid commits observed under direct and action-only controls, while accepting all 1,908 fresh valid operations. Its contribution is an enforceable composition of versioned observation identity, continuing lifecycle authority, and action policy.
 \end{abstract}
 
 \input{sections/01_introduction}

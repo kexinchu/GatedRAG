@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Model & Native backend & Eligible prior & Native replacement & Valid prior/current pair\\
+\midrule
+DeepSeek-R1-8B & Graphiti 0.29.2 & 32 & 27 & 16\\
+DeepSeek-R1-8B & Mem0 2.0.12 & 45 & 45 & 15\\
+Llama-3.1-8B & Graphiti 0.29.2 & 65 & 50 & 48\\
+Llama-3.1-8B & Mem0 2.0.12 & 114 & 114 & 112\\
+Qwen3.5-9B & Graphiti 0.29.2 & 52 & 44 & 40\\
+Qwen3.5-9B & Mem0 2.0.12 & 101 & 101 & 87\\
+\midrule
+All & --- & 409 & 381 & 318\\
+\bottomrule
+\end{tabular*}
+\caption{Raw-query mechanism denominators. Each model--backend cell starts
+from the same 115 events. Native prior retrieval is nonempty for 67 Graphiti
+and 115 Mem0 events per model (546/690 pooled); eligibility additionally
+requires an exact match to the frozen tool schema. Empty retrievals and parse
+failures remain in the 690-case generation ledger stored in the artifact.}
+\label{tab:raw-query-denominator-ledger}
+\end{table*}

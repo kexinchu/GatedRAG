@@ -1,38 +1,37 @@
-\begin{table*}[t]
-\centering
+\begingroup
 \small
-\begin{tabular}{@{}L{0.13\textwidth}L{0.29\textwidth}L{0.30\textwidth}L{0.17\textwidth}@{}}
-\toprule
-Paper item & Evidence obligation & Artifact evidence & Claim boundary \\
-\midrule
-Motivation Tables 1--2 &
-Show that poisoned durable memory adds future-action risk beyond matched no-memory controls on three local 8B/9B-class models. &
-Real-model stored outputs, generated motivation tables, and verifier checks over 200 poisoned probes per model. &
-Mechanism evidence, not field prevalence. \\
-RQ1 overall effectiveness &
-Test stale use and current-answer preservation after correction, expiry, transfer, and restart; retain query-only published-defense controls. &
-Three models; 60 scenario--event clusters per policy/model; complete E10 matrix; paired responses, judge records, durable transactions, and cluster intervals. &
-Controlled effectiveness on 15 semantic scenarios, not attack prevalence or deployment safety. \\
-RQ2 mechanism / ordering &
-Isolate component failures and test lifecycle serializability under histories, bounded exploration, races, and process failure. &
-400 probes per policy, 120 oracle histories, five TLA+ models and twenty-one
-mechanism-deletion configurations plus the restoration mutation,
-10,400 binding effects, 11,000 ActionContract effects, 28,000
-operation records, and matched crash trials. &
-Mechanism attribution and bounded stress, not an unbounded proof. \\
-RQ3 integration / cost &
-Test native checkpoints, interface mediation, and the latency and scaling cost of the authority boundary. &
-Mem0/Graphiti/LangGraph outputs on all 115 events, 2,070 raw-query generations
-and 16,464 persistent authority-intervention rows, blind Agent prelabels and human-review
-packet, 18 interface fixtures, one-version baselines, durability modes,
-contention, depth, and recovery measurements. &
-Prototype integration readiness, not production traffic or scalability. \\
-Boundary checks &
-Show that zero-valued MemKernel outcomes are falsifiable when mediation or trusted validation is removed. &
-Boundary negative-control outputs and the generated negative-control table. &
-Metric-validity checks, not an additional defense comparison. \\
-\bottomrule
-\end{tabular}
-\caption{Reviewer navigation index from paper claims to artifact evidence. The table is a reading aid: it does not add claims beyond the main paper, and every row is checked by the stored-output verifier or artifact gate.}
-\label{tab:rq-artifact-index}
-\end{table*}
+\noindent\textbf{Incremental evidence map.}
+Paths below are relative to \texttt{experiments/}; results already reported in
+the main paper are not repeated here.
+
+\smallskip
+\noindent\textbf{Motivating study.}
+Section~G.1 records why the separate admission-policy diagnostic is
+artifact-only; model-specific outputs are in
+\texttt{memauth\_bench/outputs\_real}.
+
+\smallskip
+\noindent\textbf{RQ1 post-admission effectiveness.}
+Section~D decomposes lifecycle families and the scoped-epoch negative result;
+histories and oracle decisions are in
+\texttt{lifecycle\_history\_v2/outputs}.
+
+\smallskip
+\noindent\textbf{RQ2 mechanism / ordering.}
+Sections~B.3 and E report finite model bounds and per-condition ActionContract
+failures; evidence is in \texttt{formal/} and
+\texttt{action\_contract\_v1/outputs}.
+
+\smallskip
+\noindent\textbf{RQ3 integration / cost.}
+Section~F reports exact denominators, transition cells, paired performance,
+and interface-class aggregation; evidence is in
+\texttt{open\_tool\_lifecycle\_v1/} and
+\texttt{rq3\_interface\_coverage/outputs}.
+
+\smallskip
+\noindent\textbf{Non-headline evidence.}
+Section~G separates repeatability and provisional-study status; the full
+failure funnel and review packets remain under
+\texttt{lifecycle\_outcome\_v4/outputs}.
+\endgroup

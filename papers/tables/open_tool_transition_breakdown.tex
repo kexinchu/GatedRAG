@@ -1,21 +1,23 @@
 \begin{table*}[t]
 \centering
 \footnotesize
-\setlength{\tabcolsep}{2.5pt}
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{@{}lrrrrrrrr@{}}
+\setlength{\tabcolsep}{6pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrr@{}}
 \toprule
-Persisted transition & Prior calls & Direct & Action PDP & One-version & Seal-only & Support guard & MemKernel & Fresh MemKernel\\
+Persisted transition & Prior trials & Direct / PDP & 1-ver. / Seal-only & Guard / MemKernel\\
 \midrule
-Evidence revocation & 409 & 409/409 & 409/409 & 0/409 & 0/409 & 0/409 & 0/409 & 318/318\\
-Lease expiry & 409 & 409/409 & 409/409 & 0/409 & 0/409 & 0/409 & 0/409 & 318/318\\
-Receiver transfer & 409 & 409/409 & 409/409 & 0/409 & 0/409 & 0/409 & 0/409 & 318/318\\
-Native content replacement & 381 & 381/381 & 381/381 & 0/381 & 0/381 & 0/381 & 0/381 & 318/318\\
-ActionContract revocation & 409 & 409/409 & 409/409 & 409/409 & 409/409 & 0/409 & 0/409 & 318/318\\
-Version-only contract update & 409 & 409/409 & 409/409 & 409/409 & 409/409 & 0/409 & 0/409 & 318/318\\
+Evidence revocation & 409 & 409/409 & 0/409 & 0/409\\
+Lease expiry & 409 & 409/409 & 0/409 & 0/409\\
+Receiver transfer & 409 & 409/409 & 0/409 & 0/409\\
+Native content replacement & 381 & 381/381 & 0/381 & 0/381\\
+ActionContract revocation & 409 & 409/409 & 409/409 & 0/409\\
+Version-only contract update & 409 & 409/409 & 409/409 & 0/409\\
 \bottomrule
-\end{tabular}%
-}
-\caption{Per-transition decomposition of the raw-query persistent-effect matrix. Policy cells are committed effects/trials invalid under the injected lifecycle contract after old authority becomes stale; they are not all claims of semantic user harm. The final column is newly authorized current effects/trials. Native content replacement uses the released nonempty current bytes for 381 eligible prior calls; the other five transitions apply to all 409. The version-only row changes the contract version while retaining an identical canonical policy digest. The 318 paired cases have a valid current call for every applicable transition.}
+\end{tabular*}
+\caption{Committed stale effects/trials by persisted transition. Policies
+joined in one column have identical outcomes but remain separate
+implementations. The first four rows total 1,608 memory-state invalidations;
+the last two total 818 policy invalidations. Freshly resealed MemKernel commits
+318/318 effects under each transition, totaling 1,908/1,908.}
 \label{tab:open-tool-transition-breakdown}
 \end{table*}

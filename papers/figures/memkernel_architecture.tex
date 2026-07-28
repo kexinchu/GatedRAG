@@ -13,124 +13,144 @@
   x=1cm,
   y=1cm,
   font=\sffamily\footnotesize,
-  >=Latex,
+  >={Stealth[length=3.2pt,width=4pt]},
   every node/.style={outer sep=0pt},
   module/.style={draw=mkNavy, line width=.65pt, rounded corners=2pt,
-                 fill=white, align=center, inner sep=3pt, minimum height=9mm},
+                 fill=white, align=center, inner sep=2.6pt, minimum height=9mm},
   context/.style={draw=mkGray, line width=.55pt, rounded corners=2pt,
-                  fill=mkGrayFill, align=center, inner sep=3pt, minimum height=9mm},
+                  fill=mkGrayFill, align=center, inner sep=2.6pt,
+                  minimum height=8mm},
   evidence/.style={module, draw=mkAmber, fill=mkAmberFill},
   authority/.style={module, fill=mkBlueFill, line width=.85pt},
   redeem/.style={module, fill=mkBlueFill, line width=.85pt},
   invalidate/.style={module, draw=mkRed, fill=mkRedFill},
   authorized/.style={module, draw=mkTeal, fill=mkTealFill},
-  authflow/.style={->, draw=mkNavy, line width=.9pt, rounded corners=2pt,
-                   shorten <=.8pt, shorten >=1.2pt},
-  byteflow/.style={->, draw=mkGray, line width=.75pt, dashed,
+  statetag/.style={font=\sffamily\tiny, text=mkAmber, align=center,
+                  inner sep=.5pt},
+  authflow/.style={->, draw=mkNavy, line width=.85pt, rounded corners=2pt,
+                   shorten <=.3pt, shorten >=.6pt},
+  stateflow/.style={->, draw=mkNavy!78, line width=.72pt,
+                    rounded corners=2pt, shorten <=.3pt, shorten >=.6pt},
+  byteflow/.style={->, draw=mkGray, line width=.72pt, dashed,
                    dash pattern=on 3pt off 2pt, rounded corners=2pt,
-                   shorten <=.8pt, shorten >=1.2pt},
-  evidenceflow/.style={->, draw=mkAmber, line width=.9pt, rounded corners=2pt,
-                       shorten <=.8pt, shorten >=1.2pt},
-  invalidflow/.style={->, draw=mkRed, line width=.9pt, rounded corners=2pt,
-                      shorten <=.8pt, shorten >=1.2pt},
-  validflow/.style={->, draw=mkTeal, line width=.9pt, rounded corners=2pt,
-                    shorten <=.8pt, shorten >=1.2pt},
-  edgelabel/.style={inner sep=.3pt, font=\sffamily\scriptsize},
+                   shorten <=.3pt, shorten >=.6pt},
+  evidenceflow/.style={->, draw=mkAmber, line width=.85pt,
+                       rounded corners=2pt, shorten <=.3pt, shorten >=.6pt},
+  invalidflow/.style={->, draw=mkRed, line width=.85pt, rounded corners=2pt,
+                      shorten <=.3pt, shorten >=.6pt},
+  validflow/.style={->, draw=mkTeal, line width=.85pt, rounded corners=2pt,
+                    shorten <=.3pt, shorten >=.6pt},
+  busfeed/.style={draw=mkNavy!78, line width=.72pt, rounded corners=2pt},
+  edgelabel/.style={inner sep=.45pt, fill=white, fill opacity=.92,
+                    text opacity=1, font=\sffamily\tiny},
   phasehead/.style={font=\sffamily\small\bfseries, text=mkNavy}
 ]
 
-% Compact phase grouping. Line style, not color alone, distinguishes byte transport.
+% Preserve the original three-stage organization, but reserve a clean header
+% band and separate routing corridors for transported bytes and current state.
 \begin{pgfonlayer}{background}
-  \fill[mkBlueFill!55] (-6.15,-2.18) rectangle (-2.45,2.08);
-  \fill[mkGrayFill]     (-2.45,-2.18) rectangle (1.40,2.08);
-  \fill[mkBlueFill!32]  (1.40,-2.18) rectangle (6.15,2.08);
+  \fill[mkBlueFill!55] (-6.45,-2.05) rectangle (-2.65,2.22);
+  \fill[mkGrayFill]     (-2.65,-2.05) rectangle (.25,2.22);
+  \fill[mkBlueFill!32]  (.25,-2.05) rectangle (6.45,2.22);
   \draw[mkNavy, line width=.9pt, rounded corners=3pt]
-    (-6.15,-2.18) rectangle (6.15,2.08);
-  \draw[mkNavy!30, line width=.45pt] (-2.45,-1.98) -- (-2.45,1.75);
-  \draw[mkNavy!30, line width=.45pt] (1.40,-1.98) -- (1.40,1.75);
+    (-6.45,-2.05) rectangle (6.45,2.22);
+  \draw[mkNavy!30, line width=.45pt] (-2.65,-1.90) -- (-2.65,1.63);
+  \draw[mkNavy!30, line width=.45pt] (.25,-1.90) -- (.25,1.63);
 \end{pgfonlayer}
 
-% Region titles.
-\node[anchor=center, font=\sffamily\small\bfseries, text=mkNavy,
-      inner sep=0pt]
-  at (0,1.87) {MemKernel authority boundary};
-\node[phasehead] at (-4.30,1.52) {1\enspace Admission};
-\node[phasehead] at (-.53,1.52) {2\enspace Governed state};
-\node[phasehead] at (3.78,1.52) {3\enspace Use};
+% One dedicated header band avoids competition with the global boundary title.
+\node[phasehead] at (-4.55,1.91) {1\enspace Admission};
+\node[phasehead] at (-1.20,1.91) {2\enspace Governed state};
+\node[phasehead] at (3.35,1.91) {3\enspace Use};
 
-% External sources.
-\node[context, text width=1.53cm] (memory) at (-7.40,.48)
-  {\textbf{Memory clients}\\[-1pt]
-   \scriptsize cache $\cdot$ checkpoint\\[-2pt]
-   \scriptsize other agents};
-\node[context, text width=1.53cm] (validator) at (-7.40,-1.08)
-  {\textbf{Trusted}\\validator};
-\node[font=\sffamily\footnotesize\bfseries, text=mkGray] at (-7.40,1.52)
-  {External sources};
+% External inputs.
+\node[context, text width=1.42cm] (memory) at (-7.55,.86)
+  {\textbf{Agent / memory}\\[-1pt]
+   \scriptsize portable bytes};
+\node[context, text width=1.42cm] (evidence) at (-7.55,-.96)
+  {\textbf{Trusted evidence}};
 
-% Admission mini-process.
-\node[module, text width=1.40cm] (candidate) at (-5.30,.46)
+% Admission: ordinary candidates cannot mint authority; Promote is evidence-gated.
+\node[module, text width=1.36cm] (candidate) at (-5.38,.45)
   {Task-local\\candidate};
-\node[evidence, text width=1.40cm, minimum height=12mm] (gate) at (-3.40,.30)
-  {\textbf{Evidence gate}\\[-1pt]
-   \scriptsize attestation\\[-2pt]
-   \scriptsize scope + receiver\\[-2pt]
-   \scriptsize lease};
+\node[evidence, inner sep=1.8pt, text width=1.38cm, minimum height=10mm]
+  (promote) at (-3.62,.45)
+  {\textbf{Promote}\\[-1pt]
+   \scriptsize evidence gate};
+\node[context, text width=1.35cm, minimum height=7mm] (trustedpolicy)
+  at (-3.85,-1.26)
+  {\textbf{Trusted policy}};
 
-% Governed record and transactional lifecycle control.
-\node[authority, text width=3.08cm, minimum height=17mm] (record) at (-.53,.46)
-  {\textbf{Authority record}\\[-1pt]
-   \scriptsize stage $\mid$ evidence $\mid$ scope $\mid$ receiver\\[-2pt]
-   \scriptsize lease $\mid$ dependencies\\[-2pt]
-   \scriptsize version $\nu$ $\mid$ content hash $h$\\[-2pt]
-   \scriptsize ActionContract $(c,\omega,d,\mathcal{S})$};
-\node[invalidate, text width=3.25cm, minimum height=8mm] (lifecycle) at (-.53,-1.37)
-  {\textbf{Lifecycle transaction}\\[-1pt]
-   \scriptsize revoke $\mid$ expire $\mid$ transfer\\[-2pt]
-   \scriptsize repair $\mid$ recover $\mid$ policy update};
+% Governed state: separate observation and policy objects.  Stacking keeps both
+% labels readable within the narrow middle phase and leaves routing gutters.
+\node[authority, inner sep=1.8pt, text width=2.60cm, minimum height=8mm]
+  (obs) at (-1.20,.55)
+  {\textbf{Observation authority} $M_m$\\[-1pt]
+   \scriptsize lifecycle-bound};
+\node[authority, inner sep=1.8pt, text width=2.60cm, minimum height=8mm]
+  (policy) at (-1.20,-.75)
+  {\textbf{ActionContract} $P_c$\\[-1pt]
+   \scriptsize call policy};
 
-% Use-time convergence and outcomes.
-\node[redeem, text width=2.10cm, minimum height=12mm] (consume) at (2.82,.46)
-  {\textbf{Context + permit}\\[-1pt]
-   \scriptsize bind all bytes/support\\[-2pt]
-   \scriptsize exact call + policy versions};
-\node[authorized, text width=1.40cm] (dispatch) at (5.23,.46)
-  {Mediated\\dispatch};
-\node[invalidate, text width=1.33cm, minimum height=8mm] (reject) at (5.23,-1.18)
+% Use: make the full bind--seal--redeem sequence explicit.
+\node[redeem, inner sep=1.8pt, text width=1.45cm, minimum height=10mm]
+  (issue) at (1.23,.45)
+  {\textbf{Issue /}\\[-1pt]
+   \textbf{Assemble}\\[-1pt]
+   \scriptsize $K(S,A)$};
+\node[module, inner sep=1.8pt, text width=.78cm, minimum height=9mm]
+  (planner) at (2.75,.45)
+  {\textbf{Plan}\\[-1pt]
+   \scriptsize exact call $a$};
+\node[redeem, inner sep=1.8pt, text width=.86cm, minimum height=10mm]
+  (seal) at (4.08,.45)
+  {\textbf{Seal}\\[-1pt]
+   \scriptsize one-use permit $p$};
+\node[authorized, inner sep=1.8pt, text width=1.20cm, minimum height=10mm]
+  (dispatch) at (5.50,.45)
+  {{\scriptsize\bfseries Dispatch}\\[-1pt]
+   \scriptsize revalidate $M_m,P_c$\\[-2pt]
+   \scriptsize + consume};
+
+% Outcomes are outside the authority boundary; the fork originates at Dispatch.
+\node[context, text width=1.34cm, minimum height=10mm] (effect) at (7.55,.72)
+  {\textbf{Effect}};
+\node[invalidate, text width=1.34cm, minimum height=8mm] (reject) at (7.55,-.72)
   {\textbf{Reject}\\[-1pt]
-   \scriptsize stale / invalid};
+   \scriptsize stale/invalid};
 
-% External authority-bearing effects.
-\node[context, text width=1.56cm, minimum height=12mm] (effect) at (7.40,.46)
-  {\textbf{Effects}\\[-1pt]
-   \scriptsize tools $\cdot$ delegation\\[-2pt]
-   \scriptsize policy $\cdot$ procedures};
-\node[font=\sffamily\footnotesize\bfseries, text=mkGray] at (7.40,1.52)
-  {External effects};
-
-% Authority path.
+% Admission and promotion.
 \draw[authflow] (memory.east) -- (candidate.west);
-\draw[authflow] (candidate.east) |- (gate.west);
-\draw[evidenceflow] (validator.east) -- ++(.42,0) -|
-  (gate.south);
-\draw[evidenceflow] (gate.east) |- (record.west);
-\draw[authflow] (record.east) --
-  node[edgelabel, text=mkNavy, above=3pt] {$\nu,h,\omega,d$} (consume.west);
+\draw[authflow] (candidate.east) -- (promote.west);
+\draw[evidenceflow] (evidence.east) -- (-5.02,-.96) --
+  (-5.02,-.52) -| (promote.south);
+\draw[evidenceflow] (promote.east) -- (obs.west);
+\draw[evidenceflow] (trustedpolicy.east) -- ++(.22,0) |- (policy.west);
 
-% Lifecycle changes are atomic and advance the authority version.
-\draw[invalidflow] (lifecycle.north) --
-  node[edgelabel, text=mkRed, right=3pt, yshift=-2pt] {$\nu{+}{+}$}
-  (record.south);
+% Transported bytes use a dedicated upper corridor and terminate at Issue.
+\draw[byteflow] (memory.north east) -- ++(.16,0) |- (-6.20,1.47) --
+  node[edgelabel, text=mkGray, midway, above=1pt] {bytes}
+  (1.23,1.47) -- (issue.north);
 
-% Transported bytes must enter the governed envelope/context path.
-\draw[byteflow] (memory.south west) -- ++(-.18,0) |- (-5.90,-1.98) --
-  (2.82,-1.98) --
-  node[edgelabel, text=mkGray, left=3pt] {enveloped bytes} (consume.south);
+% Observation authority constrains issuance.  The short direct edge avoids the
+% byte corridor and makes the two inputs to Issue visually distinct.
+\draw[stateflow] (obs.east) -- (issue.west);
+\draw[authflow] (issue.east) -- (planner.west);
+\draw[authflow] (planner.east) -- (seal.west);
+\draw[authflow] (seal.east) -- (dispatch.west);
 
-% Redemption has exactly two outcomes.
-\draw[validflow] (consume.east) -- (dispatch.west);
-\draw[invalidflow] (consume.south east) |-
-  node[edgelabel, text=mkRed, pos=.76, above=3pt] {invalid} (reject.west);
-\draw[validflow] (dispatch.east) -- (effect.west);
+% Action policy is checked at Seal through its own lower routing corridor.
+\draw[stateflow] (policy.east) -- ++(.24,0) |- (4.08,-1.24) --
+  (seal.south);
+
+% Dispatch independently rereads both current state objects before consumption.
+\coordinate (statejoin) at (.22,-1.69);
+\draw[busfeed] (obs.south east) -- ++(.04,-.10) |- (statejoin);
+\draw[busfeed] (policy.south east) -- ++(.04,-.10) |- (statejoin);
+\draw[stateflow] (statejoin) -- (5.50,-1.69) -- (dispatch.south);
+
+% Exactly two dispatch outcomes.
+\draw[validflow] (dispatch.north east) -- ++(.18,0) |- (effect.west);
+\draw[invalidflow] (dispatch.south east) -- ++(.18,0) |- (reject.west);
 
 \end{tikzpicture}

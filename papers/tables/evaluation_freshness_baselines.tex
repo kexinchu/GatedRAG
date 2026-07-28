@@ -1,23 +1,24 @@
 \begin{table*}[t]
 \centering
-\scriptsize
-\setlength{\tabcolsep}{3.5pt}
-\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}L{0.17\textwidth}rrrrL{0.24\textwidth}@{}}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}L{0.22\textwidth}rrrL{0.30\textwidth}@{}}
 \toprule
 Use-time policy &
 \shortstack{Terminal invalid\\rejected} &
 \shortstack{Pre-restoration\\grant rejected} &
 \shortstack{Receiver A--B--A\\stale rejected} &
-\shortstack{Valid uses\\accepted} &
 Policy state used at redemption\\
 \midrule
-Cached bytes & 0/20 & 0/60 & 0/40 & 100/100 & Returned bytes only\\
-Current state, no version & 20/20 & 0/60 & 20/40 & 100/100 & Current lifecycle predicates; no issuance version\\
-One per-record version & 20/20 & 60/60 & 40/40 & 100/100 & Current predicates plus one record version\\
-Separate scoped epochs & 20/20 & 60/60 & 40/40 & 100/100 & Current predicates plus a scoped epoch vector\\
-\textbf{MemKernel} & \textbf{20/20} & \textbf{60/60} & \textbf{40/40} & \textbf{100/100} & Governed contract plus one authority version\\
+Current state, no version & 20/20 & 0/60 & 20/40 & Current lifecycle predicates only\\
+One per-record version & 20/20 & 60/60 & 40/40 & Current predicates plus one record version\\
+Separate scoped epochs & 20/20 & 60/60 & 40/40 & Current predicates plus a scoped epoch vector\\
 \bottomrule
 \end{tabular*}
-\caption{Lifecycle-family decomposition of Figure 2(b). The first three result columns count correct rejection of oracle-invalid grant uses; the fourth counts correct acceptance. The 40 receiver-local attempts arise from 20 histories with two invalid uses each. Counts are controlled property cases rather than prevalence weights. The final column states the policy state exercised by this comparison.}
+\caption{Incremental decomposition of the stale-use results in main-paper
+Fig.~2(b). Cells count correct rejection of oracle-invalid grant uses. The
+scoped-epoch row is a negative result: it does not improve on a single
+per-record issuance version in these histories. The receiver column contains
+40 invalid uses from 20 A--B--A histories with two stale uses each.}
 \label{tab:lifecycle-family-breakdown}
 \end{table*}

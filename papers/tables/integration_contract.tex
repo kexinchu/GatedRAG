@@ -1,20 +1,21 @@
-\begin{table*}[t]
+\begin{center}
 \centering
-\small
-\setlength{\tabcolsep}{3.8pt}
-\renewcommand{\arraystretch}{1.08}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.19\textwidth}>{\raggedright\arraybackslash}p{0.25\textwidth}>{\raggedright\arraybackslash}p{0.24\textwidth}>{\raggedright\arraybackslash}p{0.24\textwidth}@{}}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.03}
+\begin{tabular}{@{}L{0.22\columnwidth}L{0.34\columnwidth}L{0.36\columnwidth}@{}}
 \toprule
-Client or interface & Required transition boundary & State it must not own & Artifact evidence \\
+Client & Required mediation & State it must not own \\
 \midrule
-LLM and reflection loop & \textsc{Observe}, \textsc{Propose}, \textsc{Commit}, \textsc{Promote} & Stage, authority, scope, lease, dependency, revocation & MemKernel-State and LLM proposal replay \\
-Validator or evidence service & Evidence record consumed by \textsc{Promote}, \textsc{Revoke}, or \textsc{Tick} & Operational writes or validator-free promotion & Live-validator, upstream bridge, hosted authority-service probes \\
-Retriever or vector index & \textsc{View}, content-bound envelope, and \textsc{Assemble} before operational planning & Cached top-$k$ bytes or caller-concatenated prompt as authority & Retrieval adapter, byte-substitution matrix, and retrieval-hook bypass control \\
-Memory service, MCP tool, or SDK & API calls translated into transition requests & Direct mutation of kernel-owned security fields & Memory-service, FastMCP, and SDK proxy probes \\
-Durable store or checkpoint & Log replay plus scoped envelope/context reconstruction & Persisted bytes or stale context as live authority & SQLite crash recovery, native checkpoint, and context-mutation probes \\
-Tool, queue worker, or dispatcher & \textsc{Seal} exact tool/arguments under every authority support's versioned ActionContract and redeem once through \textsc{Dispatch} & Caller digest, partial support, stale policy version, seal-only authorization, or replayed permit & Binding and ActionContract matrices, durable outbox schedules, and all-115 open SQLite commits \\
+LLM/reflection & \textsc{Observe}, \textsc{Propose}, \textsc{Promote} & Stage, authority, scope, lease, dependency, revocation \\
+Validator & Evidence consumed by promotion or revocation & Operational writes or validator-free promotion \\
+Retriever/index & \textsc{View}, envelope, and \textsc{Assemble} & Cached top-$k$ bytes as live authority \\
+Service/API & Calls translated into transition requests & Kernel-owned security fields \\
+Store/checkpoint & Log replay and governed-context reconstruction & Persisted bytes or stale context as authority \\
+Tool/worker & Exact \textsc{Seal} and single-use \textsc{Dispatch} & Partial support, stale policy, or replayed permit \\
 \bottomrule
 \end{tabular}
-\caption{Deployment integration contract for MemKernel. The table is a systems checklist, not a new result: external components may store, cache, validate, or transport memory bytes, but authority-changing state remains kernel-owned and must be reconstructed through the transition API before later operational use.}
-\label{tab:integration-contract}
-\end{table*}
+\end{center}
+\noindent\textbf{Deployment responsibility crosswalk.}
+External clients may transport bytes, but authority-changing state remains
+kernel-owned.

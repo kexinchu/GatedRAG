@@ -1,162 +1,147 @@
-% \FloatBarrier
 \section{MemKernel Design}
 \label{sec:design}
 
-\subsection{Architecture and Authority State}
-
-Consider an agent that retrieves an approved procedure and saves a checkpoint before acting. While the agent is paused, the procedure is corrected, its lease expires, or responsibility moves to another agent. The checkpoint still contains the old text. Fetching the replacement record does not stop the resumed agent from acting on the copy it already holds; the system must decide whether that copy still carries authority at the moment of use.
-
-MemKernel makes this decision by separating memory transport from operational authority. Memory bytes may be ranked, copied, cached, or checkpointed outside the kernel. To enter an authority-bearing planner context, however, the bytes must be carried in a kernel-issued envelope that binds their digest and current authority version. The resulting governed context is hashed, and the model's exact tool and canonical arguments are sealed into a single-use permit before final transactional dispatch. Authority therefore remains in current kernel state rather than traveling with bytes or a caller-supplied digest. The old procedure in the example may still be displayed in a separate historical mode, but it cannot enter the governed operational context after its state changes.
+MemKernel treats persistent bytes as transport rather than authority.
+Repository findings, procedures, and tool outputs may be copied, ranked,
+cached, transferred, or checkpointed outside the kernel, but a copy cannot
+authorize an operation by carrying old metadata with it. The design realizes
+this separation through a kernel-issued envelope that binds observation bytes
+to current lifecycle state, a governed context that records complete support
+and its informational-versus-authority roles, and a single-use permit that
+binds the exact generated call for dispatch-time revalidation
+(Figure~\ref{fig:memkernel-architecture}).
 
 \begin{figure*}[t!]
 \centering
 \input{figures/memkernel_architecture}
-\caption{MemKernel separates transport from authority across three stages.
-Admission connects a candidate to external evidence. Governed state records
-memory authority/content and a separately versioned ActionContract. At use,
-authorized envelopes form an exact context; a single-use permit binds complete
-memory and policy support plus the generated call. Lifecycle or policy
-transactions invalidate permits retained by caches, queues, or checkpoints.}
+\caption{MemKernel separates byte transport from operational authority:
+trusted promotion creates governed state, while Issue, Seal, and Dispatch
+bind and revalidate each action.}
 \label{fig:memkernel-architecture}
 \end{figure*}
 
-For each memory identifier $m$, MemKernel maintains
+\subsection{Authority Objects and Governed Contexts}
+
+For observation identifier $m$ and ActionContract identifier $c$, MemKernel
+maintains two separately versioned objects:
 \[
 \begin{aligned}
-R_m&=\langle q_m,C_m,D_m,\nu_m,h_m\rangle,\\
-C_m&=\langle a_m,E_m,\alpha_m,r_m,\ell_m\rangle,\\
+M_m&=\langle q_m,\nu_m,h_m,E_m,\alpha_m,r_m,\ell_m,D_m\rangle,\\
 P_c&=\langle \omega_c,d_c,r_c,\alpha_c,\mathcal{S}_c,z_c\rangle.
 \end{aligned}
 \]
-The lifecycle state $q_m$ distinguishes candidate, committed, operational,
-expired, and revoked records. The memory authority contract $C_m$ contains the
-authority ceiling $a_m$, persisted evidence $E_m$, operation scope $\alpha_m$,
-receiver $r_m$, and lease $\ell_m$. $D_m$ is the declared dependency set,
-$\nu_m$ is a scalar authority version, and $h_m$ is the SHA-256 digest of the
-current canonical bytes. A memory links to an ActionContract $P_c$ whose
-monotonic policy version $\omega_c$, canonical digest $d_c$, receiver/scope,
-schema map $\mathcal{S}_c$, and active bit $z_c$ are kernel-owned. The two
-contracts answer different questions: $C_m$ says whether particular bytes may
-support an operational action, while $P_c$ says which tool/argument shapes that
-support may authorize. Neither judges relevance or semantic truth.
+$M_m$ records lifecycle state $q_m$, authority version $\nu_m$, current-byte
+digest $h_m$, promotion evidence $E_m$, operation scope $\alpha_m$, receiver
+$r_m$, lease $\ell_m$, and declared dependencies $D_m$. $P_c$ records the
+ActionContract version $\omega_c$, canonical digest $d_c$, receiver and scope,
+allowed tool/argument schemas $\mathcal{S}_c$, and active bit $z_c$. The
+objects answer different questions: $M_m$ determines whether particular bytes
+may participate in an operational use, whereas $P_c$ determines which calls
+that authority-bearing support may authorize. Neither object evaluates
+semantic truth or relevance.
 
-An envelope $e=(m,\alpha,r,\nu,h,b)$ is a short-lived, self-describing use object. It contains the exact bytes $b$ while binding them to record identity, intended scope, receiver, authority version, and digest. The kernel verifies both $H(b)=h$ and $h=h_m$. Envelopes do not copy the authority contract. Possessing arbitrary bytes therefore confers no permission, and copying the version metadata onto different bytes fails the digest and store comparison.
+An envelope $e=(m,\alpha,r,\nu,h,b)$ binds exact bytes $b$ to an observation,
+scope, receiver, version, and digest. Issuance reads a governed snapshot,
+requiring both $H(b)=h$ and $h=h_m$; copying a version onto different bytes
+confers no authority. Envelopes remain short-lived transport
+objects---the current authority predicates stay in kernel-owned state.
 
-For a request $x$, \textsc{Assemble} accepts a duplicate-free set of live
-envelopes plus a trusted adapter's authority subset $A$, and returns
-$K=(x,\{e_i\},A)$ with digest $k$. Every envelope is an exact,
-lifecycle-bound informational input; only members of $A$ additionally grant
-action authority. This separates, for example, an address that supplies an
-argument from a user approval that authorizes sending to it. The model sees the
-deterministic rendering of $K$, not a caller-concatenated mixture of governed
-and historical memory. After generation, a first-time \textsc{Seal} requires every member
-of $A$ to have a compatible live ActionContract, checks the generated call
-against each schema, and persists a permit binding $k$, receiver/scope, every
-context support $(m_i,\nu_i,h_i)$, every authority-policy binding
-$(m_i,c_i,\omega_i,d_i)$, the exact tool and canonical arguments, and an
-idempotency key. \textsc{Dispatch} rereads every memory support and every
-authority contract, re-evaluates each applicable schema, and consumes the
-permit in one transaction.
-Thus a policy update between seal and dispatch invalidates the old permit even
-if bytes and generated call are unchanged. Exact binding alone is retained as
-a backwards-compatible lower-assurance API; policy-constrained dispatch uses
-\textsc{SealPolicyAction}/\textsc{DispatchPolicyAction}. A
-\texttt{policy\_required} deployment profile disables permits without a
-contract. The rule over authority supports is conjunctive: the action must
-satisfy every applicable contract. The adapter, not the LLM, assigns
-informational versus authority roles; incomplete context support or a wrong
-role assignment remains a TCB failure. Union, threshold, and delegation
-semantics are not implemented.
-An idempotent retry may return the same still-pending permit object, but it
-conveys no authority until \textsc{Dispatch} revalidates current state.
+For request $x$, \textsc{Assemble} accepts a duplicate-free support set $S$ of
+live envelopes and a trusted adapter's authority subset $A\subseteq S$. It
+returns a governed context $K=(x,S,A)$ whose deterministic rendering is shown
+to the planner. Every member of $S$ is lifecycle-bound informational input;
+only members of $A$ additionally authorize action. This distinction separates,
+for example, an address that supplies an argument from an approval that
+authorizes sending to it. The adapter, not the LLM, assigns these roles, and
+the LLM cannot add unreported memory after assembly.
 
-\subsection{Transactional Lifecycle Protocol}
+After generation, \textsc{Seal} checks the exact call against every authority
+support's current ActionContract and persists a permit. The permit
+binds the governed-context digest, receiver and scope, exact tool and canonical
+arguments, every observation support's identity/version/digest, and every
+authority support's contract identity/version/digest. \textsc{Dispatch} rereads
+all bound state, evaluates Equation~\ref{eq:authorization}, and consumes the
+permit atomically. Exact binding does not preserve authorization: a call
+can be byte-identical yet become forbidden after a policy update, and unchanged
+observation bytes can lose authority after expiry, transfer, or evidence
+withdrawal.
 
-New observations and model-generated memories enter a task-local overlay. They are invisible to global operational views, and aborting the task discards them. A commit may retain a record as evidence or answer context, but only promotion can move it into the operational state. This distinction prevents a model from converting its own output into authority through an ordinary persistence call.
+\subsection{Transactional Dispatch and Invalidation}
 
-Promotion is governed by a contract that states the requested authority, scope, receiver, validator, and optional lease. MemKernel looks up a persisted attestation and requires it to be positive, live, issued by the named validator, and bound to the same contract fields. The candidate remains non-operational if any check fails. Otherwise, one transaction writes the operational record, its dependency edges, a new version, and an audit event. The model may propose the contract, but it cannot provide the evidence that satisfies it.
+New observations and model-generated memories first enter a task-local overlay.
+Committing may retain them as non-operational evidence or answer context, but
+only \textsc{Promote} can create operational authority. Promotion requires a
+live trusted attestation bound to the requested scope, receiver, validator, and
+lease; one transaction installs the governed record, declared dependencies,
+next authority version, and audit event. A model may propose a candidate or
+action, but it cannot mint evidence, assign authority roles, or construct a
+valid permit.
 
-Retrieval does not move inside the reference monitor. A vector index or full-text engine ranks bytes as usual; MemKernel intersects candidates with a governed view read from one serialized snapshot. For each eligible record, it issues an envelope containing the current bytes, version, and digest. \textsc{Assemble} verifies all envelopes again before rendering the planner input. Immediately before an authority-bearing operation, \textsc{Dispatch} rereads every supporting $R_m$ and evaluates Equation~\ref{eq:authorization}. This serialized read is the authorization point. A permit sealed before a correction, content replacement, transfer, expiry, evidence withdrawal, or dependency invalidation fails if that transition commits before dispatch, even when the caller still holds the old bytes and planner output.
-
-Table~\ref{tab:design-transitions} summarizes immediate and delayed dispatch. The first two transitions govern records and bytes; the next three bind planner context and action; invalidation changes their validity. A sealed permit may remain pending in the durable outbox, but only \textsc{Dispatch} can consume it. Scope remains independent of relevance throughout: a committed record can support an answer without being eligible for execution.
+Retrieval and model inference remain external: an index may rank arbitrary
+bytes, but \textsc{Issue} intersects them with governed state before they enter
+an operational context. Table~\ref{tab:design-transitions} lists the checks at
+each protocol stage.
 
 \begin{table*}[t]
 \centering
 \small
-\setlength{\tabcolsep}{4.5pt}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.105\textwidth}>{\raggedright\arraybackslash}p{0.25\textwidth}>{\raggedright\arraybackslash}p{0.36\textwidth}>{\raggedright\arraybackslash}p{0.205\textwidth}@{}}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.50\textwidth}>{\raggedright\arraybackslash}p{0.30\textwidth}@{}}
 \toprule
-Transition & Preconditions & Atomic decision or state change & Consequence for use objects\\
+Stage & Bound or checked state & Security consequence\\
 \midrule
-\textsc{Promote} & Candidate is task-local; attestation is live and matches authority, scope, receiver, validator, and lease & Write operational contract, declared dependencies, next version, and audit event & Earlier candidate state conveys no authority\\
-\textsc{Issue} & Current record satisfies lifecycle, evidence, scope, receiver, lease, and dependency predicates & Read one governed snapshot and return $e=(m,\alpha,r,\nu,h,b)$ & Envelope binds exact current bytes, digest, version, scope, and receiver\\
-\textsc{Assemble} & Nonempty, duplicate-free envelopes are live and share the requested scope and receiver; trusted adapter declares nonempty $A\subseteq S$ & Revalidate bytes and authority; hash request, all envelopes, and authority roles into governed context $K$ & Caller-substituted, stale, forged, or post-assembly role-reassigned inputs fail; trusted-adapter role misclassification remains a TCB failure\\
-\textsc{Seal} & For a first-time seal, $K$ is live and the planner returns a call allowed by every authority support's live ActionContract & Persist a pending permit over $H(K)$, $H(tool,args)$, receiver, scope, all $(m,\nu,h)$ context supports, all authority $(m,c,\omega,d)$ bindings, and idempotency key & Context, action, support-set, role, or policy mutation changes the binding; retrying a pending key does not bypass dispatch revalidation\\
-\textsc{Dispatch} & Permit is pending; exact context/action/support/policy bindings match and remain live & Revalidate Equation~\ref{eq:authorization}, including every action schema; atomically consume permit and append decision & Valid action proceeds once; stale, policy-forbidden, replayed, omitted-support, or mismatched action fails\\
-\textsc{Invalidate} & A governing record, dependency, or ActionContract condition changes & Update affected lifecycle/policy state, advance affected versions, and append audit events & All envelopes or permits supporting affected state fail\\
+\textsc{Promote} & Match live evidence to requested authority, scope, receiver, validator, and lease; atomically install dependencies and the next version & Ordinary writes cannot create operational authority\\
+\textsc{Issue/Assemble} & Read current bytes and lifecycle state; bind digest, version, receiver, scope, complete support, and trusted authority roles & Stale, substituted, omitted, or role-reassigned support fails\\
+\textsc{Seal} & Check the exact generated call against every authority support's current ActionContract and persist its complete memory/policy binding & Context, action, support, or policy mutation changes the permit binding\\
+\textsc{Dispatch} & Revalidate Equation~\ref{eq:authorization}, atomically consume the pending permit, and append the decision & Only a currently authorized, unreplayed exact call proceeds\\
+\textsc{Invalidate} & Update affected lifecycle or policy state and version in the same transaction & Envelopes and permits naming earlier state become stale\\
 \bottomrule
 \end{tabular}
-\caption{MemKernel's content-to-action protocol. Byte storage, ranking, and model inference remain external. Dispatch is the last authorization point owned by MemKernel; controlling a later physical effect still requires a cooperating receiver.}
+\caption{MemKernel's content-to-action protocol. Dispatch is the final
+authorization point owned by MemKernel; later physical effects require a
+cooperating receiver.}
 \label{tab:design-transitions}
 \end{table*}
 
-\subsection{Lifecycle Changes, Recovery, and Delayed Effects}
+All authority-changing events use the same invalidation rule. Correction,
+revocation, expiry, receiver transfer, evidence withdrawal, content
+replacement, or ActionContract change updates its governing predicate and
+advances the affected version atomically. A renewal or re-promotion creates
+current state; it does not revive an envelope or permit issued for
+an earlier version. One monotonic observation version is sufficient to detect
+freshness in this protocol, while evidence, scope, receiver, lease, content,
+and dependency semantics remain explicit predicates rather than being encoded
+into the counter. Action policy is versioned separately, so even an
+identical-digest policy update invalidates an earlier permit.
 
-Every post-promotion authority change follows the \textsc{Invalidate} row of Table~\ref{tab:design-transitions}: update the governing condition and advance the affected version in the same transaction. Revocation and evidence withdrawal make a record non-operational. Lease exhaustion changes it to expired. Receiver transfer requires a new receiver-confirmation attestation and installs a contract for the new receiver. A later renewal or re-promotion creates another current version; it does not revive envelopes or permits issued for an earlier one. These events differ in policy meaning, but not in how they make cached authority stale.
+Corrections propagate through the transitive closure of declared dependencies.
+Recovery exposes either the complete state before a transaction or the
+complete state after it; reopening a store or resuming a checkpoint cannot
+synthesize current authority for old bytes. The same rule covers delayed work:
+a queue may retain a sealed permit, but a worker must redeem it against current
+state. An optional claim-granularity extension supports selective append,
+supersede, retract, and replace; because it is evaluated separately from the
+full authority path, its protocol and limitations remain in Supplementary
+Section~G.3.
 
-Corrections can affect records derived from the corrected source. MemKernel records declared dependency edges at promotion and applies invalidation to their transitive closure. The implementation uses conservative AND semantics: every declared dependency must remain live. This provides a precise repair rule without claiming semantic lineage discovery. Missing edges may leave a derivative live, while unnecessary edges may revoke too much; applications that cannot supply dependable lineage should not claim dependency-closed repair.
+\textbf{Proposition 1 (Lifecycle-serializable dispatch).}
+Under complete mediation, support closure, declared-lineage completeness, and
+atomic memory/policy updates, every successful dispatch satisfies
+Equation~\ref{eq:authorization} at its serialization point $\ell$ and observes
+every authority-changing transaction ordered before $\ell$.
 
-Record replacement can also be too coarse. A released update may supersede one
-claim while appending another independent claim to the same source. MemKernel
-therefore exposes typed claim transitions:
-\textsc{Append} creates a new immutable claim identifier without advancing
-untouched claims; \textsc{Supersede} retires selected identifiers and inserts
-successor claims; \textsc{Retract} retires selected claims; and
-\textsc{Replace} retires all active claims in the source. Claim permits bind
-the supplied claim identities, versions, content hashes, exact action, and
-single-use state. Missing explicitly requested support now fails closed, but
-semantic completeness remains a trusted-adapter/context-closure assumption.
-The trusted adapter must choose the transition type; the monitor enforces that
-declaration but does not infer whether two natural-language claims are
-compatible. This separately tested granularity prototype is not yet composed
-with the full evidence/receiver/lease/ActionContract path.
+\emph{Proof sketch.}
+If a lifecycle transition precedes $\ell$, it makes a liveness predicate false
+or advances an observation version. If a policy transition precedes $\ell$, it
+makes the sealed contract binding stale or the exact call disallowed.
+Substituting bytes, context, support, roles, receiver, scope, tool, or arguments
+breaks the permit binding, while replay makes its single-use state invalid.
+Because revalidation, permit consumption, and the audit decision share one
+transaction, an overlapping update linearizes wholly before or after $\ell$;
+dispatch cannot observe a partial transition. Supplementary Sections~B.2--B.4
+state the assumptions, finite bounds, and failure boundary; Section~E.2
+interprets the isolated counterexamples.
 
-The scalar version is intentionally modest. For each support member, dispatch only needs to know whether the permit names its current authority state, so one monotonic value per record is sufficient for freshness. Content digest, scope, receiver, evidence, lease, and dependencies remain explicit predicates rather than being encoded into the counter. Separate epochs can reveal which dimension changed, but do not strengthen this decision; RQ2 evaluates both designs.
-
-Recovery preserves the same transaction boundary. A crash before commit exposes the previous complete record, version, dependencies, permit state, and audit state; a crash after commit exposes the new complete state. Task-local overlays are not reconstructed as global authority. Reopening a store or resuming a checkpoint can therefore recover old bytes, but cannot make their obsolete envelope or permit current again.
-
-Queued actions add another delay between authorization and effect. \textsc{Seal} durably inserts a pending permit and \textsc{Dispatch} performs the final authority check when a worker redeems it. A rejected attempt cancels the permit; a successful attempt consumes it, so queue replay cannot duplicate the mediated dispatch. If revocation commits after dispatch but before a separate physical action occurs, preventing that later action still requires a receiver-side idempotent or transactional interface. The lifecycle protocol does not turn arbitrary physical effects into exactly-once transactions.
-
-\subsection{Safety Properties}
-
-\paragraph{Bound-dispatch integrity.}
-Suppose a lifecycle transition affecting any $m_i$ in a permit's support set commits before dispatch. The transition either makes a predicate in Equation~\ref{eq:authorization} false or advances $\nu_i$; the serialized dispatch rejects the permit. If no lifecycle state changes but an attacker substitutes bytes, omits a supporting memory, changes the request, tool, or arguments, changes receiver, or replays a consumed permit, a content, context, action, support, receiver, or single-use equality fails. Recovery does not alter the argument because it exposes one complete committed state rather than synthesizing a new one.
-
-\paragraph{Policy-constrained action integrity.}
-Suppose an action is sealed under ActionContract version $\omega$ and its
-contract is updated, revoked, rebound to another receiver/scope, or conflicts
-with another supporting memory before dispatch. The persisted
-$(c,\omega,d)$ binding or a current schema predicate fails, so permit
-redemption cannot succeed through the mediated path. If policy is unchanged, successful
-dispatch implies that the exact call allowed at seal is still allowed by every
-authority support at the serialization point. This is compliance with trusted,
-versioned policy---not proof that the call is semantically correct.
-
-\paragraph{Lifecycle serializability.}
-Now suppose dispatch and the lifecycle transition overlap. Atomic serialization
-orders the transition either before the revalidation-and-consumption point
-$\ell$, in which case the old permit fails, or after $\ell$, when prior
-authority may still permit it. Dispatch cannot observe an updated lifecycle
-field with an old version, a partially repaired dependency closure, or an audit
-decision detached from the context and exact action that produced it. Thus
-every successful dispatch satisfies Equation~\ref{eq:authorization} at
-$\Sigma_\ell$, with every transaction ordered before $\ell$ visible.
-
-These properties require complete context and dispatch mediation, atomic
-memory/policy version updates, context closure, compatible ActionContracts for
-every authority support, and complete declared dependencies. They establish authorization
-and byte/action/policy integrity for the supplied governed context, not
-semantic correctness of trusted evidence or policy, causal attribution over
-hidden LLM state, automatic discovery of missing lineage, protection for a
-direct bypass, or retraction of a physical effect after dispatch. The
-evaluation exercises these boundaries explicitly alongside successful cases.
+This guarantee applies only to mediated dispatch. It does not infer missing
+support or semantic lineage, correct a trusted but wrong policy, or retract a
+later physical effect.

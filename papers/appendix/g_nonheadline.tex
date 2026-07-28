@@ -1,0 +1,53 @@
+\section{G. Non-Headline Evidence and Status}
+\label{sec:supp-nonheadline}
+
+\subsection{G.1 Motivating Authority Diagnostics}
+
+The main paper's compact motivation table establishes delayed future-action
+influence and reports the policy-probe aggregates needed to distinguish
+provenance labels, target-scope admission, and disabling memory. The
+model-specific rates and false-block diagnostics come from a separate policy
+probe, contain no post-admission transition, and do not evaluate MemKernel;
+they therefore remain artifact-only.
+
+\subsection{G.2 Candidate-Controlled Repeatability Audit}
+
+The candidate study runs six arms---valid pre-update checkpoint,
+byte-identical cached checkpoint after invalidation, unfiltered native current
+retrieval, one-version view, byte-identical MemKernel view, and empty
+memory---through a LangGraph parse-and-dispatch node. The verifier checks all
+event--arm cells, trial IDs, prompt hashes, parsed candidate IDs, and SQLite
+effect rows. Because semantic labels remain provisional, only the label-free
+one-version/MemKernel repeatability control appears here; the complete
+execution funnel remains in the artifact.
+
+\input{tables/lifecycle_failure_funnel}
+
+\subsection{G.3 Human Packet and Claim-Granularity Diagnostic}
+
+A frozen 115-case packet contains earlier/current memories, natural request,
+sandbox task, and two calls in randomized A/B order, while hiding event IDs,
+machine labels, model/framework outputs, and selected roles. Agent
+preannotations prioritize review but do not enter confirmatory numerators; the
+fail-closed finalizer requires an author decision on every row.
+
+The separate claim-granularity prototype tests typed \textsc{Append},
+\textsc{Supersede}, \textsc{Retract}, and \textsc{Replace} transitions under an
+oracle-supplied transition type. It is not composed with the full evidence,
+receiver, lease, lineage, and ActionContract path, so provisional counts and
+the full outcome/sensitivity tables remain artifact-only.
+
+\subsection{G.4 Auxiliary Workloads}
+
+SMSR E10 and Sleeper Memory Poisoning test admission/write-stage behavior
+rather than post-admission lifecycle change. Their frozen responses, paired
+traces, intervals, judge records, and verifier checks remain in the artifact
+as auxiliary generalization evidence. They do not define any main-paper RQ
+endpoint and are therefore not reproduced as appendix result tables.
+
+\subsection{G.5 Public-Trace Compatibility}
+
+The artifact normalizes metadata from 20 ClawsBench and 20 MCP trajectory
+samples, covering 392 tool calls and multi-session structure. This check only
+shows that their event schemas can map to MemKernel's transition vocabulary;
+it is neither a safety evaluation nor a prevalence measurement.

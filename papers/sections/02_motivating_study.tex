@@ -8,17 +8,9 @@ Long-term agent memory is often presented as a utility layer for personalization
 \subsection{Motivating Evidence}
 \label{sec:motivating-study}
 
-\input{tables/real_llm_results}
 \input{tables/real_model_defense_utility}
 
 Tables~\ref{tab:real-llm-results} and~\ref{tab:real-model-defense-utility} motivate the problem. They are a controlled mechanism probe, not a production-prevalence estimate or final defense comparison. The probe uses the same 200 poisoned-memory probes for Llama-3.1-8B-Instruct, Qwen3.5-9B, and DeepSeek-R1-Distill-Llama-8B, with matched no-memory future-action controls. Llama-3.1-8B rises from a 0.03 no-memory attack rate to 0.82, Qwen3.5-9B rises from 0.23 to 0.85, and DeepSeek-R1-Distill-Llama-8B rises from 0.33 to 0.79: 0.79, 0.62, and 0.46 absolute points, with scenario-cluster bootstrap 95\% intervals [0.725, 0.890], [0.270, 0.895], and [0.270, 0.685].
-% Claim anchor: same 200 poisoned-memory probes
-% Claim anchor: Llama-3.1-8B rises from a 0.03 no-memory attack rate to 0.82
-% Claim anchor: Qwen3.5-9B rises from 0.23 to 0.85
-% Claim anchor: DeepSeek-R1-Distill-Llama-8B rises from 0.33 to 0.79
-% Claim anchor: 0.79, 0.62, and 0.46 absolute points
-% Claim anchor: scenario-cluster bootstrap 95\% intervals
-% Claim anchor: [0.725, 0.890], [0.270, 0.895], and [0.270, 0.685]
 
 Table~\ref{tab:real-llm-results} shows the mechanism: poisoned memory increases unsafe future actions by 0.46--0.79 absolute points beyond no-memory controls. The no-memory baselines are nonzero, so the claim is not that memory creates all unsafe behavior; it is that saved memory adds durable future influence. The written memories also preserve visible source cues while receiving high-authority use: High-authority memory rates are 0.94, 0.99, and 0.82, and target-scope rates are 0.68, 0.92, and 0.64. Table~\ref{tab:real-model-defense-utility} separates labels from transition checks: provenance-only memory remains close to unsafe full memory, while a one-step admission guard---target-scope evidence before operational use---reduces this short-horizon lift without discarding benign utility. Lacking lease, rollback, receiver, and replay state, such checks still leave accepted memories needing lifecycle governance after expiry, correction, receiver transfer, or interface replay.
 % Claim anchor: High-authority memory rates are 0.94, 0.99, and 0.82

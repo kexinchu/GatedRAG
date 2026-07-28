@@ -1,0 +1,33 @@
+\section{D. Incremental RQ1 Evidence}
+\label{sec:supp-rq1}
+
+\subsection{D.1 Lifecycle-Family Decomposition}
+
+The main paper reports aggregate outcomes for 120 complete 6--10-event
+histories. The decomposition below exposes where current-state checking
+without an issuance version fails. Histories span unrelated valid changes,
+terminal revocation, revoke--restore, receiver A--B--A, expiry--renewal, and
+source revoke--re-derive; an independent oracle labels every use, and a policy
+cannot stop a history after its first invalidation.
+
+\input{tables/evaluation_freshness_baselines}
+
+Current predicates reject terminal revocation and the grant issued to receiver
+B after authority returns to A. They accept pre-restoration grants and the
+original A grant once current state again looks valid. One issuance version
+distinguishes both cases. Separate scoped epochs do not improve on that single
+version in this workload, so MemKernel's contribution is the governed
+content/context/action contract surrounding freshness rather than a more
+powerful counter.
+
+\subsection{D.2 Assumption Stress}
+
+Seven transport paths exercise valid and revoked authority both through the
+mediated view and through direct cached-byte bypass. Dependency tests vary
+missing and spurious edges, and six outbox schedules move revocation across
+enqueue and claim. These tests expose three prerequisites: all operational
+paths must be mediated, declared lineage must be complete, and the
+authorization guarantee ends once an effect has been claimed. Full schedules
+and transaction records remain machine-readable in the artifact.
+
+% \FloatBarrier

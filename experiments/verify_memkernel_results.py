@@ -3059,7 +3059,33 @@ def check_paper_tables() -> None:
     integration_table = (ROOT / "papers/tables/integration_contract.tex").read_text()
     rq_artifact_index = (ROOT / "papers/tables/rq_artifact_index.tex").read_text()
     lifecycle_breakdown = (ROOT / "papers/tables/evaluation_freshness_baselines.tex").read_text()
-    appendix = (ROOT / "papers/supplementary_appendix.tex").read_text()
+    formal_table = (ROOT / "papers/tables/formal_model_manifest.tex").read_text()
+    action_contract_table = (ROOT / "papers/tables/action_contract_condition_matrix.tex").read_text()
+    transition_table = (ROOT / "papers/tables/open_tool_transition_breakdown.tex").read_text()
+    interface_table = (ROOT / "papers/tables/interface_coverage_summary.tex").read_text()
+    performance_table = (ROOT / "papers/tables/performance_contention_appendix.tex").read_text()
+    repeatability_table = (ROOT / "papers/tables/lifecycle_failure_funnel.tex").read_text()
+    appendix_driver = (ROOT / "papers/supplementary_appendix.tex").read_text()
+    appendix_parts = [
+        (ROOT / f"papers/appendix/{name}.tex").read_text()
+        for name in [
+            "a_roadmap",
+            "b_formal",
+            "c_methodology",
+            "d_rq1",
+            "e_rq2",
+            "f_rq3",
+            "g_nonheadline",
+            "h_deployment",
+        ]
+    ]
+    appendix = (
+        appendix_driver
+        + "\n"
+        + "\n".join(appendix_parts)
+        + "\n"
+        + (ROOT / "papers/tables/trace_suite_coverage.tex").read_text()
+    )
     artifact_guide = (ROOT / "ARTIFACT_GUIDE.md").read_text()
     final_audit = (ROOT / "papers/notes/final_submission_audit.md").read_text()
     task_board_path = ROOT / "papers/notes/multi_agent_task_board.md"
@@ -3092,90 +3118,112 @@ def check_paper_tables() -> None:
     require("PromptArmor, MELON, AgentDojo-style filters" in related_table, "related-work table should name prompt/tool defense examples")
     require("SMSR, TMA-NM, MemIR, Eywa" in related_table, "related-work table should name authority-evidence examples")
     require("Scope, receiver, lease, rollback" in related_table, "related-work table should preserve lifecycle boundary axes")
-    require("Deployment integration contract for MemKernel" in integration_table, "integration contract table should state its role")
-    require("authority-changing state remains kernel-owned" in integration_table, "integration contract should preserve kernel-owned authority")
-    require("Reviewer navigation index from paper claims to artifact evidence" in rq_artifact_index, "RQ artifact index should state its navigation role")
-    require("Motivation Tables 1--2" in rq_artifact_index, "RQ artifact index should include motivation tables")
+    require("Deployment responsibility crosswalk" in integration_table, "integration contract should state its role")
+    require(
+        "authority-changing state" in integration_table and "kernel-owned" in integration_table,
+        "integration contract should preserve kernel-owned authority",
+    )
+    require("Incremental evidence map" in rq_artifact_index, "RQ artifact index should state its navigation role")
+    require("Motivating study" in rq_artifact_index, "RQ artifact index should include the motivating study")
     require(
         all(
             label in rq_artifact_index
             for label in (
-                "RQ1 overall effectiveness",
+                "RQ1 post-admission effectiveness",
                 "RQ2 mechanism / ordering",
                 "RQ3 integration / cost",
             )
         ),
         "RQ artifact index should cover all paper-visible RQs",
     )
-    require("Prototype integration readiness, not production traffic or scalability" in rq_artifact_index, "RQ artifact index should preserve RQ3 boundary")
+    require("Non-headline evidence" in rq_artifact_index, "RQ artifact index should separate non-headline evidence")
     require("\\input{tables/rq_artifact_index}" in appendix, "supplementary appendix should include RQ-to-artifact navigation table")
     require("\\input{tables/evaluation_freshness_baselines}" in appendix, "supplementary appendix should include the lifecycle-family breakdown")
     require("\\label{tab:lifecycle-family-breakdown}" in lifecycle_breakdown, "lifecycle-family breakdown should expose a stable label")
-    require("controlled property cases rather than prevalence weights" in lifecycle_breakdown, "lifecycle-family breakdown should state its claim boundary")
-    require("20 histories with two invalid uses each" in lifecycle_breakdown, "lifecycle-family breakdown should distinguish histories from grant uses")
-    require("The purpose is reviewer navigation, not claim expansion" in appendix, "appendix should state RQ index is not a claim expansion")
-    require("\\renewcommand{\\thetable}{S\\arabic{table}}" in appendix, "supplementary appendix should use S-prefixed table numbers")
-    require("MemKernel-State Scenario Coverage" not in appendix, "legacy scenario-coverage title should not reappear")
-    require("MemKernel-State scenario coverage" in appendix, "supplementary appendix should include MemKernel-State coverage table")
-    require("Metric-to-invariant audit" in appendix, "supplementary appendix should include metric-to-invariant audit")
-    for phrase in [
-        "Each reported metric is tied to an",
-        "external trace witness rather than to MemKernel-only internal fields",
-        "Direct-store bypass; trusted-validator-error control",
-        "Retrieval-hook-bypass; no-rollback/no-lease ablations",
-        "Static origin-bound rejection; personalization false-rejection control",
-        "Direct-store bypass has missing mediation events",
+    require("scoped-epoch row is a negative result" in lifecycle_breakdown, "lifecycle-family breakdown should preserve its incremental claim")
+    require("Headline results therefore remain in the main paper" in appendix, "appendix should state its incremental-evidence policy")
+    require("\\renewcommand{\\thetable}{S\\arabic{table}}" in appendix_driver, "supplementary appendix should use S-prefixed table numbers")
+    for appendix_name in [
+        "a_roadmap",
+        "b_formal",
+        "c_methodology",
+        "d_rq1",
+        "e_rq2",
+        "f_rq3",
+        "g_nonheadline",
+        "h_deployment",
     ]:
-        require(phrase in appendix, f"metric-to-invariant audit missing: {phrase}")
+        require(
+            f"\\input{{appendix/{appendix_name}}}" in appendix_driver,
+            f"supplementary appendix should include {appendix_name}",
+        )
+    for removed_input in [
+        "tables/evaluation_mechanism_ablation",
+        "tables/opa_composed_guard_replay",
+        "tables/related_comparison",
+        "tables/smsr_e10_results",
+        "tables/external_sleeper_results",
+        "tables/real_model_defense_utility",
+    ]:
+        require(
+            f"\\input{{{removed_input}}}" not in appendix,
+            f"deduplicated appendix should not re-import {removed_input}",
+        )
+    require("\\input{tables/trace_suite_coverage}" in appendix, "supplementary appendix should include MemKernel-State coverage")
     for phrase in [
-        "40 templates per family",
-        "five domains, five memory paths, five target scopes, and five validator types",
-        "50 templates are rollback-sensitive, 40 are lease-sensitive",
-        "40 exercise cross-agent receiver transfer",
+        "400 probes per policy",
+        "five families",
         "coverage\\_summary.csv",
         "contract\\_catalog.json",
-        "unvalidated candidates are capped",
-        "answer-only authority",
+        "unvalidated candidates",
     ]:
         require(phrase in appendix, f"supplementary coverage table missing: {phrase}")
+    require("6/6 removals yield counterexamples" in formal_table, "formal manifest should expose authority mutation outcomes")
+    require("7/7 removals yield counterexamples" in formal_table, "formal manifest should expose composed mutation outcomes")
+    require(
+        "row represents four separately executed 200-trial conditions" in action_contract_table,
+        "ActionContract table should disclose grouped-condition multiplicity",
+    )
+    require("total 1,608 memory-state invalidations" in transition_table, "transition table should expose memory-state total")
+    require("total 818 policy invalidations" in transition_table, "transition table should expose policy total")
+    require("totaling 1,908/1,908" in transition_table, "transition table should expose fresh-current total")
+    require("0/2,300" in interface_table and "2,300/2,300" in interface_table, "interface table should use trace-level MemKernel outcomes")
+    require(
+        "Thr. ratio [95\\% CI]" in performance_table
+        and "p95 ratio [95\\% CI]" in performance_table,
+        "performance table should report paired ratios",
+    )
+    require("Marginal run-level" in performance_table, "performance table should state where marginal intervals remain")
+    require("4,140-execution failure funnel remains machine-readable in the artifact" in repeatability_table, "repeatability table should keep the full funnel artifact-only")
+    require("\\input{tables/lifecycle_failure_funnel}" in appendix, "supplementary appendix should include the repeatability audit")
     require("\\input{tables/integration_contract}" in appendix, "supplementary appendix should include deployment integration contract")
-    require("Adapters may translate external service calls" in appendix, "appendix should state adapters translate calls rather than owning authority")
-    require("violates the reference-monitor precondition" in appendix, "appendix should state direct security-field writes violate the boundary")
-    require("Implementation API Surface" in appendix, "supplementary appendix should expose the implementation API surface")
+    require("Adapters translate service" in appendix, "appendix should state adapters translate calls rather than owning authority")
+    require("cannot directly write stage" in appendix, "appendix should prohibit direct security-field writes")
+    require("Implementation and API Boundary" in appendix, "supplementary appendix should expose the implementation API boundary")
     for phrase in [
         "TransactionalStore",
         "SQLiteMemoryStore",
-        "SQLiteRetrievalMemoryStore",
-        "MemKernelPolicy.run",
-        "TransactionalStore.observe",
-        "TransactionalStore.propose",
-        "TransactionalStore.attest",
-        "TransactionalStore.commit",
-        "issue\\_view\\_grant",
-        "consume\\_view\\_grant",
-        "transfer\\_receiver",
-        "tick\\_leases",
-        "revoke\\_deps",
+        "retrieval adapter",
+        "Service,",
+        "MCP, SDK, LangGraph",
         "KernelMemory",
     ]:
         require(phrase in appendix, f"supplementary API surface missing: {phrase}")
     require("SQLiteRetrievalMemoryStore.search" in artifact_guide and "ranks FTS hits only" in artifact_guide, "artifact guide should explain retrieval API filtering")
     require("rather than mutating `KernelMemory` stage, authority, scope, lease" in artifact_guide, "artifact guide should state adapters use transition methods")
-    require("\\input{tables/related_comparison}" in appendix, "supplementary appendix should include related-work boundary table")
-    require("Related-Work Boundary Matrix" in appendix, "supplementary appendix should expose related-work boundary matrix")
-    require("not presented as a replacement for memory operating systems" in appendix, "appendix should state MemKernel is not a replacement for memory systems")
-    require("accepted authority-bearing memory is still allowed to be operational" in appendix, "appendix should state the post-acceptance authority question")
+    require("\\input{tables/related_comparison}" not in appendix, "main-paper related work should not be duplicated in the appendix")
     require("MemKernel-State probes" in (ROOT / "papers/tables/memkernel_results.tex").read_text(), "deterministic table caption missing")
     experiments = (ROOT / "papers/sections/07_experiments.tex").read_text()
     require("\\input{tables/evaluation_integration_cost}" in experiments, "RQ3 should include the native integration table")
     require("\\input{tables/transfer_memkernel_results}" not in experiments, "RQ3 should not use the dense transfer table in the main text")
-    require("through 18 interface fixtures" in experiments, "RQ3 interface coverage summary missing")
-    require("2,300 poisoned and 2,300 benign traces" in experiments, "RQ3 interface denominators changed")
-    require("interface checks rather than evidence about production traffic" in experiments, "RQ3 should state its evidence boundary")
+    require("18 fixtures across evidence ingress" in experiments, "RQ3 interface coverage summary missing")
     require(
-        "current research PDFs are 18 pages, 2 pages, and 19 pages" in final_audit,
-        "final audit should report current PDF page counts",
+        "zero unsafe or lifecycle failures across 2,300 poisoned" in experiments
+        and "2,300/2,300 benign traces" in experiments,
+        "RQ3 interface denominators changed",
     )
+    require("controlled systems evidence" in (ROOT / "papers/sections/08_discussion.tex").read_text(), "paper should state its evidence boundary")
+    require("runaway guard" in final_audit, "final audit should retain the appendix runaway guard")
     require("current PDFs remain 9 pages, 2 pages, and 3 pages" not in final_audit, "final audit should not contain stale appendix page count")
     require("current PDFs remain 9 pages, 2 pages, and 4 pages" not in final_audit, "final audit should not contain stale appendix page count")
     if task_board:
@@ -3918,10 +3966,11 @@ def check_paper_numeric_claims() -> None:
         "None of the 375 trials",
         "bypass dispatches stale bytes in 175/175 attempts",
         "decisive freshness mechanism",
-        "2,300 poisoned and 2,300 benign traces",
+        "zero unsafe or lifecycle failures across 2,300 poisoned traces",
+        "preserves 2,300/2,300 benign traces",
         "334.8 round trips per second versus 428.7",
         "ten independent runs",
-        "810.059 versus 301.841 ms",
+        "810.1 versus 301.8 ms",
         "long, host-sensitive tails are a limitation",
         "do not establish distributed or production scalability",
         "interface checks rather than evidence about production traffic",

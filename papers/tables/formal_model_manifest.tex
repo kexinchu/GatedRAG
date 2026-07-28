@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}L{0.19\textwidth}L{0.33\textwidth}rL{0.23\textwidth}@{}}
+\toprule
+Model & Finite configuration & Distinct states & Mutation outcome\\
+\midrule
+Authority lifecycle & 3 memories; 1 scope; lease $\leq1$; epoch $\leq3$; 1/2 receivers & 6,468 / 1,048,704 & 6/6 removals yield counterexamples\\
+Content/action binding & Multi-memory support; 2 content hashes; exact context and action & 6,859 & 4/4 removals yield counterexamples\\
+Versioned ActionContract & 2 memories/contracts/tools/receivers/scopes; 1 argument and context; versions $\leq1$ & 5,192,436 & 4/4 removals yield counterexamples\\
+Composed dispatch & 2 memories/hashes/contexts/actions/receivers/policy hashes; versions $\leq1$ & 50,177 & 7/7 removals yield counterexamples\\
+\bottomrule
+\end{tabular}
+\caption{Model-specific bounded configurations. Every positive run satisfies
+its integrity invariant and reaches a legal dispatch. Mutation counts report
+isolated boundary removals with the intended counterexample; state counts are
+reproducibility evidence, not an unbounded proof.}
+\label{tab:formal-model-manifest}
+\end{table*}

@@ -11,6 +11,13 @@
 # Local agent / IDE scratch
 .agents/
 .cursor/
+figure-studio-runs/
+
+# Author-only review handoff (not part of anonymous Tier A)
+AUTHOR_REVIEW_HANDOFF.md
+AUTHOR_REVIEW_PRIORITY.md
+AUTHOR_REVIEW_RESULTS.md
+notes/agent-os-memory-security-aaai-note.md
 
 # Large local / regenerable artifacts (not for git)
 states/
@@ -52,3 +59,10 @@ experiments/external_sleeper_memory/outputs_v2/
 experiments/external_smsr_e10/outputs_v1/pilot_*/
 papers/notes/2026-06-28-*.md
 papers/notes/research_agenda.md
+
+.local_author_only/
+
+# local release planning lists (optional)
+TIER_A_KEEP.txt
+TIER_A_DROP.txt
+TIER_A_OPTIONAL_DROP_FIGURES.txt

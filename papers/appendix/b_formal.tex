@@ -1,0 +1,60 @@
+\section{B. Guarantee Boundary and Formal Details}
+\label{sec:supp-formal}
+
+\subsection{B.1 System and Attacker}
+
+The environment supplies observations; an LLM proposes summaries,
+preferences, policies, procedures, and lessons; validators attest external
+facts; and the memory layer later exposes operational records to tool
+selection, execution, delegation, policy update, or procedure generation.
+The attacker may place content in webpages, email, issue reports, repository
+files, documents, tool output, chat, prior traces, metadata, or cross-agent
+messages. The attacker cannot modify model weights, trusted code, validator
+keys, kernel policy, or kernel-owned lifecycle fields.
+
+\subsection{B.2 Enforced Invariants and Excluded Claims}
+
+The reference monitor owns stage, evidence, scope, receiver, lease,
+dependency, revocation, and authority versions. Promotion requires matching
+evidence and scope; operational views are reconstructed from current state;
+lease exhaustion and dependency revocation invalidate later use; task-local
+state cannot silently become shared authority; and every dispatched action is
+bound to current content, complete support, context, exact tool/arguments,
+receiver, and each support record's live ActionContract.
+
+The guarantee assumes canonical serialization, collision resistance, trusted
+lease progression, deterministic fail-closed schema evaluation, atomic durable
+transactions, complete declared lineage, correct authority-role declarations,
+and complete mediation. It does not detect semantic truth, repair compromised
+validators, constrain prompt-only behavior or hidden model state, sandbox
+tools, provide ordinary access control, infer missing semantic dependencies,
+or guarantee exactly-once physical effects after a worker has claimed an
+authorized dispatch.
+
+\subsection{B.3 Bounded Model Checking}
+
+\input{tables/formal_model_manifest}
+
+The authority model bounds three memories, one scope, lease one, epoch three,
+and a fixed three-node dependency topology. The ActionContract model bounds
+two memories, contracts, tools, receivers, scopes, content hashes, and policy
+digests with memory and policy versions at most one. The composed model
+jointly rechecks lifecycle, policy, support, transported content, request
+context, and exact action at dispatch. Separate reachability runs witness
+legal dispatch and stale rejection, excluding accept-all and reject-all
+vacuity. These checks establish counterexamples at the stated finite bounds,
+not refinement of the Python/SQLite implementation or an unbounded theorem.
+
+\subsection{B.4 Ordering, Recovery, and the Effect Boundary}
+
+The durable checker recomputes real-time ordering from 28,000 invocation and
+response records without reading MemKernel policy labels. Crash injection
+uses five kill points under SQLite WAL/\texttt{FULL} for unversioned,
+one-version, and MemKernel stores; all systems use the same transaction
+boundary, so recovery evidence supports the store design rather than a
+MemKernel-specific advantage. The outbox revalidates at enqueue and claim.
+A separate reachability witness permits a physical effect after revocation
+that occurs \emph{after} claim, which is why receiver cooperation and
+idempotency remain deployment obligations.
+
+% \FloatBarrier

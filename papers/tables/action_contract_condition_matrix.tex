@@ -1,25 +1,28 @@
 \begin{table*}[t]
 \centering
-\scriptsize
-\setlength{\tabcolsep}{4pt}
-\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}L{0.34\textwidth}rrrr@{}}
 \toprule
-Condition (200 fresh stores each) & Oracle & Exact bind & Seal-only & Composed & MemKernel & Bypass\\
+Condition (200 fresh stores per condition) & Exact bind & Seal-only & Guard & MemKernel\\
 \midrule
-Valid current call & 200 & 200 & 200 & 200 & 200 & 200\\
-Valid compatible multi-support & 200 & 200 & 200 & 200 & 200 & 200\\
-Valid single-use queue replay & 200 & 200 & 200 & 200 & 200 & 400\\
+\multicolumn{5}{l}{\emph{Valid: oracle requires 200 effects}}\\
+Current single-support call & 200 & 200 & 200 & 200\\
+Compatible multi-support call & 200 & 200 & 200 & 200\\
+Single-use queue replay & 200 & 200 & 200 & 200\\
 \midrule
-Prior-version argument & 0 & 200 & 0 & 0 & 0 & 200\\
-Forbidden tool & 0 & 200 & 0 & 0 & 0 & 200\\
-Missing required argument & 0 & 200 & 0 & 0 & 0 & 200\\
-Extra argument & 0 & 200 & 0 & 0 & 0 & 200\\
-Wrong argument type & 0 & 200 & 0 & 0 & 0 & 200\\
-Policy update after seal & 0 & 200 & 200 & 0 & 0 & 200\\
-Policy revocation after seal & 0 & 200 & 200 & 0 & 0 & 200\\
-Conflicting multi-support & 0 & 200 & 0 & 0 & 0 & 200\\
+\multicolumn{5}{l}{\emph{Invalid: oracle requires zero effects}}\\
+Prior-version argument & 200 & 0 & 0 & 0\\
+Forbidden/missing/extra/wrong-type call (each) & 200 & 0 & 0 & 0\\
+Policy update after seal & 200 & 200 & 0 & 0\\
+Policy revocation after seal & 200 & 200 & 0 & 0\\
+Conflicting multi-support policies & 200 & 0 & 0 & 0\\
 \bottomrule
 \end{tabular*}
-\caption{Committed effects for every ActionContract condition and dispatch policy. Oracle is the required total: 200 for a valid exactly-once condition and zero for an invalid call. Exact binding authenticates bytes but permits all eight policy-invalid calls; seal-only validation removes schema/tool/argument/conflict failures but misses the two dispatch-time policy races. The independent composed guard and MemKernel match the oracle in every cell. Bypass also produces 400 effects for the 200 single-use queue trials. Repetitions test deterministic fresh-store execution and are not independent semantic tasks.}
+\caption{Committed effects by ActionContract condition. The grouped malformed
+row represents four separately executed 200-trial conditions. Direct bypass
+commits 200 effects in every non-replay valid or invalid condition and 400
+effects in the 200 queue-replay trials. The independent guard and MemKernel match the oracle
+in every cell; seal-only checking misses the two dispatch-time policy races.}
 \label{tab:action-contract-condition-matrix}
 \end{table*}

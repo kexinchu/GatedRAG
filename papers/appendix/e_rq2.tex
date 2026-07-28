@@ -1,0 +1,32 @@
+\section{E. Incremental RQ2 Evidence}
+\label{sec:supp-rq2}
+
+\subsection{E.1 ActionContract Condition Matrix}
+
+The policy-constrained experiment crosses 11 conditions with five dispatch
+paths and 200 fresh SQLite stores per cell. Valid conditions are a current
+single-support call, compatible multi-support call, and single-use queue
+replay. Invalid calls contain an old argument, forbidden tool, missing or
+extra field, wrong type, policy update or revocation after seal, or conflicting
+support policies. Scoring rereads committed rows from a real tool-effect table.
+
+\input{tables/action_contract_condition_matrix}
+
+The condition matrix separates authentication from authorization. Exact
+content/context/action equality still permits policy-invalid calls, while
+seal-only authorization misses two dispatch-time races. The independent
+support-aware guard and MemKernel evaluate every authority support against
+current contract identity, version, digest, receiver, scope, active state, and
+schema at dispatch.
+
+\subsection{E.2 Counterexample Interpretation}
+
+The main paper reports the aggregate component-removal and composed-model
+results, so those tables are not duplicated here. Each formal mutation removes
+one boundary while retaining the others; the ActionContract version mutation,
+for example, changes only the version while preserving contract identity,
+digest, active bit, receiver, scope, and allowed relation. The resulting
+witness rejects digest-only shortcuts. Direct context bypass is separately
+retained as a falsifying control for the complete-mediation assumption.
+
+% \FloatBarrier

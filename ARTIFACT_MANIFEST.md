@@ -22,8 +22,6 @@ not itself listed below.
 - `ARTIFACT_GUIDE.md`
 - `ARTIFACT_MANIFEST.md`
 - `ARTIFACT_BUNDLE_MANIFEST.tsv`
-- `AUTHOR_REVIEW_HANDOFF.md`
-- `AUTHOR_REVIEW_PRIORITY.md`
 - `LICENSE`
 - `SUBMISSION_CHECKLIST.md`
 - `REPRODUCIBILITY_SUMMARY.md`
@@ -35,6 +33,7 @@ not itself listed below.
 - `papers/supplementary_appendix.pdf`
 - `papers/sections/`
 - `papers/tables/`
+- `papers/appendix/`
 - `papers/figures/`
 - `papers/aaai2027.sty`
 - `papers/aaai2027.bst`

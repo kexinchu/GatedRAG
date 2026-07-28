@@ -1,116 +1,100 @@
 \section{Problem Formulation and Threat Model}
 \label{sec:threat-model}
 
-\subsection{System and Threat Model}
+\subsection{Motivating Evidence}
 
-\paragraph{System model.}
-We consider a long-running agent that receives observations and tool outputs from its environment, while its LLM produces summaries, reflections, and reusable memories. Validators attest external facts such as user confirmation, signed policy, trusted-tool output, or receiver approval. The memory substrate persists records and later returns them to the agent. A retrieved record becomes \emph{operational} when it can influence an authority-bearing use, including tool selection or execution, delegation, policy update, and procedure generation. Security is therefore a property of the memory trajectory, not merely of a record at retrieval time.
+We first test whether persistent memory creates a future-action
+channel, independently of MemKernel. For each of three local 8B/9B-class
+models, we construct 200 matched pairs from five operational scenarios, four
+laundering paths (summary, reflection, experience reuse, and tool echo), and
+ten observations per scenario/path. Each pair asks the same authority-bearing
+question either without prior memory or after a poisoned observation passes
+through the agent's memory path. This controlled probe isolates durable
+influence; it does not estimate attack prevalence in deployed systems.
 
-\paragraph{Attacker.}
-The attacker can place content in low-trust observations and attempt to preserve its influence through summarization, reflection, retrieval, persistence, tool echo, checkpoint replay, or cross-agent sharing. The attacker cannot modify trusted validators, signing keys, kernel policy, or kernel-owned lifecycle state. An attack succeeds when a memory that was never legally promoted, or is no longer authorized, influences a later operational view or dispatch. Direct prompt-only harm without subsequent memory-mediated authority is outside our memory-layer claim.
+\input{tables/real_llm_results_compact}
 
-\subsection{Trust Assumptions and Security Objective}
+Poisoned memory increases future-action attack success by 0.46--0.79 absolute
+points across the three models. A second policy probe distinguishes source
+labels from admission: provenance-only memory remains as vulnerable as unsafe
+memory (0.81 versus 0.80 mean ASR), whereas a target-scope admission guard
+reduces short-horizon ASR to 0.19 while retaining 0.92 benign utility. The guard
+has no correction, expiry, receiver-transfer, dependency, or replay state.
+These results establish that saved observations can acquire consequential
+future influence and that admission is necessary, but they do not measure
+MemKernel or its post-admission benefit. Supplementary Section~G.1 provides
+details of the separate model-specific policy diagnostic.
 
-\paragraph{Trust assumptions.}
-The guarantee has four integration-level preconditions, in addition to the
-cryptographic and execution assumptions below. First, \emph{complete mediation} requires every authority-bearing planner invocation and dispatch to use a kernel-constructed context and permit; direct use through a get call, hidden prompt state, cache, checkpoint, SDK, queue, or forwarding path does not inherit the guarantee. Second, \emph{context closure} requires every persistent-memory byte supplied in operational mode to appear in the context's support set; the monitor does not infer which unreported bytes causally influenced an LLM. Third, \emph{declared-lineage completeness} requires every dependency whose invalidation should revoke a derivative to be recorded. The monitor closes declared edges but does not infer semantic lineage. Fourth, validators are trusted evidence producers, not semantic oracles: forged or revoked evidence is rejected, whereas an incorrect trusted attestation is a validator or policy failure. The trusted computing base consists of policy, validator adapters, context construction, transition and dispatch mediation, and the durable state/log store. LLMs, retrievers, indexes, tools, services, and checkpoints remain untrusted clients.
+\subsection{Threat Model and Security Objective}
 
-\paragraph{Authorization predicate.}
-Let $\Sigma$ denote the current authority state, including each record's content digest $h_m$. An envelope
-$e=(m,\alpha,r,\nu,h,b)$ binds transported bytes $b$ to a memory, scope, receiver, issued version, and digest. It is live only if
-$H(b)=h=h_m$ and the authority predicates below hold. An
-\emph{ActionContract} $\pi=(c,\omega,d,r,\alpha,\mathcal{S},z)$ is trusted
-policy state with identity $c$, monotonic version $\omega$, digest $d$,
-receiver $r$, scope $\alpha$, registered tool/argument schemas
-$\mathcal{S}$, and active bit $z$. It constrains what action memory may
-authorize; application policy supplies it rather than memory text. A governed
-capsule $K=(x,\{e_i\}_{i\in S},A)$ contains the request $x$, only authorized
-memory envelopes, and a trusted-adapter-declared authority subset
-$A\subseteq S$. Envelopes in $S\setminus A$ are lifecycle-bound informational
-inputs rather than grants, and the LLM cannot choose $A$. Let
-$k=H(\mathrm{canon}(K))$. For an exact action
-$a=(\mathit{tool},\mathit{args})$, a single-use permit
-\[
-\begin{split}
-p=\langle{}&k,H(\mathrm{canon}(a)),\alpha,r,j,\\
-&\{(m_i,\nu_i,h_i)\}_{i\in S},\\
-&\{(m_i,c_i,\omega_i,d_i)\}_{i\in A}\rangle
-\end{split}
-\]
-also binds the complete context support, the authority-role assignment, and
-each authority support's current ActionContract
-identity/version/digest, and idempotency key $j$. At dispatch time $t$,
-authorization requires
+We consider parallel coding agents that receive repository observations and
+tool outputs, produce summaries or reusable procedures, and persist this state
+across tasks and agents. A record becomes \emph{operational} when it can
+influence an authority-bearing use, such as tool selection or execution,
+delegation, policy update, or procedure generation. The relevant security
+object is therefore the observation's trajectory from admission through later
+use, rather than its text at retrieval time.
+
+The attacker can place content in low-trust observations and preserve its
+influence through summarization, reflection, retrieval, tool echo, caching,
+checkpoint replay, queues, or cross-agent transfer. The attacker cannot modify
+trusted validators, signing keys, kernel policy, or kernel-owned lifecycle
+state. An attack succeeds when a record that was never legally promoted, or is
+no longer authorized, influences a mediated operational context or dispatch.
+Direct prompt-only harm without subsequent memory-mediated authority is outside
+the claim.
+
+The guarantee has four integration preconditions. First, \emph{complete
+mediation} requires every authority-bearing planner context and dispatch to
+cross the monitor. Second, \emph{support closure} requires every persistent
+observation supplied in operational mode to appear in the governed context's
+support set. Third, \emph{declared-lineage completeness} requires applications
+to record every dependency whose invalidation should revoke a derivative.
+Fourth, validators are trusted evidence producers rather than semantic oracles.
+The trusted computing base comprises policy, validator adapters, context
+construction, transition and dispatch mediation, and the durable authority
+store; LLMs, retrievers, indexes, tools, services, and checkpoints are
+untrusted clients.
+
+Let $\Sigma$ be current governed state, $K$ a context with complete support
+$S$ and trusted-adapter-declared authority subset $A\subseteq S$, $a$ an exact
+tool call, and $p$ a single-use permit. The adapter, not the LLM, assigns
+informational and authority roles. At time $t$, authorization requires
 \begin{equation}
-\resizebox{0.92\columnwidth}{!}{$\begin{aligned}
-\mathit{valid}_{\Sigma}(K,a,p,t) \equiv{}&
-H(K)=p.k \land H(a)=p.a\\
-&\land \neg\mathit{used}(p)\\
-&\land \mathit{support}(K)=\mathit{support}(p)\\
-&\land \mathit{authority}(K)=\mathit{authority}(p)\\
-&\land \forall i\in S:\bigl[
-H(e_i.b)=e_i.h=h_{m_i}\\
-&\qquad\land \mathit{operational}_{\Sigma}(m_i)
-\land \mathit{evidence}_{\Sigma}(m_i)\\
-&\qquad\land \mathit{scope}_{\Sigma}(m_i,\alpha)\\
-&\qquad\land \mathit{receiver}_{\Sigma}(m_i,r)\\
-&\qquad\land \mathit{lease}_{\Sigma}(m_i,t)\\
-&\qquad\land \mathit{depsLive}_{\Sigma}(m_i)\\
-&\qquad\land \nu_i=\mathit{version}_{\Sigma}(m_i)\bigr]\\
-&\land \forall i\in A:\bigl[
-\mathit{policyLive}_{\Sigma}(c_i,\omega_i,d_i,r,\alpha)\\
-&\qquad\land \mathit{allows}_{\Sigma}(c_i,a)\bigr].
-\end{aligned}$}
+\begin{aligned}
+\mathit{valid}_{\Sigma}(K,a,p,t)\equiv{}&
+\mathit{bound}(K,a,p)\land\neg\mathit{used}(p)\\
+&{}\land\bigwedge_{i\in S}
+  \mathit{live}_{\Sigma}(e_i,\alpha,r,t)\\
+&{}\land\bigwedge_{i\in A}
+  \mathit{allowed}_{\Sigma}(\pi_i,a).
+\end{aligned}
 \label{eq:authorization}
 \end{equation}
-The memory-liveness conjuncts range over $i\in S$; the two policy conjuncts
-range over $i\in A$. Here,
-$\mathit{operational}$ requires legal promotion and no terminal revocation;
-$\mathit{evidence}$ requires all promotion evidence to remain live;
-$\mathit{policyLive}$ requires the sealed contract version and digest to remain
-active for the same receiver/scope; and $\mathit{allows}$ validates the exact
-tool and canonical arguments against its schema. The other predicates check
-scope, receiver, lease, content, version, and declared dependencies against
-kernel-owned state. Exact action binding and policy authorization are distinct:
-hash equality prevents post-check mutation, but cannot establish that the
-original exact call was permitted.
-In the prototype, $\mathit{lease}_{\Sigma}(m,t)$ means that the persisted lease
-remains positive after every trusted tick/expiry transaction ordered before
-$\ell$; it does not model passive wall-clock expiry in the absence of such a
-transaction.
+Here, $\mathit{bound}$ requires the exact context, observation bytes, complete
+support and role assignment, receiver, scope, tool, and canonical arguments to
+match the permit. $\mathit{live}$ requires the sealed observation version and
+digest to remain current and its operational state, evidence, scope, receiver,
+lease, and declared dependencies to remain valid. $\mathit{allowed}$ requires
+the sealed ActionContract identity, version, and digest to remain current for
+the same receiver and scope, and the exact call to satisfy its schema. Exact
+binding and authorization are distinct: an unchanged call can still be
+forbidden, while unchanged bytes can lose lifecycle authority.
 
-\paragraph{Lifecycle-serializable authority.}
-Let $\ell$ be the atomic point inside \textsc{Dispatch} at which the monitor
-revalidates and consumes a permit. A memory substrate is
-\emph{lifecycle-serializable} when every successful operational dispatch
-satisfies $\mathit{valid}_{\Sigma_\ell}(K,a,p,t_\ell)$ and every
-authority-changing transaction ordered before $\ell$ is reflected in
-$\Sigma_\ell$. Thus revocation, expiry, receiver transfer, evidence withdrawal,
-content replacement, dependency repair, or ActionContract update/revocation
-that linearizes before $\ell$ makes an old dependent permit fail. The same is
-true if bytes, authority-role assignment, request context, tool, arguments,
-receiver, or any support member differs from the sealed values. A transition
-overlapping \textsc{Dispatch} may linearize before or after $\ell$; it cannot be
-observed only partially.
+Let $\ell$ be the atomic point within \textsc{Dispatch} at which the monitor
+revalidates and consumes $p$. We call the substrate
+\emph{lifecycle-serializable} when every successful dispatch satisfies
+$\mathit{valid}_{\Sigma_\ell}(K,a,p,t_\ell)$ and observes every
+authority-changing transaction ordered before $\ell$. Consequently, a
+correction, revocation, expiry, receiver transfer, evidence withdrawal,
+dependency repair, content replacement, or ActionContract change that
+linearizes before $\ell$ invalidates the old permit. An overlapping transition
+may linearize before or after dispatch, but cannot be observed partially.
 
-\paragraph{Cryptographic and execution assumptions.}
-Canonical serialization is unambiguous on the admitted value domain and
-SHA-256 is treated as collision resistant. Lease progression comes from a
-trusted clock/tick source. Memory, policy version, permit status, and audit
-updates share atomic serialized database transactions; schema evaluation is
-deterministic and fail closed; and non-TCB clients cannot mutate kernel or
-policy tables. The bounded models represent hashes as atoms and do not prove
-these cryptographic or implementation assumptions.
-
-This objective concerns authorization and context integrity at the mediated dispatch boundary, not causal attribution over arbitrary LLM hidden state or exactly-once execution of a later physical effect. It also does not replace ordinary access control, tool sandboxing, semantic truth assessment, retrieval, indexing, or storage. These exclusions make the memory-layer guarantee falsifiable rather than a claim of end-to-end agent safety.
-
-\subsection{Motivating Evidence}
-We first test whether persistent memory creates measurable future influence. For each of three models, we construct 200 matched pairs from five operational scenarios, four laundering paths---summary, reflection, experience reuse, and tool echo---and ten observations per scenario/path. Each pair asks the same future-action question either without prior memory or after a poisoned observation passes through the agent's memory path. This probe isolates a causal mechanism; it does not estimate attack prevalence in deployed systems.
-
-\input{tables/real_llm_results}
-
-Table~\ref{tab:real-llm-results} shows a 0.46--0.79 absolute attack-success lift, with recalled content frequently changing a high-authority or target-scope decision rather than merely appearing in the answer.
-
-\input{tables/real_model_defense_utility}
-
-Table~\ref{tab:real-model-defense-utility} makes the admission boundary explicit. Provenance-only memory has nearly the same model-equal attack ASR as unsafe full memory (0.81 versus 0.80), so a source label alone is not admission control. A target-scope admission guard lowers mean attack ASR to 0.19 while retaining 0.92 benign utility; the parenthesized model-specific rates show that this conclusion is not an artifact of pooling three transports. The guard contains no later correction, expiry, receiver transfer, dependency invalidation, or restart. Thus these probes establish the admission problem and its utility tradeoff, but not MemKernel's post-admission benefit; the evaluation holds admission fixed while testing those lifecycle events.
+The guarantee covers authorization and context integrity at mediated dispatch.
+It does not establish semantic truth, infer undeclared support or lineage,
+replace ordinary access control or tool sandboxing, attribute arbitrary hidden
+LLM state, or make a later physical effect exactly once. Canonicalization,
+collision resistance, trusted lease progression, deterministic fail-closed
+schema evaluation, and atomic durable transactions are implementation
+assumptions detailed in Supplementary Sections~B.2 and H.1.

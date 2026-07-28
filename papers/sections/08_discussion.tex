@@ -1,95 +1,42 @@
 \section{Discussion and Limitations}
 
-The results separate two decisions that are often conflated in agent memory. Admission asks whether a record may enter a trusted memory path; lifecycle governance asks whether an accepted record may still act after its circumstances change. Figure~\ref{fig:rq1-main}(a) measures the first through downstream model responses, while Figure~\ref{fig:rq1-main}(b) tests the second as an exact monitor property over compound histories. The controlled single-event diagnostic in the appendix maps receiver versioning, lease enforcement, dependency closure, and durable recovery to the event each mechanism is meant to close; it is an explanatory fixture, not the overall-effectiveness result.
-
-The one-version control sharpens the contribution. For a system whose only
-mutable condition is whether one object remains current and whose caller
+The one-version control defines when MemKernel is warranted. If the only
+mutable condition is whether one object remains current, and the caller
 already protects bytes and actions, a small version monitor is sufficient and
-preferable to the full MemKernel contract. Exact action hashing is likewise not
-authorization: it proves that a call did not change, not that trusted policy
-allowed the call. In the ActionContract experiment, exact binding commits all
-1,600 policy-invalid calls, and checking policy only at seal leaves 400
-update/revocation races. MemKernel becomes useful when the application must
-explain why authority was created, bind exact bytes and multi-memory support to
-a receiver and operation, constrain every authority-bearing support with
-versioned action policy,
-expire or repair it, preserve the decision across recovery, and mediate delayed
-dispatch. The equally strong composed guard matches MemKernel, so the evidence
-supports a durable integrated protocol rather than proprietary schemas, hashes,
-or counters.
+preferable. Exact action binding, however, proves only that a call did not
+change; it does not establish that trusted policy permits the call, and a
+policy checked only at seal cannot cover later update or revocation. MemKernel
+is useful when authority spans multi-record support, lifecycle changes,
+recovery, and delayed dispatch. On the exercised ActionContract and
+persistent-effect matrices, the independently implemented composed guard
+matches MemKernel; the novelty therefore lies in the durable composition
+rather than in any individual counter, schema, or hash.
 
-The integration experiments expose two practical consequences. First,
-checkpoint recovery can retain an actionable copy even after a native memory
-database installs a replacement, so updating retrieval state is insufficient
-unless the resumed path crosses redemption. This is not only a source-ID
-effect: the candidate-controlled workflow commits the stale tool call in 52/52
-valid destructive pairs, while governed current views commit the required call
-in 41/52. More importantly, the all-115 raw-query study derives calls from
-released queries and a globally fixed tool registry, then executes every
-eligible prior call across five authority-policy transitions and adds 381
-released native prior--current content replacements in one persistent
-database. Direct and action-only paths each commit 2,426 effect attempts
-invalid under the injected lifecycle contract. One-version redemption closes
-memory-state changes but still commits 409 contract-revocation and 409
-identical-digest version-update effects; a support-aware composed guard and MemKernel
-commit none. Fresh current permits commit 1,908/1,908 paired effects,
-separating authority enforcement from blanket refusal. This strengthens the
-lifecycle outcome without turning it into a semantic-utility claim: empty
-retrievals and invalid model calls remain visible, and provisional Agent review
-does not define the authorization endpoint. The provisional machine-labeled
-compatible authoring stratum suggests the dual problem: source-level
-invalidation may remove additive information; observed governed preservation
-changes from 74/75 to 69/75 across 75 model--framework rows from 35 unique
-clusters, or from 0.986 to 0.905 when eligible clusters receive equal weight.
-This earlier call-pair screen is distinct from the later blinded
-claim-transition packet and is not a human-adjudicated utility estimate.
-Immutable claim IDs and
-typed transitions prototype the needed granularity, but the transition type is
-a trusted input. The current 115-case result is an oracle-conditioned
-conformance diagnostic, not a semantic outcome, and awaits full author
-adjudication of every case
-before any label-dependent behavioral study. Second, performance depends more on durable storage policy than
-on the authorization predicate. WAL/NORMAL supports inexpensive redemption in
-the prototype, whereas synchronous high-contention writes expose SQLite's
-fsync and single-writer limits. A deployment must choose a storage engine and
-durability policy consistent with its contention and failure model.
+Native-memory updates do not revoke checkpointed copies, so authority-bearing
+replay requires revalidating both memory and action policy. Source-granularity
+invalidation can remove compatible additive information. The
+claim-level prototype suggests selective append, supersede, retract, and
+replace, but its transition type is a trusted input and it is not yet composed
+with the full authority path. Prototype cost depends primarily on storage
+and durability policy; the SQLite results do not establish distributed
+scalability.
 
-The guarantee remains conditional on preserving the boundary. Direct use of
-cached bytes or unreported memory in hidden planner state escapes context
-closure, and incomplete lineage can leave a derivative live; overly broad
-lineage can cause collateral revocation. A trusted but incorrect attestation,
-ActionContract, or claim-transition type remains effective until corrected or
-withdrawn, because the monitor enforces policy rather than semantic truth.
-The composed bounded model now places all dispatch-time conjuncts in one state
-machine and demonstrates a counterexample when complete mediation is removed,
-but it cannot establish that a real integration actually reports every byte,
-dependency, or authority role. Those remain auditable TCB obligations rather
-than consequences of model checking.
-Dispatch is an authorization point, not a transaction with an arbitrary later
-physical effect. The empirical evidence is controlled: 120 generated histories,
-15 E10 scenarios, three local subject models, two native frameworks, and
-synthetic failure schedules do not establish attack prevalence or production
-safety. The candidate-controlled 115-cluster outcome still has only 20 frozen
-mutually exclusive action oracles; 65 compatible and 30 unresolved labels came
-from local-model annotation, and Qwen helped author most additional call pairs.
-The raw-query experiment removes candidate values, answer leakage, and semantic
-judges from the mechanism endpoint, but that endpoint remains narrower:
-policy-authorized versus policy-invalid durable effects, not whether an allowed
-free-form call correctly fulfills the user's intent. Models and frameworks are
-repeated observations inside 115 events nested in 10 personas; the 16,464 rows
-are therefore deterministic property counts rather than independent samples.
-The low provisional inter-Agent agreement on current-call support
-($\kappa=0.235$) and memory value ($\kappa=0.218$) reinforces this boundary.
-All 428 eligible current calls therefore await author verification; the 257
-disagreement/risk/audit cases are ordered first rather than converted into an
-effectiveness score. Agent drafts reduce transcription work but are not counted
-as author evidence until each row is verified or edited and receives a reviewer
-identifier.
-Two procedurally isolated LLM prelabel runs prepare all 115 claim transitions
-($\kappa=0.763$). The 23 disagreements are ordered first and 10 exact
-agreements form an early audit, but the other 82 also require author
-verification; none are represented as human evidence before that step.
-Remaining priorities are completing
-that full adjudication, live
-deployment studies, distributed authority state, provenance-preserving
-framework interfaces, and checkable lineage discovery.
+The guarantee is conditional on preserving the reference-monitor boundary.
+Cached bytes, unreported memory in hidden planner state, or an unmediated tool
+path escape context closure. Incomplete lineage can leave a derivative live,
+whereas overly broad lineage can cause collateral revocation. A trusted but
+incorrect attestation, ActionContract, or claim-transition type remains
+effective until corrected because MemKernel enforces supplied policy rather
+than semantic truth. The composed bounded model checks the dispatch-time
+conjunction and exposes a counterexample without complete mediation, but it
+cannot prove that a concrete integration reports every byte, dependency, or
+authority role; those remain auditable TCB obligations. Finally, dispatch is
+an authorization point, not an atomic transaction with an arbitrary later
+physical effect.
+
+This is controlled systems evidence, not an estimate of attack
+prevalence, semantic task correctness, or production safety. The
+candidate-controlled strata remain exploratory pending human adjudication; the
+headline endpoint uses only trace-verified lifecycle state and committed
+effects. Priorities are semantic evaluation in live deployments and
+distributed, provenance-aware authority tracking.
