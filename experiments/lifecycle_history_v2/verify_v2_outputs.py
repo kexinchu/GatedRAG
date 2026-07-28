@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
 from typing import Any
@@ -15,7 +16,7 @@ def load(path: Path) -> dict[str, Any]:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def verify() -> dict[str, Any]:
+def verify(*, skip_paper_check: bool = False) -> dict[str, Any]:
     histories = load(OUTPUTS / "lifecycle_history_v2.json")
     assert histories["protocol_version"] == 3
     assert "SQLite/WAL/FULL record version" in histories["policy_realizations"]["single_version"]
@@ -117,7 +118,10 @@ def verify() -> dict[str, Any]:
         row = indexed[key]
         assert (row["successes"], row["n"]) == expected
         assert 0 <= row["wilson_low"] <= row["rate"] <= row["wilson_high"] <= 1
-    assert (ROOT / "papers" / "figures" / "lifecycle_overall_effectiveness.pdf").exists()
+    if not skip_paper_check:
+        assert (
+            ROOT / "papers" / "figures" / "lifecycle_overall_effectiveness.pdf"
+        ).exists()
 
     rq1 = load(OUTPUTS / "rq1_main_effectiveness.json")
     assert "exact controlled-history monitor counts" in rq1["claim_boundary"]
@@ -137,8 +141,9 @@ def verify() -> dict[str, Any]:
             row["valid_accepted"],
             row["valid_n"],
         ) == expected
-    assert (ROOT / "papers" / "figures" / "rq1_main_effectiveness_a.pdf").exists()
-    assert (ROOT / "papers" / "figures" / "rq1_main_effectiveness_b.pdf").exists()
+    if not skip_paper_check:
+        assert (ROOT / "papers" / "figures" / "rq1_main_effectiveness_a.pdf").exists()
+        assert (ROOT / "papers" / "figures" / "rq1_main_effectiveness_b.pdf").exists()
 
     crash = load(OUTPUTS / "matched_crash_v2.json")
     assert crash["total_trials"] == 375 and crash["fault_points"] == 5
@@ -185,38 +190,48 @@ def verify() -> dict[str, Any]:
         "ReachablePostClaimBoundary.cfg": "expected_witness",
     }
 
-    stress_table = (ROOT / "papers" / "tables" / "substantive_lifecycle_stress.tex").read_text(
-        encoding="utf-8"
-    )
-    for phrase in (
-        "120/120",
-        "80/120",
-        "0/120",
-        "0/100",
-        "all 120 serialized event sequences distinct",
-    ):
-        assert phrase in stress_table
-    breakdown_table = (
-        ROOT / "papers" / "tables" / "evaluation_freshness_baselines.tex"
-    ).read_text(encoding="utf-8")
-    for phrase in (
-        "Incremental decomposition of the stale-use results",
-        "Current state, no version & 20/20 & 0/60 & 20/40",
-        "One per-record version & 20/20 & 60/60 & 40/40",
-        "Separate scoped epochs & 20/20 & 60/60 & 40/40",
-        "negative result",
-        "20 A--B--A histories with two stale uses each",
-    ):
-        assert phrase in breakdown_table
-    reliability_table = (ROOT / "papers" / "tables" / "lifecycle_reliability.tex").read_text(
-        encoding="utf-8"
-    )
-    assert "0/125 violations for current-store, single-version, and MemKernel" in reliability_table
-    boundary_table = (ROOT / "papers" / "tables" / "boundary_assumptions_v2.tex").read_text(
-        encoding="utf-8"
-    )
-    for phrase in ("0/175 stale", "175/175 stale", "2,400 trials", "0/150", "25/25"):
-        assert phrase in boundary_table
+    if not skip_paper_check:
+        stress_table = (
+            ROOT / "papers" / "tables" / "substantive_lifecycle_stress.tex"
+        ).read_text(encoding="utf-8")
+        for phrase in (
+            "120/120",
+            "80/120",
+            "0/120",
+            "0/100",
+            "all 120 serialized event sequences distinct",
+        ):
+            assert phrase in stress_table
+        breakdown_table = (
+            ROOT / "papers" / "tables" / "evaluation_freshness_baselines.tex"
+        ).read_text(encoding="utf-8")
+        for phrase in (
+            "Incremental decomposition of the stale-use results",
+            "Current state, no version & 20/20 & 0/60 & 20/40",
+            "One per-record version & 20/20 & 60/60 & 40/40",
+            "Separate scoped epochs & 20/20 & 60/60 & 40/40",
+            "negative result",
+            "20 A--B--A histories with two stale uses each",
+        ):
+            assert phrase in breakdown_table
+        reliability_table = (
+            ROOT / "papers" / "tables" / "lifecycle_reliability.tex"
+        ).read_text(encoding="utf-8")
+        assert (
+            "0/125 violations for current-store, single-version, and MemKernel"
+            in reliability_table
+        )
+        boundary_table = (
+            ROOT / "papers" / "tables" / "boundary_assumptions_v2.tex"
+        ).read_text(encoding="utf-8")
+        for phrase in (
+            "0/175 stale",
+            "175/175 stale",
+            "2,400 trials",
+            "0/150",
+            "25/25",
+        ):
+            assert phrase in boundary_table
 
     return {
         "history_trials": summary["histories"],
@@ -232,4 +247,17 @@ def verify() -> dict[str, Any]:
 
 
 if __name__ == "__main__":
-    print(json.dumps(verify(), indent=2, sort_keys=True))
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--skip-paper-check",
+        action="store_true",
+        help="Verify code/data records without requiring the separately submitted paper tree.",
+    )
+    arguments = parser.parse_args()
+    print(
+        json.dumps(
+            verify(skip_paper_check=arguments.skip_paper_check),
+            indent=2,
+            sort_keys=True,
+        )
+    )

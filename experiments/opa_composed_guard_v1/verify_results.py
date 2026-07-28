@@ -50,6 +50,11 @@ def main() -> None:
     parser.add_argument("--traces", type=Path, default=DEFAULT_TRACES)
     parser.add_argument("--policy", type=Path, default=DEFAULT_POLICY)
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
+    parser.add_argument(
+        "--skip-paper-check",
+        action="store_true",
+        help="Verify code/data records without requiring the separately submitted paper tree.",
+    )
     args = parser.parse_args()
 
     payload = json.loads(args.output.read_text(encoding="utf-8"))
@@ -151,10 +156,11 @@ def main() -> None:
         == after_fault,
         "SQLite PEP summary differs",
     )
-    require(
-        PAPER_TABLE.read_text(encoding="utf-8") == render(payload),
-        "paper table differs from frozen OPA output",
-    )
+    if not args.skip_paper_check:
+        require(
+            PAPER_TABLE.read_text(encoding="utf-8") == render(payload),
+            "paper table differs from frozen OPA output",
+        )
     print(
         "PASS OPA composed guard + PEP: 0/2,426 stale and "
         "0/17,172 single-fault cases allowed; 1,908/1,908 fresh "

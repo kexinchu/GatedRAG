@@ -23,6 +23,7 @@ notes/agent-os-memory-security-aaai-note.md
 states/
 serve_logs/
 memkernel_artifact_bundle.zip
+code_data.zip
 
 # Internal research notes outside the paper-critical artifact
 research/

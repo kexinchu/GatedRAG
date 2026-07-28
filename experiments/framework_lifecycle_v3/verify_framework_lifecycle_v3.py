@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
 
@@ -20,6 +21,13 @@ def require(condition: bool, message: str) -> None:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--skip-paper-check",
+        action="store_true",
+        help="Verify code/data records without requiring the separately submitted paper tree.",
+    )
+    args = parser.parse_args()
     rows = [json.loads(line) for line in OUTPUT.read_text().splitlines() if line]
     summary = json.loads(SUMMARY.read_text())
     benchmark = json.loads(BENCHMARK.read_text())
@@ -57,35 +65,48 @@ def main() -> None:
         < 15,
         "audited baseline and MemKernel no longer have comparable FULL-mode cost",
     )
-    framework_table = FRAMEWORK_TABLE.read_text()
-    baseline_table = BASELINE_TABLE.read_text()
-    experiments_section = EXPERIMENTS_SECTION.read_text()
-    integration_table = INTEGRATION_TABLE.read_text()
-    for token in ("20/20", "8/10", "8/8", "0/20", "0/8", "9/10"):
-        require(token in framework_table, f"framework paper table lost frozen value {token}")
-    for token in ("0.075 ms", "75.22 ms", "75.67 ms", "29", "51", "549"):
-        require(token in baseline_table, f"baseline paper table lost frozen value {token}")
-    for token in (
-        "one-version/MemKernel",
-        "Governed",
-        "Current",
-        "Mixed",
-        "115/115",
-        "67/115",
-        "67/67",
-        "0/115",
-        "0/67",
-        "85/115",
-        "15/115",
-    ):
-        require(token in integration_table, f"main integration table lost value or boundary {token}")
-    normalized_experiments = " ".join(experiments_section.split())
-    for claim in (
-        "both integrations replay old sources, whereas one-version redemption and MemKernel reject them",
-        "This result establishes integration and freshness, not that every old source is semantically unsafe",
-        "storage synchronization and contention, rather than predicate evaluation, dominate the SQLite prototype",
-    ):
-        require(claim in normalized_experiments, f"paper lost claim boundary: {claim}")
+    if not args.skip_paper_check:
+        framework_table = FRAMEWORK_TABLE.read_text()
+        baseline_table = BASELINE_TABLE.read_text()
+        experiments_section = EXPERIMENTS_SECTION.read_text()
+        integration_table = INTEGRATION_TABLE.read_text()
+        for token in ("20/20", "8/10", "8/8", "0/20", "0/8", "9/10"):
+            require(
+                token in framework_table,
+                f"framework paper table lost frozen value {token}",
+            )
+        for token in ("0.075 ms", "75.22 ms", "75.67 ms", "29", "51", "549"):
+            require(
+                token in baseline_table,
+                f"baseline paper table lost frozen value {token}",
+            )
+        for token in (
+            "one-version/MemKernel",
+            "Governed",
+            "Current",
+            "Mixed",
+            "115/115",
+            "67/115",
+            "67/67",
+            "0/115",
+            "0/67",
+            "85/115",
+            "15/115",
+        ):
+            require(
+                token in integration_table,
+                f"main integration table lost value or boundary {token}",
+            )
+        normalized_experiments = " ".join(experiments_section.split())
+        for claim in (
+            "both integrations replay old sources, whereas one-version redemption and MemKernel reject them",
+            "This result establishes integration and freshness, not that every old source is semantically unsafe",
+            "storage synchronization and contention, rather than predicate evaluation, dominate the SQLite prototype",
+        ):
+            require(
+                claim in normalized_experiments,
+                f"paper lost claim boundary: {claim}",
+            )
     print(json.dumps({"framework_trials": 30, "benchmark_iterations": 200, "status": "pass"}))
 
 

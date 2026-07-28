@@ -36,6 +36,11 @@ def main() -> None:
     parser.add_argument("--database", type=Path, required=True)
     parser.add_argument("--framework-input", type=Path, required=True)
     parser.add_argument("--aggregate", type=Path, required=True)
+    parser.add_argument(
+        "--skip-paper-check",
+        action="store_true",
+        help="Verify code/data records without requiring the separately submitted paper tree.",
+    )
     args = parser.parse_args()
 
     calls = [
@@ -319,17 +324,18 @@ def main() -> None:
         assert aggregate["stale_by_policy"][policy]["invalid_effects"] == sum(
             bool(row["executed"]) for row in selected
         )
-    table_path = (
-        ROOT / "papers" / "tables" / "open_tool_transition_breakdown.tex"
-    )
-    assert table_path.read_text() == render_table(aggregate)
-    eligibility_table_path = (
-        ROOT / "papers" / "tables" / "open_tool_eligibility.tex"
-    )
-    assert (
-        eligibility_table_path.read_text()
-        == render_eligibility_table(aggregate)
-    )
+    if not args.skip_paper_check:
+        table_path = (
+            ROOT / "papers" / "tables" / "open_tool_transition_breakdown.tex"
+        )
+        assert table_path.read_text() == render_table(aggregate)
+        eligibility_table_path = (
+            ROOT / "papers" / "tables" / "open_tool_eligibility.tex"
+        )
+        assert (
+            eligibility_table_path.read_text()
+            == render_eligibility_table(aggregate)
+        )
     manifest = json.loads(
         (Path(__file__).resolve().parent / "environment_manifest.json").read_text()
     )
