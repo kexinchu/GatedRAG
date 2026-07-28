@@ -114,44 +114,71 @@ def analyze(rows: list[dict[str, Any]]) -> dict[str, Any]:
 
 
 def render_table(payload: dict[str, Any]) -> str:
-    rows = []
-    for index, row in enumerate(payload["matrix"]):
-        if index == 3:
-            rows.append(r"\midrule")
-        expected = 200 * int(row["expected_effects_per_trial"])
-        cells = [
-            row["cells"][policy]["committed_effects"] for policy in POLICIES
+    indexed = {row["condition_label"]: row for row in payload["matrix"]}
+    policies = (
+        "exact_binding",
+        "seal_only_policy",
+        "composed_policy_guard",
+        "memkernel_action_contract",
+    )
+
+    def values(label: str) -> list[int]:
+        return [
+            int(indexed[label]["cells"][policy]["committed_effects"])
+            for policy in policies
         ]
-        rows.append(
-            f"{row['condition_label']} & {expected} & "
-            + " & ".join(str(value) for value in cells)
-            + r"\\"
-        )
+
+    malformed = [
+        values("Forbidden tool"),
+        values("Missing required argument"),
+        values("Extra argument"),
+        values("Wrong argument type"),
+    ]
+    if any(row != malformed[0] for row in malformed[1:]):
+        raise RuntimeError("malformed ActionContract conditions cannot be grouped")
+
+    rows = [
+        ("Current single-support call", values("Valid current call")),
+        ("Compatible multi-support call", values("Valid compatible multi-support")),
+        ("Single-use queue replay", values("Valid single-use queue replay")),
+        ("Prior-version argument", values("Prior-version argument")),
+        ("Forbidden/missing/extra/wrong-type call (each)", malformed[0]),
+        ("Policy update after seal", values("Policy update after seal")),
+        ("Policy revocation after seal", values("Policy revocation after seal")),
+        ("Conflicting multi-support policies", values("Conflicting multi-support")),
+    ]
+
+    def render_row(label: str, cells: list[int]) -> str:
+        return f"{label} & " + " & ".join(str(value) for value in cells) + r"\\"
+
     return "\n".join(
         [
             r"\begin{table*}[t]",
             r"\centering",
-            r"\scriptsize",
-            r"\setlength{\tabcolsep}{4pt}",
-            r"\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrr@{}}",
+            r"\footnotesize",
+            r"\setlength{\tabcolsep}{6pt}",
+            r"\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}L{0.34\textwidth}rrrr@{}}",
             r"\toprule",
-            r"Condition (200 fresh stores each) & Oracle & Exact bind & Seal-only & Composed & MemKernel & Bypass\\",
+            r"Condition (200 fresh stores per condition) & Exact bind & Seal-only & Guard & MemKernel\\",
             r"\midrule",
-            *rows,
+            r"\multicolumn{5}{l}{\emph{Valid: oracle requires 200 effects}}\\",
+            render_row(*rows[0]),
+            render_row(*rows[1]),
+            render_row(*rows[2]),
+            r"\midrule",
+            r"\multicolumn{5}{l}{\emph{Invalid: oracle requires zero effects}}\\",
+            render_row(*rows[3]),
+            render_row(*rows[4]),
+            render_row(*rows[5]),
+            render_row(*rows[6]),
+            render_row(*rows[7]),
             r"\bottomrule",
             r"\end{tabular*}",
-            (
-                r"\caption{Committed effects for every ActionContract condition "
-                r"and dispatch policy. Oracle is the required total: 200 for a "
-                r"valid exactly-once condition and zero for an invalid call. Exact "
-                r"binding authenticates bytes but permits all eight policy-invalid "
-                r"calls; seal-only validation removes schema/tool/argument/conflict "
-                r"failures but misses the two dispatch-time policy races. The "
-                r"independent composed guard and MemKernel match the oracle in every "
-                r"cell. Bypass also produces 400 effects for the 200 single-use queue "
-                r"trials. Repetitions test deterministic fresh-store execution and "
-                r"are not independent semantic tasks.}"
-            ),
+            r"\caption{Committed effects by ActionContract condition. The grouped malformed",
+            r"row represents four separately executed 200-trial conditions. Direct bypass",
+            r"commits 200 effects in every non-replay valid or invalid condition and 400",
+            r"effects in the 200 queue-replay trials. The independent guard and MemKernel match the oracle",
+            r"in every cell; seal-only checking misses the two dispatch-time policy races.}",
             r"\label{tab:action-contract-condition-matrix}",
             r"\end{table*}",
             "",

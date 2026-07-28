@@ -4,7 +4,10 @@ import argparse
 import hashlib
 import json
 import random
+import shutil
 import statistics
+import subprocess
+import tempfile
 from pathlib import Path
 from typing import Any
 
@@ -249,10 +252,10 @@ def main() -> None:
     plt.rcParams.update(
         {
             "font.family": "serif",
-            "font.size": 8.0,
-            "axes.labelsize": 8.0,
-            "axes.titlesize": 8.5,
-            "legend.fontsize": 6.7,
+            "font.size": 11.0,
+            "axes.labelsize": 11.0,
+            "axes.titlesize": 11.0,
+            "legend.fontsize": 11.0,
             "pdf.fonttype": 42,
             "ps.fonttype": 42,
         }
@@ -260,8 +263,9 @@ def main() -> None:
     colors = {"memkernel": "#1676A9", "one-version": "#6B7178"}
     markers = {"memkernel": "o", "one-version": "D"}
     linestyles = {"NORMAL": "-", "FULL": "--"}
-    labels = {"memkernel": "MK", "one-version": "1-ver + audit"}
-    fig, axes = plt.subplots(2, 1, figsize=(3.25, 3.95), constrained_layout=True)
+    labels = {"memkernel": "MK", "one-version": "1V"}
+    modes = {"NORMAL": "N", "FULL": "F"}
+    fig, axes = plt.subplots(2, 1, figsize=(3.25, 3.05), constrained_layout=True)
 
     for system in ("memkernel", "one-version"):
         for synchronous in ("NORMAL", "FULL"):
@@ -294,32 +298,52 @@ def main() -> None:
                     linestyle=linestyles[synchronous],
                     linewidth=1.55,
                     markersize=3.8,
-                    label=f"{labels[system]} · {synchronous}",
+                    label=f"{labels[system]} · {modes[synchronous]}",
                 )
 
-    axes[0].set_title("Throughput")
-    axes[0].set_ylabel("Round trips / second")
-    axes[1].set_title("Tail latency")
-    axes[1].set_ylabel("p95 round-trip latency (ms)")
+    axes[0].set_title("Throughput (trips/s)", pad=2)
+    axes[1].set_title("Tail latency: p95 (ms)", pad=2)
     for axis in axes:
-        axis.set_xlabel("Concurrent clients")
         axis.set_xscale("log", base=2)
         axis.set_yscale("log")
         axis.set_xticks([1, 2, 4, 8], labels=["1", "2", "4", "8"])
         axis.grid(True, which="major", color="#D7DCE0", linewidth=0.55)
-        axis.grid(True, which="minor", axis="y", color="#ECEFF1", linewidth=0.35)
+        axis.grid(True, which="minor", axis="y", color="#ECEFF1", linewidth=0.5)
         axis.spines[["top", "right"]].set_visible(False)
+    axes[1].set_xlabel("Concurrent clients", labelpad=2)
     axes[0].legend(
         frameon=False,
         ncol=2,
         loc="center",
         bbox_to_anchor=(0.5, 0.38),
-        columnspacing=1.1,
-        handlelength=2.4,
+        columnspacing=0.7,
+        handlelength=1.5,
+        handletextpad=0.4,
     )
 
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    fig.savefig(args.output, bbox_inches="tight")
+    ghostscript = shutil.which("gs")
+    if ghostscript is None:
+        raise RuntimeError("Ghostscript is required to outline PDF plot fonts")
+    with tempfile.TemporaryDirectory(prefix="mk-plot-", dir=args.output.parent) as tmp:
+        source = Path(tmp) / args.output.name
+        fig.savefig(source, bbox_inches="tight")
+        subprocess.run(
+            [
+                ghostscript,
+                "-dSAFER",
+                "-dBATCH",
+                "-dNOPAUSE",
+                "-sDEVICE=pdfwrite",
+                "-dCompatibilityLevel=1.5",
+                "-dNoOutputFonts",
+                f"-sOutputFile={args.output}",
+                str(source),
+            ],
+            check=True,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+        )
     plt.close(fig)
     paired = paired_ratios(payload["trials"])
     args.table_output.write_text(

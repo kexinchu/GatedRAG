@@ -1,10 +1,10 @@
 \section{Implementation}
 \label{sec:implementation}
 
-We implement MemKernel in Python as two monitors with the same transition
-interface. An in-memory monitor supports deterministic replay and bounded
-fixtures; a durable monitor uses SQLite/WAL for concurrent execution, recovery,
-and native-framework integration. The durable schema separates task-local
+We implement MemKernel as two Python monitors sharing a transition interface.
+An in-memory monitor supports deterministic replay and bounded fixtures; a
+durable SQLite/WAL monitor supports concurrency, recovery, and native-framework
+integration. The durable schema separates task-local
 overlays from global state and persists attestations, observation authority,
 dependencies, versions, ActionContracts, memory--policy links, pending permits,
 audit decisions, and outbox state. Promotion, invalidation, policy changes,

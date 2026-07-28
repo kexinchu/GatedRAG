@@ -6,7 +6,7 @@ that prove the paper, system, experiments, results, and artifact are aligned.
 
 ## Current Verified Snapshot
 
-Latest evidence-hardening snapshot: 2026-07-24.
+Latest evidence-hardening snapshot: 2026-07-28.
 
 Commands run successfully from the repository root:
 
@@ -22,25 +22,24 @@ python experiments/check_memkernel_artifact.py --skip-latex
 python experiments/check_memkernel_artifact.py --write-bundle-manifest
 ```
 
-The full submission gate is intentionally deferred while the narrative draft
-exceeds the final page budget; length reduction and bundle regeneration follow
-in the later compression pass.
+The official-format gate, reproducibility checklist, manifest, bundle, and
+extracted-bundle checks are rerun for the final handoff.
 
 Rendered page counts checked after the PIP/PEP, paired-framework,
 label-free-pipeline, and per-condition evidence revision:
 
 | Artifact | Checked page count |
 | --- | ---: |
-| `papers/main.pdf` | 18 (length compression intentionally deferred) |
+| `papers/main.pdf` | 9 |
 | `papers/reproducibility_checklist.pdf` | 2 |
-| `papers/supplementary_appendix.pdf` | 19 |
+| `papers/supplementary_appendix.pdf` | 6 |
 
 Stable rendered-PDF hashes after the latest checked rebuild:
 
 ```text
-c6b67929f611fb07c6e976d14a538aab488baedc5d39fa65360824dc801112b2  papers/main.pdf
-669e2ba603925aefe1c8d528f58c7ef2cf0e4e4476f1a34f1fe5ff989f238101  papers/reproducibility_checklist.pdf
-49c6cc8570cbc23513e92c58a1ea1f349d2e1b4662b8ec199a36e611699a9eb1  papers/supplementary_appendix.pdf
+3c4cf433febe4b4182661dcc94c7b422c9ea0dc5455845ee9a90f7410ef6c3d7  papers/main.pdf
+03b4382dfe73a33d728ff9a2b4b358d8396a172a88bcaef689b44a28d6135b05  papers/reproducibility_checklist.pdf
+2d67102422c240c8d0c8e7e0e6cd05586d8e40a971053c72b5ebbf0d42960813  papers/supplementary_appendix.pdf
 ```
 
 The bundle manifest and zip hashes are intentionally not embedded here because
@@ -146,9 +145,9 @@ The latest submission-lint pass checked the rendered PDF and artifact file list
 rather than only the LaTeX sources. The artifact checker now enforces
 `papers/main.pdf <= 9` pages and `papers/reproducibility_checklist.pdf <= 2`
 pages; it also applies a runaway guard of `papers/supplementary_appendix.pdf <= 20` pages. The
-current research PDFs are 18 pages, 2 pages, and 19 pages, respectively; the
-main-paper limit is intentionally deferred while substantive quality is being
-improved. PDF text extraction was
+current submission PDFs are 9 pages, 2 pages, and 6 pages, respectively.
+The main paper completes non-reference content by page 7; pages 8--9 contain
+only bibliography continuation. PDF text extraction was
 checked for local user paths, stale project paths, task-marker strings, and the
 now-removed `1B diagnostic` wording. It also checks rendered unresolved
 citation/reference forms such as `??`, `(?)`, `[?]`, `Table ??`, and

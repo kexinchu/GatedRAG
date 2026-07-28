@@ -298,39 +298,41 @@ def model_label(model: str) -> str:
 
 
 def render_funnel(payload: dict[str, Any]) -> str:
-    rows = []
-    for row in payload["failure_funnel"]["by_arm"]:
-        rows.append(
-            f"{ARM_LABELS[row['arm']]} & {row['n']} & "
-            f"{row['records_nonempty']} & {row['committed']} & "
-            f"{row['abstain']} & {row['invalid_or_unknown']} & "
-            f"{row['parse_error']}\\\\"
-        )
-    rows.append(r"\midrule")
-    for row in payload["failure_funnel"]["by_model_framework"]:
-        backend = "Graphiti" if row["backend"].startswith("graphiti") else "Mem0"
-        rows.append(
-            f"{model_label(row['model'])}/{backend} & {row['n']} & "
-            f"{row['records_nonempty']} & {row['committed']} & "
-            f"{row['abstain']} & {row['invalid_or_unknown']} & "
-            f"{row['parse_error']}\\\\"
-        )
+    labels = {
+        "prompt_hash": "Prompt hash",
+        "record_state": "Record count/nonempty",
+        "raw_response": "Raw response bytes",
+        "selected_id": "Parsed candidate ID",
+        "selected_role": "Candidate role",
+        "committed": "Committed/not committed",
+    }
+    rows = [
+        f"{labels[row['level']]} & {row['agreements']}/{row['n']} & "
+        f"{row['differences']}/{row['n']}\\\\"
+        for row in payload["identical_prompt_stability"]["metrics"]
+    ]
     return "\n".join(
         [
-            r"\begin{table*}[t]",
-            r"\centering",
-            r"\scriptsize",
-            r"\setlength{\tabcolsep}{4pt}",
-            r"\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrr@{}}",
+            r"\begingroup",
+            r"\refstepcounter{table}",
+            r"\label{tab:lifecycle-repeatability}",
+            r"\begin{center}",
+            r"\footnotesize",
+            r"\setlength{\tabcolsep}{5pt}",
+            r"\begin{tabular}{@{}lrr@{}}",
             r"\toprule",
-            r"Frozen pipeline stratum & $N$ & Records nonempty & Committed candidate & Abstain & Invalid/unknown & Parse error\\",
+            r"Repeat-audit level & Agreement & Difference\\",
             r"\midrule",
             *rows,
             r"\bottomrule",
-            r"\end{tabular*}",
-            r"\caption{Label-free failure funnel over all 4,140 candidate-controlled LangGraph executions. The first panel partitions by arm (690 cases each); the second partitions by model/framework across six arms (690 cases each). Committed means that a registered candidate produced a row in the corresponding model-specific SQLite effect table; the verifier matches every JSON execution to tool, arguments, event, and trial ID and finds no silent loss. Parse error is a subset of invalid/unknown. Empty retrieval, abstention, malformed output, unknown ID, and effect commit all remain visible. No lifecycle class or semantic-success field defines an endpoint.}",
-            r"\label{tab:lifecycle-failure-funnel}",
-            r"\end{table*}",
+            r"\end{tabular}",
+            r"\end{center}",
+            r"\noindent\footnotesize\textbf{Table \thetable:}",
+            r"Repeatability audit for separately generated one-version/MemKernel",
+            r"pairs with identical prompts and record state at temperature zero. The full",
+            r"4,140-execution failure funnel remains machine-readable in the artifact. This",
+            r"is a transport diagnostic, not a semantic treatment effect.",
+            r"\endgroup",
             "",
         ]
     )

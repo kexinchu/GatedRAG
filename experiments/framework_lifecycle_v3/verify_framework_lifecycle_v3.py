@@ -66,8 +66,9 @@ def main() -> None:
     for token in ("0.075 ms", "75.22 ms", "75.67 ms", "29", "51", "549"):
         require(token in baseline_table, f"baseline paper table lost frozen value {token}")
     for token in (
-        "1-version",
-        "Current-only",
+        "one-version/MemKernel",
+        "Governed",
+        "Current",
         "Mixed",
         "115/115",
         "67/115",
@@ -78,12 +79,13 @@ def main() -> None:
         "15/115",
     ):
         require(token in integration_table, f"main integration table lost value or boundary {token}")
+    normalized_experiments = " ".join(experiments_section.split())
     for claim in (
-        "Both a standalone one-version monitor and MemKernel reject the old source grant",
-        "MemKernel therefore does not claim a new freshness primitive",
-        "The latency is mostly a storage-policy cost",
+        "both integrations replay old sources, whereas one-version redemption and MemKernel reject them",
+        "This result establishes integration and freshness, not that every old source is semantically unsafe",
+        "storage synchronization and contention, rather than predicate evaluation, dominate the SQLite prototype",
     ):
-        require(claim in experiments_section, f"paper lost claim boundary: {claim}")
+        require(claim in normalized_experiments, f"paper lost claim boundary: {claim}")
     print(json.dumps({"framework_trials": 30, "benchmark_iterations": 200, "status": "pass"}))
 
 

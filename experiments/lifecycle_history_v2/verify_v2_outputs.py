@@ -200,13 +200,12 @@ def verify() -> dict[str, Any]:
         ROOT / "papers" / "tables" / "evaluation_freshness_baselines.tex"
     ).read_text(encoding="utf-8")
     for phrase in (
-        "Lifecycle-family decomposition of Figure 2(b)",
-        "Cached bytes & 0/20 & 0/60 & 0/40 & 100/100",
-        "Current state, no version & 20/20 & 0/60 & 20/40 & 100/100",
-        "One per-record version & 20/20 & 60/60 & 40/40 & 100/100",
-        "Separate scoped epochs & 20/20 & 60/60 & 40/40 & 100/100",
-        "20 histories with two invalid uses each",
-        "controlled property cases rather than prevalence weights",
+        "Incremental decomposition of the stale-use results",
+        "Current state, no version & 20/20 & 0/60 & 20/40",
+        "One per-record version & 20/20 & 60/60 & 40/40",
+        "Separate scoped epochs & 20/20 & 60/60 & 40/40",
+        "negative result",
+        "20 A--B--A histories with two stale uses each",
     ):
         assert phrase in breakdown_table
     reliability_table = (ROOT / "papers" / "tables" / "lifecycle_reliability.tex").read_text(

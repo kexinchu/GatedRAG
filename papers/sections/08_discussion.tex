@@ -1,42 +1,28 @@
 \section{Discussion and Limitations}
 
-The one-version control defines when MemKernel is warranted. If the only
-mutable condition is whether one object remains current, and the caller
-already protects bytes and actions, a small version monitor is sufficient and
-preferable. Exact action binding, however, proves only that a call did not
-change; it does not establish that trusted policy permits the call, and a
-policy checked only at seal cannot cover later update or revocation. MemKernel
-is useful when authority spans multi-record support, lifecycle changes,
-recovery, and delayed dispatch. On the exercised ActionContract and
-persistent-effect matrices, the independently implemented composed guard
-matches MemKernel; the novelty therefore lies in the durable composition
-rather than in any individual counter, schema, or hash.
+The one-version control marks MemKernel's boundary: if only one object's
+currentness changes and the caller protects bytes and actions, a smaller
+monitor suffices. Exact binding proves that a call is unchanged, not that it is
+allowed; seal-time policy also misses later updates. MemKernel is useful when
+authority spans supports, lifecycle change, recovery, and delay. Its
+equivalence with the composed guard locates the novelty in durable composition,
+not an individual primitive.
 
-Native-memory updates do not revoke checkpointed copies, so authority-bearing
-replay requires revalidating both memory and action policy. Source-granularity
-invalidation can remove compatible additive information. The
-claim-level prototype suggests selective append, supersede, retract, and
-replace, but its transition type is a trusted input and it is not yet composed
-with the full authority path. Prototype cost depends primarily on storage
-and durability policy; the SQLite results do not establish distributed
-scalability.
+Native updates do not revoke checkpoints, so replay must revalidate memory and
+policy. Source-level invalidation can over-revoke compatible additions.
+Claim-level transitions remain trusted; SQLite costs reflect local durability,
+not distributed scalability.
 
-The guarantee is conditional on preserving the reference-monitor boundary.
-Cached bytes, unreported memory in hidden planner state, or an unmediated tool
-path escape context closure. Incomplete lineage can leave a derivative live,
-whereas overly broad lineage can cause collateral revocation. A trusted but
-incorrect attestation, ActionContract, or claim-transition type remains
-effective until corrected because MemKernel enforces supplied policy rather
-than semantic truth. The composed bounded model checks the dispatch-time
-conjunction and exposes a counterexample without complete mediation, but it
-cannot prove that a concrete integration reports every byte, dependency, or
-authority role; those remain auditable TCB obligations. Finally, dispatch is
-an authorization point, not an atomic transaction with an arbitrary later
-physical effect.
+The guarantee assumes complete mediation. Cached or hidden bytes and
+unmediated tools escape closure; incomplete or broad lineage can under- or
+over-revoke. Incorrect trusted attestations and contracts remain effective
+because MemKernel enforces supplied policy. The bounded model checks the
+conjunction but cannot prove that an integration reports every support; these
+remain auditable TCB obligations. Dispatch authorizes an action but is not
+atomic with an arbitrary later physical effect.
 
-This is controlled systems evidence, not an estimate of attack
-prevalence, semantic task correctness, or production safety. The
-candidate-controlled strata remain exploratory pending human adjudication; the
-headline endpoint uses only trace-verified lifecycle state and committed
-effects. Priorities are semantic evaluation in live deployments and
-distributed, provenance-aware authority tracking.
+These results are controlled systems evidence, not prevalence, semantic
+correctness, or production safety. Candidate-controlled strata await human
+adjudication; the headline uses trace-verified state and effects. Priorities
+are live semantic evaluation and distributed, provenance-aware authority
+tracking.

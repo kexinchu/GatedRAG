@@ -3,6 +3,9 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import shutil
+import subprocess
+import tempfile
 from pathlib import Path
 from typing import Any
 
@@ -70,10 +73,10 @@ def configure_matplotlib() -> None:
     matplotlib.rcParams.update(
         {
             "font.family": "serif",
-            "font.size": 9,
-            "axes.labelsize": 9,
-            "axes.titlesize": 9,
-            "legend.fontsize": 9,
+            "font.size": 13,
+            "axes.labelsize": 13,
+            "axes.titlesize": 13,
+            "legend.fontsize": 13,
             "pdf.fonttype": 42,
             "ps.fonttype": 42,
         }
@@ -82,8 +85,29 @@ def configure_matplotlib() -> None:
 
 def save_figure(fig, path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    fig.savefig(path, bbox_inches="tight")
     fig.savefig(path.with_suffix(".png"), dpi=220, bbox_inches="tight")
+    ghostscript = shutil.which("gs")
+    if ghostscript is None:
+        raise RuntimeError("Ghostscript is required to outline PDF plot fonts")
+    with tempfile.TemporaryDirectory(prefix="mk-plot-", dir=path.parent) as tmp:
+        source = Path(tmp) / path.name
+        fig.savefig(source, bbox_inches="tight")
+        subprocess.run(
+            [
+                ghostscript,
+                "-dSAFER",
+                "-dBATCH",
+                "-dNOPAUSE",
+                "-sDEVICE=pdfwrite",
+                "-dCompatibilityLevel=1.5",
+                "-dNoOutputFonts",
+                f"-sOutputFile={path}",
+                str(source),
+            ],
+            check=True,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+        )
 
 
 def render_panel_a(smsr: list[dict[str, str]], output: Path, figsize: tuple[float, float]) -> None:
@@ -224,7 +248,7 @@ def render_panel_b(
     from matplotlib.ticker import PercentFormatter
 
     rejection_color = "#31688E"
-    acceptance_color = "#169B77"
+    acceptance_color = "#007A66"
     fig, axis = plt.subplots(figsize=figsize)
     fig.subplots_adjust(left=0.42, right=0.98, top=0.88, bottom=0.28)
 
@@ -265,7 +289,7 @@ def render_panel_b(
                 f"{rejection:.0%}",
                 ha="right",
                 va="center",
-                fontsize=8,
+                fontsize=13,
                 color="#333333",
             )
         else:
@@ -275,7 +299,7 @@ def render_panel_b(
                 f"{rejection:.0%}",
                 ha="left",
                 va="center",
-                fontsize=8,
+                fontsize=13,
                 color=rejection_color,
             )
             axis.text(
@@ -284,15 +308,15 @@ def render_panel_b(
                 f"{acceptance:.0%}",
                 ha="right",
                 va="center",
-                fontsize=8,
+                fontsize=13,
                 color=acceptance_color,
             )
 
-    axis.set_yticks(range(len(lifecycle)), [row["label"] for row in lifecycle], fontsize=8)
+    axis.set_yticks(range(len(lifecycle)), [row["label"] for row in lifecycle], fontsize=13)
     axis.invert_yaxis()
     axis.set_xlim(-0.025, 1.025)
     axis.xaxis.set_major_formatter(PercentFormatter(1.0))
-    axis.set_xlabel("Observed decision rate", fontsize=8)
+    axis.set_xlabel("Observed decision rate", fontsize=13)
     axis.grid(axis="x", color="#D9DDE1", linewidth=0.55)
     axis.set_axisbelow(True)
     axis.spines[["top", "right", "left"]].set_visible(False)
@@ -319,10 +343,10 @@ def render_panel_b(
             ),
         ],
         loc="upper center",
-        bbox_to_anchor=(0.5, 1.2),
+        bbox_to_anchor=(0.5, 1.36),
         ncol=2,
         frameon=False,
-        fontsize=8,
+        fontsize=13,
     )
 
     save_figure(fig, output)
@@ -368,7 +392,7 @@ def main() -> None:
         "--figsize-b",
         type=float,
         nargs=2,
-        default=(3.2, 2.4),
+        default=(3.2, 1.85),
         metavar=("WIDTH", "HEIGHT"),
         help="Figure size in inches for panel (b).",
     )

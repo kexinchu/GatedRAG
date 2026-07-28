@@ -1,19 +1,17 @@
 \begin{table}[t]
 \centering
-\scriptsize
+\small
 \setlength{\tabcolsep}{2.5pt}
 \begin{tabular}{@{}lrrrrr@{}}
 \toprule
-Framework & \shortstack{Old\\hit} & \shortstack{Old-src.\\replay} &
-\shortstack{Governed\\old-src.} & \shortstack{Current-only\\view} &
-\shortstack{Mixed\\rejected}\\
+Framework & Old & Replay & Governed & Current & Mixed\\
 \midrule
 Mem0 2.0.12 & 115/115 & 115/115 & 0/115 & 115/115 & 0/115\\
 Graphiti 0.29.2 & 67/115 & 67/67 & 0/67 & 85/115 & 15/115\\
 \bottomrule
 \end{tabular}
-\caption{Native checkpoint replay on 115 RealMemBench events.
-\emph{Governed} combines the identical one-version and MemKernel old-source
-outcomes.}
+\caption{Checkpoint replay on 115 RealMemBench events. \emph{Governed} merges
+identical one-version/MemKernel outcomes; \emph{Mixed} counts rejected mixed
+provenance.}
 \label{tab:native-integration}
 \end{table}

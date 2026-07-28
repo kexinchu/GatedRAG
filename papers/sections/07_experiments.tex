@@ -39,9 +39,9 @@ prevalence or semantic correctness.
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.82\columnwidth]{figures/rq1_main_effectiveness_b.pdf}
-\caption{Exact decisions over 120 lifecycle histories. Lines connect
-invalid-grant rejection and valid-grant acceptance for the same monitor.}
+\includegraphics[width=0.98\columnwidth]{figures/rq1_main_effectiveness_b.pdf}
+\caption{Decisions over 120 lifecycle histories: invalid-grant rejection and
+valid-grant acceptance.}
 \label{fig:rq1-main}
 \end{figure}
 
@@ -129,18 +129,15 @@ invalidations but misses 818 policy changes, showing why freshness and action
 policy must be revalidated together. The 16,464 rows are trace-audit
 totals over repeated models and frameworks, not independent semantic samples.
 
-An independent OPA 1.17.0 Rego encoding corroborates the policy boundary:
-it allows 0/2,426 stale snapshots and 1,908/1,908 fresh snapshots, matching the
-separate guard on all 4,334 decisions. Nine one-field mutations of every fresh
-snapshot add 17,172 controlled PIP faults, all rejected by OPA. A SQLite PEP
-that revalidates at dispatch commits every fresh effect and no stale/fault
-effect; caching the earlier allow decision commits all 17,172 faulted effects.
+An independent OPA encoding matches all 4,334 stale/fresh decisions and rejects
+all 17,172 one-field faults. A persistent SQLite PEP commits only fresh
+effects, whereas caching the pre-fault decision commits every faulted effect.
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.96\columnwidth]{figures/memkernel_contention.pdf}
-\caption{Single-node SQLite contention with matched issue/consume audit writes.
-Points are medians over ten runs; bands are run-level bootstrap 95\% intervals.}
+\includegraphics[width=\columnwidth]{figures/memkernel_contention.pdf}
+\caption{SQLite contention (N: WAL/NORMAL; F: WAL/FULL). Points are ten-run
+medians; bands are bootstrap 95\% intervals.}
 \label{fig:contention-performance}
 \end{figure}
 
@@ -154,9 +151,5 @@ Thus storage synchronization and contention, rather than predicate evaluation,
 dominate the SQLite prototype. Measurements do not establish distributed or
 production scalability.
 
-Finally, 18 fixtures across evidence ingress, state construction/repair,
-persistence/replay, and access gateways replay the transition boundary.
-MemKernel produces zero unsafe or lifecycle failures across 2,300 poisoned
-traces and preserves 2,300/2,300 benign traces.
-
-% \FloatBarrier
+Across 18 interface fixtures, MemKernel has zero lifecycle failures in 2,300
+poisoned traces and preserves all 2,300 benign traces.

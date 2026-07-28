@@ -2,6 +2,48 @@
 
 This checklist separates machine-verified artifact readiness from human submission steps.
 
+## Official AAAI-27 Baseline
+
+Baseline refreshed on 2026-07-28 from the AAAI-27 Main Technical Track call,
+Submission Instructions, Supplementary Material page, and Author Kit 27.
+
+Pinned official files:
+
+- Author Kit ZIP SHA-256:
+  `e28c6ac9bc6eb3b4e2d849547d2cefb5162610ee39d0a12e0dc62d1126b44a7d`.
+- `aaai2027.sty` SHA-256:
+  `391bce82815bf698b8e382dd3ae7e30c75d7ab46df140cb295b1266016bc8623`.
+- `aaai2027.bst` SHA-256:
+  `5db7765ba99de5c1e4686f9b3940a0add9c5e702f2164514462bec130ccb6e3c`.
+- Unanswered official reproducibility-checklist template SHA-256:
+  `06a3459158089bf1c64b738986118f1d1566e816da4b710c6397561e33c3d5e6`.
+
+Official review-submission requirements applied here:
+
+- The main PDF is anonymous, US Letter, two-column AAAI-27 submission style,
+  at most 9 pages, with no more than 7 pages of non-reference content.
+- Pages 8--9 contain references only; acknowledgments are omitted.
+- The PDF uses version 1.5 or later, is not encrypted, embeds every font, and
+  contains no Type 3, CID/Identity-H, embedded-link, or bookmark objects.
+- The required AAAI preamble is preserved, including `\def\UrlFont{\rm}`;
+  official style and bibliography files are byte-for-byte pinned above.
+- Main-paper source contains no disallowed layout commands, negative caption or
+  section spacing, whole-table resizing, or LaTeX-side figure cropping.
+- Figure labels are at least 9pt, drawing strokes are at least 0.5pt, and
+  colored text/lines use at least 4.5:1 contrast. Tables use 9pt or 10pt type.
+- The main submission contains no pointer to web-hosted supplementary material,
+  including anonymous repositories. Supplementary document and code/data ZIP
+  are uploaded separately and the main paper remains self-contained.
+- The official reproducibility checklist is uploaded separately. Its template
+  is unchanged except for the 31 permitted response fields.
+- Only the main PDF is required during review; a single-source camera-ready
+  archive is a post-acceptance requirement and is not this code/data package.
+
+Human-only policy checks remain outside automation: author/reviewer
+registration, the ten-submission cap, absence of simultaneous archival review,
+overlap with other submissions, ethical declarations, and final OpenReview
+field contents.
+
 ## Machine-Verified Gates
 
 Run from the repository root:
@@ -38,7 +80,11 @@ The default gate verifies:
 - Python sources compile.
 - The optional GPU rerun script is executable, has valid shell syntax, and points to the three paper-critical 8B/9B-class model directories under `MODEL_ROOT`.
 - The paper PDF rebuilds with BibTeX under the official AAAI-27 submission style.
-- `papers/main.pdf` is checked at the 9-page submission limit.
+- `papers/main.pdf` is checked at the 9-page submission limit, with Conclusion
+  complete by page 7 and later pages restricted to the bibliography.
+- US Letter size, PDF 1.5+, no encryption, embedded Type 1 fonts, clean identity
+  metadata, and absence of link/bookmark objects are checked.
+- The official `aaai2027.sty` and `aaai2027.bst` SHA-256 values are checked.
 - Final LaTeX logs contain no unresolved citations, unresolved references, or overfull boxes.
 - The reproducibility-checklist PDF rebuilds under the official AAAI-27 submission style.
 - `papers/reproducibility_checklist.pdf` is checked at the 2-page reproducibility-checklist limit.
@@ -46,7 +92,8 @@ The default gate verifies:
 - `papers/supplementary_appendix.pdf` is a separate technical-appendix submission; the artifact uses a 20-page runaway guard rather than asserting an unofficial five-page limit.
 - The LaTeX log has no warning markers scanned by the checker.
 - Paper source uses official AAAI-27 submission mode and avoids machine-checkable AAAI-disallowed packages, commands, and manual bibliography-style overrides.
-- The reproducibility checklist has no unanswered template placeholders.
+- The reproducibility checklist contains exactly 31 answers and reconstructs
+  byte-for-byte to the official template after those response fields are reset.
 - LaTeX auxiliary files are removed after the log and page-count checks unless explicitly preserved for debugging.
 - `papers/main.tex` remains in anonymous-submission form.
 - `papers/main.pdf` text and metadata remain anonymous and have no stale markers or local path markers scanned by the checker.
@@ -79,7 +126,8 @@ Before submitting to AAAI:
 - Rebuild `papers/main.pdf`, `papers/reproducibility_checklist.pdf`, and `papers/supplementary_appendix.pdf` under the official style and rerun the artifact gate.
 - For manual final-log inspection, rerun `python experiments/check_memkernel_artifact.py --keep-latex-build-files`; the default gate validates LaTeX logs before cleanup, while this mode preserves `papers/main.log` and `papers/reproducibility_checklist.log`.
 - Confirm the final AAAI package still passes the automated text, metadata, anonymization, and local-path scans.
-- Confirm the reproducibility checklist explanations still match the final artifact guide, GPU rerun path, and deterministic replay framing.
+- Confirm the official-template reproducibility checklist answers still match
+  the final artifact, GPU rerun path, and deterministic replay framing.
 - Recheck bibliography metadata for recently updated arXiv or conference versions, especially high-risk recent arXiv references that carry the novelty boundary.
 - Review `papers/notes/bibliography_audit.md` before finalizing references.
 - Confirm the second-pass public-source check in `papers/notes/bibliography_audit.md` still matches the cited authority-plane and memory-governance papers used to position MemKernel.

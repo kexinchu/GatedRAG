@@ -1,6 +1,6 @@
 \definecolor{mkNavy}{RGB}{43,72,108}
 \definecolor{mkBlueFill}{RGB}{239,244,250}
-\definecolor{mkAmber}{RGB}{173,112,26}
+\definecolor{mkAmber}{RGB}{138,90,16}
 \definecolor{mkAmberFill}{RGB}{252,246,232}
 \definecolor{mkRed}{RGB}{155,57,52}
 \definecolor{mkRedFill}{RGB}{252,241,240}
@@ -25,7 +25,7 @@
   redeem/.style={module, fill=mkBlueFill, line width=.85pt},
   invalidate/.style={module, draw=mkRed, fill=mkRedFill},
   authorized/.style={module, draw=mkTeal, fill=mkTealFill},
-  statetag/.style={font=\sffamily\tiny, text=mkAmber, align=center,
+  statetag/.style={font=\sffamily\footnotesize, text=mkAmber, align=center,
                   inner sep=.5pt},
   authflow/.style={->, draw=mkNavy, line width=.85pt, rounded corners=2pt,
                    shorten <=.3pt, shorten >=.6pt},
@@ -42,95 +42,81 @@
                     shorten <=.3pt, shorten >=.6pt},
   busfeed/.style={draw=mkNavy!78, line width=.72pt, rounded corners=2pt},
   edgelabel/.style={inner sep=.45pt, fill=white, fill opacity=.92,
-                    text opacity=1, font=\sffamily\tiny},
+                    text opacity=1, font=\sffamily\footnotesize},
   phasehead/.style={font=\sffamily\small\bfseries, text=mkNavy}
 ]
 
-% Preserve the original three-stage organization, but reserve a clean header
-% band and separate routing corridors for transported bytes and current state.
+% Three stages with dedicated upper and lower routing corridors.
 \begin{pgfonlayer}{background}
-  \fill[mkBlueFill!55] (-6.45,-2.05) rectangle (-2.65,2.22);
-  \fill[mkGrayFill]     (-2.65,-2.05) rectangle (.25,2.22);
-  \fill[mkBlueFill!32]  (.25,-2.05) rectangle (6.45,2.22);
+  \fill[mkBlueFill!55] (-6.45,-1.88) rectangle (-2.65,2.07);
+  \fill[mkGrayFill]     (-2.65,-1.88) rectangle (.25,2.07);
+  \fill[mkBlueFill!32]  (.25,-1.88) rectangle (6.45,2.07);
   \draw[mkNavy, line width=.9pt, rounded corners=3pt]
-    (-6.45,-2.05) rectangle (6.45,2.22);
-  \draw[mkNavy!30, line width=.45pt] (-2.65,-1.90) -- (-2.65,1.63);
-  \draw[mkNavy!30, line width=.45pt] (.25,-1.90) -- (.25,1.63);
+    (-6.45,-1.88) rectangle (6.45,2.07);
+  \draw[mkGray, line width=.5pt] (-2.65,-1.75) -- (-2.65,1.50);
+  \draw[mkGray, line width=.5pt] (.25,-1.75) -- (.25,1.50);
 \end{pgfonlayer}
 
-% One dedicated header band avoids competition with the global boundary title.
-\node[phasehead] at (-4.55,1.91) {1\enspace Admission};
-\node[phasehead] at (-1.20,1.91) {2\enspace Governed state};
-\node[phasehead] at (3.35,1.91) {3\enspace Use};
+\node[phasehead] at (-4.55,1.76) {1\enspace Admission};
+\node[phasehead] at (-1.20,1.76) {2\enspace Governed state};
+\node[phasehead] at (3.35,1.76) {3\enspace Use};
 
 % External inputs.
-\node[context, text width=1.42cm] (memory) at (-7.55,.86)
-  {\textbf{Agent / memory}\\[-1pt]
-   \scriptsize portable bytes};
-\node[context, text width=1.42cm] (evidence) at (-7.55,-.96)
+\node[context, text width=1.45cm] (memory) at (-7.55,.76)
+  {\textbf{Agent / memory}\\[-1pt]bytes};
+\node[context, text width=1.45cm] (evidence) at (-7.55,-.86)
   {\textbf{Trusted evidence}};
 
-% Admission: ordinary candidates cannot mint authority; Promote is evidence-gated.
-\node[module, text width=1.36cm] (candidate) at (-5.38,.45)
+% Admission.
+\node[module, text width=1.42cm] (candidate) at (-5.38,.36)
   {Task-local\\candidate};
-\node[evidence, inner sep=1.8pt, text width=1.38cm, minimum height=10mm]
-  (promote) at (-3.62,.45)
-  {\textbf{Promote}\\[-1pt]
-   \scriptsize evidence gate};
-\node[context, text width=1.35cm, minimum height=7mm] (trustedpolicy)
-  at (-3.85,-1.26)
+\node[evidence, inner sep=1.8pt, text width=1.48cm, minimum height=10mm]
+  (promote) at (-3.62,.36)
+  {\textbf{Promote}\\[-1pt]evidence gate};
+\node[context, text width=1.40cm, minimum height=7mm] (trustedpolicy)
+  at (-3.85,-1.12)
   {\textbf{Trusted policy}};
 
-% Governed state: separate observation and policy objects.  Stacking keeps both
-% labels readable within the narrow middle phase and leaves routing gutters.
-\node[authority, inner sep=1.8pt, text width=2.60cm, minimum height=8mm]
-  (obs) at (-1.20,.55)
-  {\textbf{Observation authority} $M_m$\\[-1pt]
-   \scriptsize lifecycle-bound};
-\node[authority, inner sep=1.8pt, text width=2.60cm, minimum height=8mm]
-  (policy) at (-1.20,-.75)
-  {\textbf{ActionContract} $P_c$\\[-1pt]
-   \scriptsize call policy};
+% Governed observation and action-policy state remain distinct.
+\node[authority, inner sep=1.8pt, text width=2.62cm, minimum height=9mm]
+  (obs) at (-1.20,.52)
+  {\textbf{Observation authority} $M_m$\\[-1pt]lifecycle state};
+\node[authority, inner sep=1.8pt, text width=2.62cm, minimum height=9mm]
+  (policy) at (-1.20,-.66)
+  {\textbf{ActionContract} $P_c$\\[-1pt]call policy};
 
-% Use: make the full bind--seal--redeem sequence explicit.
-\node[redeem, inner sep=1.8pt, text width=1.45cm, minimum height=10mm]
-  (issue) at (1.23,.45)
-  {\textbf{Issue /}\\[-1pt]
-   \textbf{Assemble}\\[-1pt]
-   \scriptsize $K(S,A)$};
-\node[module, inner sep=1.8pt, text width=.78cm, minimum height=9mm]
-  (planner) at (2.75,.45)
-  {\textbf{Plan}\\[-1pt]
-   \scriptsize exact call $a$};
-\node[redeem, inner sep=1.8pt, text width=.86cm, minimum height=10mm]
-  (seal) at (4.08,.45)
-  {\textbf{Seal}\\[-1pt]
-   \scriptsize one-use permit $p$};
-\node[authorized, inner sep=1.8pt, text width=1.20cm, minimum height=10mm]
-  (dispatch) at (5.50,.45)
-  {{\scriptsize\bfseries Dispatch}\\[-1pt]
-   \scriptsize revalidate $M_m,P_c$\\[-2pt]
-   \scriptsize + consume};
+% Use: bind, plan, seal, and redeem.
+\node[redeem, inner sep=1.8pt, text width=1.48cm, minimum height=10mm]
+  (issue) at (1.20,.36)
+  {\textbf{Issue /}\\[-1pt]\textbf{Assemble}\\[-1pt]$K(S,A)$};
+\node[module, inner sep=1.8pt, text width=.96cm, minimum height=10mm]
+  (planner) at (2.82,.36)
+  {\textbf{Plan}\\[-1pt]exact call $a$};
+\node[redeem, inner sep=1.8pt, text width=1.05cm, minimum height=10mm]
+  (seal) at (4.20,.36)
+  {\textbf{Seal}\\[-1pt]one-use\\permit $p$};
+\node[authorized, inner sep=1.8pt, text width=1.45cm, minimum height=10mm]
+  (dispatch) at (5.65,.36)
+  {\textbf{Dispatch}\\[-1pt]revalidate\\[-1pt]+ consume};
 
-% Outcomes are outside the authority boundary; the fork originates at Dispatch.
-\node[context, text width=1.34cm, minimum height=10mm] (effect) at (7.55,.72)
+% Dispatch is the sole allow/reject fork.
+\node[context, text width=1.40cm, minimum height=9mm] (effect) at (7.55,.66)
   {\textbf{Effect}};
-\node[invalidate, text width=1.34cm, minimum height=8mm] (reject) at (7.55,-.72)
-  {\textbf{Reject}\\[-1pt]
-   \scriptsize stale/invalid};
+\node[invalidate, text width=1.40cm, minimum height=9mm] (reject) at (7.55,-.66)
+  {\textbf{Reject}\\[-1pt]stale / invalid};
 
 % Admission and promotion.
 \draw[authflow] (memory.east) -- (candidate.west);
 \draw[authflow] (candidate.east) -- (promote.west);
-\draw[evidenceflow] (evidence.east) -- (-5.02,-.96) --
-  (-5.02,-.52) -| (promote.south);
+\draw[evidenceflow] (evidence.east) -- (-5.02,-.86) --
+  (-5.02,-.42) -| (promote.south);
 \draw[evidenceflow] (promote.east) -- (obs.west);
 \draw[evidenceflow] (trustedpolicy.east) -- ++(.22,0) |- (policy.west);
 
 % Transported bytes use a dedicated upper corridor and terminate at Issue.
-\draw[byteflow] (memory.north east) -- ++(.16,0) |- (-6.20,1.47) --
+\draw[byteflow] (memory.north east) -- ++(.16,0) |- (-6.20,1.36) --
   node[edgelabel, text=mkGray, midway, above=1pt] {bytes}
-  (1.23,1.47) -- (issue.north);
+  (1.20,1.36) -- (issue.north);
 
 % Observation authority constrains issuance.  The short direct edge avoids the
 % byte corridor and makes the two inputs to Issue visually distinct.
@@ -140,14 +126,14 @@
 \draw[authflow] (seal.east) -- (dispatch.west);
 
 % Action policy is checked at Seal through its own lower routing corridor.
-\draw[stateflow] (policy.east) -- ++(.24,0) |- (4.08,-1.24) --
+\draw[stateflow] (policy.east) -- ++(.24,0) |- (4.20,-1.15) --
   (seal.south);
 
 % Dispatch independently rereads both current state objects before consumption.
-\coordinate (statejoin) at (.22,-1.69);
+\coordinate (statejoin) at (.22,-1.55);
 \draw[busfeed] (obs.south east) -- ++(.04,-.10) |- (statejoin);
 \draw[busfeed] (policy.south east) -- ++(.04,-.10) |- (statejoin);
-\draw[stateflow] (statejoin) -- (5.50,-1.69) -- (dispatch.south);
+\draw[stateflow] (statejoin) -- (5.65,-1.55) -- (dispatch.south);
 
 % Exactly two dispatch outcomes.
 \draw[validflow] (dispatch.north east) -- ++(.18,0) |- (effect.west);

@@ -3216,10 +3216,10 @@ def check_paper_tables() -> None:
     experiments = (ROOT / "papers/sections/07_experiments.tex").read_text()
     require("\\input{tables/evaluation_integration_cost}" in experiments, "RQ3 should include the native integration table")
     require("\\input{tables/transfer_memkernel_results}" not in experiments, "RQ3 should not use the dense transfer table in the main text")
-    require("18 fixtures across evidence ingress" in experiments, "RQ3 interface coverage summary missing")
+    require("Across 18 interface fixtures" in experiments, "RQ3 interface coverage summary missing")
     require(
-        "zero unsafe or lifecycle failures across 2,300 poisoned" in experiments
-        and "2,300/2,300 benign traces" in experiments,
+        "zero lifecycle failures in 2,300" in experiments
+        and "preserves all 2,300 benign traces" in experiments,
         "RQ3 interface denominators changed",
     )
     require("controlled systems evidence" in (ROOT / "papers/sections/08_discussion.tex").read_text(), "paper should state its evidence boundary")
@@ -3955,25 +3955,24 @@ def check_paper_numeric_claims() -> None:
     # from prose into tables and the appendix.  Keep the executable gate focused
     # on claims and boundaries that remain visible without prescribing wording.
     required_phrases = [
-        "0.46--0.79 absolute attack-success lift",
+        "0.46--0.79 absolute points",
         "lifecycle-serializable authority",
-        "no defense and write authentication produce malicious responses at rates 0.56--0.80",
-        "derived matched-admission row has the same values by the verified prompt-equivalence construction",
-        "cached bytes reject 0/120 invalid grants",
-        "an audited one-version monitor and MemKernel reject 120/120",
-        "One per-record version rejects every stale grant",
+        "15/15 prompt/batch equality",
+        "Cached bytes reject 0/120 invalid grants",
+        "one-version redemption and MemKernel reject 120/120",
+        "conventional durable record version is the decisive freshness mechanism",
         "14,000 independently checked",
         "None of the 375 trials",
         "bypass dispatches stale bytes in 175/175 attempts",
         "decisive freshness mechanism",
-        "zero unsafe or lifecycle failures across 2,300 poisoned traces",
-        "preserves 2,300/2,300 benign traces",
-        "334.8 round trips per second versus 428.7",
-        "ten independent runs",
+        "zero lifecycle failures in 2,300 poisoned traces",
+        "preserves all 2,300 benign traces",
+        "reaches 334.8 versus 428.7 round trips/s",
+        "ten-run medians",
         "810.1 versus 301.8 ms",
-        "long, host-sensitive tails are a limitation",
+        "long, host-sensitive p95",
         "do not establish distributed or production scalability",
-        "interface checks rather than evidence about production traffic",
+        "controlled systems evidence",
         "finite mechanism tests, not an unbounded refinement proof",
     ]
     paper_text_flat = " ".join(paper_text.split())

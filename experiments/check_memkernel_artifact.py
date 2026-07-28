@@ -670,6 +670,9 @@ LATEX_BUILD_SUFFIXES = ("aux", "bbl", "blg", "log", "out", "toc", "fls", "fdb_la
 BUNDLE_MANIFEST = ROOT / "ARTIFACT_BUNDLE_MANIFEST.tsv"
 BUNDLE_ZIP = ROOT / "memkernel_artifact_bundle.zip"
 ZIP_TIMESTAMP = (2026, 6, 28, 20, 0, 0)
+OFFICIAL_AAAI_STYLE_SHA256 = "391bce82815bf698b8e382dd3ae7e30c75d7ab46df140cb295b1266016bc8623"
+OFFICIAL_AAAI_BST_SHA256 = "5db7765ba99de5c1e4686f9b3940a0add9c5e702f2164514462bec130ccb6e3c"
+OFFICIAL_CHECKLIST_TEMPLATE_SHA256 = "06a3459158089bf1c64b738986118f1d1566e816da4b710c6397561e33c3d5e6"
 
 
 def main() -> None:
@@ -979,6 +982,7 @@ def main() -> None:
         # The appendix is a separate supplement; this is only a runaway guard.
         check_pdf_pages("supplementary_appendix.pdf", max_pages=20)
     check_pdf_metadata()
+    check_submission_pdf_compliance()
     check_manifest_paths()
     check_artifact_file_list()
     check_artifact_documentation()
@@ -1410,6 +1414,76 @@ def check_pdf_metadata() -> None:
             raise SystemExit(f"papers/main.pdf metadata contains non-empty identity field: {line}")
 
 
+def check_submission_pdf_compliance() -> None:
+    pdf = ROOT / "papers/main.pdf"
+    info = subprocess.run(
+        ["pdfinfo", str(pdf)],
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout
+    fields = {
+        key.strip(): value.strip()
+        for line in info.splitlines()
+        if ":" in line
+        for key, value in [line.split(":", 1)]
+    }
+    if fields.get("Pages") != "9":
+        raise SystemExit("papers/main.pdf must have exactly 9 pages for the checked submission snapshot")
+    if fields.get("Page size") != "612 x 792 pts (letter)":
+        raise SystemExit("papers/main.pdf must use US Letter pages")
+    if fields.get("Encrypted") != "no":
+        raise SystemExit("papers/main.pdf must not be encrypted or password protected")
+    try:
+        pdf_version = float(fields.get("PDF version", "0"))
+    except ValueError as error:
+        raise SystemExit("papers/main.pdf has an unreadable PDF version") from error
+    if pdf_version < 1.5:
+        raise SystemExit("papers/main.pdf must be PDF version 1.5 or higher")
+
+    fonts = subprocess.run(
+        ["pdffonts", str(pdf)],
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout
+    for forbidden, pattern in (
+        ("Type 3", r"\bType 3\b"),
+        ("CID", r"\sCID\s"),
+        ("Identity-H", r"\bIdentity-H\b"),
+    ):
+        if re.search(pattern, fonts):
+            raise SystemExit(f"papers/main.pdf contains forbidden font marker {forbidden!r}")
+    for line in fonts.splitlines()[2:]:
+        if not line.strip():
+            continue
+        embedding = re.search(r"\s+(yes|no)\s+(yes|no)\s+(yes|no)\s+\d+\s+\d+\s*$", line)
+        if embedding is None or embedding.group(1) != "yes":
+            raise SystemExit(f"papers/main.pdf contains a non-embedded or unreadable font row: {line}")
+
+    rendered_text = subprocess.run(
+        ["pdftotext", "-layout", str(pdf), "-"],
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout
+    rendered_pages = rendered_text.split("\f")
+    reference_pages = [
+        page_number
+        for page_number, page_text in enumerate(rendered_pages, start=1)
+        if any(line.strip() == "References" for line in page_text.splitlines())
+    ]
+    if not reference_pages or reference_pages[0] > 7:
+        raise SystemExit("papers/main.pdf must begin References no later than page 7")
+    if "Conclusion" not in "\n".join(rendered_pages[:7]):
+        raise SystemExit("papers/main.pdf must finish its Conclusion within the first 7 pages")
+
+    raw_pdf = pdf.read_bytes()
+    for marker in (b"/URI", b"/Outlines", b"/Annots"):
+        if marker in raw_pdf:
+            raise SystemExit(f"papers/main.pdf contains a forbidden link/bookmark marker {marker!r}")
+
+
 def scan_core_text() -> None:
     old_name = "Mem" + "Guard"
     forbidden = [old_name, old_name.lower(), "TO" + "DO", "N" + "/A", "allowed" + "_join"]
@@ -1716,7 +1790,7 @@ def check_artifact_documentation() -> None:
             "Final LaTeX logs contain no unresolved citations, unresolved references, or overfull boxes",
             "`papers/main.pdf` text has no visible unresolved citation/reference forms such as `??`, `(?)`, `[?]`, `Table ??`, or `Section ??`",
             "For manual final-log inspection, rerun `python experiments/check_memkernel_artifact.py --keep-latex-build-files`",
-            "Confirm the reproducibility checklist explanations still match the final artifact guide",
+            "Confirm the official-template reproducibility checklist answers still match",
             "Rebuild `papers/main.pdf`, `papers/reproducibility_checklist.pdf`, and `papers/supplementary_appendix.pdf` under the official style",
             "Confirm optional GPU-backed rerun instructions still point to `experiments/memauth_bench/run_unified_real_models.sh` and `experiments/memauth_bench/run_unified_memkernel_llm_models.sh`",
             "Confirm ModelScope model-source pointers for `Qwen/Qwen3.5-9B` and `deepseek-ai/DeepSeek-R1-Distill-Llama-8B`",
@@ -1786,7 +1860,7 @@ def check_artifact_documentation() -> None:
             "Original Scope Audit",
             "`papers/main.pdf <= 9` pages and `papers/reproducibility_checklist.pdf <= 2`",
             "`papers/supplementary_appendix.pdf <= 20` pages",
-            "current research PDFs are 18 pages, 2 pages, and 19 pages",
+            "current submission PDFs are 9 pages, 2 pages, and 6 pages",
             "It also checks rendered unresolved",
             "`Section ??`",
             "not a narrow semantic detector or model-training paper",
@@ -2010,6 +2084,28 @@ def check_aaai_source_compliance() -> None:
         raise SystemExit("papers/main.tex must use official AAAI-27 submission mode")
     if "\\bibliographystyle" in main_tex:
         raise SystemExit("papers/main.tex must not set bibliographystyle; aaai2027.sty sets aaai2027.bst")
+    official_files = {
+        ROOT / "papers/aaai2027.sty": OFFICIAL_AAAI_STYLE_SHA256,
+        ROOT / "papers/aaai2027.bst": OFFICIAL_AAAI_BST_SHA256,
+    }
+    for path, expected_hash in official_files.items():
+        if sha256_file(path) != expected_hash:
+            raise SystemExit(f"{path.relative_to(ROOT)} does not match the current official AAAI-27 Author Kit")
+
+    required_preamble = [
+        "\\documentclass[letterpaper]{article}",
+        "\\usepackage[submission]{aaai2027}",
+        "\\usepackage[hyphens]{url}",
+        "\\usepackage{graphicx}",
+        "\\urlstyle{rm}",
+        "\\def\\UrlFont{\\rm}",
+        "\\usepackage{natbib}",
+        "\\usepackage{caption}",
+        "\\frenchspacing",
+    ]
+    positions = [main_tex.find(token) for token in required_preamble]
+    if any(position < 0 for position in positions) or positions != sorted(positions):
+        raise SystemExit("papers/main.tex does not preserve the required AAAI-27 preamble order")
 
     disallowed_packages = [
         "authblk",
@@ -2044,57 +2140,104 @@ def check_aaai_source_compliance() -> None:
         if bad:
             raise SystemExit("papers/main.tex loads AAAI-disallowed package(s): " + ", ".join(bad))
 
-    source_files = [
-        ROOT / "papers/main.tex",
-        ROOT / "papers/reproducibility_checklist.tex",
-        ROOT / "papers/supplementary_appendix.tex",
-        *sorted((ROOT / "papers/sections").glob("*.tex")),
-        *sorted((ROOT / "papers/tables").glob("*.tex")),
-    ]
+    source_files = collect_main_tex_sources()
     disallowed_commands = [
         "\\nocopyright",
         "\\addtolength",
         "\\balance",
         "\\baselinestretch",
+        "\\break",
         "\\clearpage",
+        "\\clip",
         "\\columnsep",
         "\\enlargethispage",
+        "\\float",
+        "\\linespread",
         "\\newpage",
         "\\pagebreak",
         "\\pagestyle",
+        "\\resizebox",
+        "\\scalebox",
+        "\\scriptsize",
+        "\\textheight",
         "\\tiny",
+        "\\topmargin",
+        "\\trim",
     ]
     for path in source_files:
-        text = path.read_text(errors="replace")
+        text = strip_tex_comments(path.read_text(errors="replace"))
         for command in disallowed_commands:
             if command in text:
                 raise SystemExit(f"{path.relative_to(ROOT)} contains AAAI-disallowed command {command!r}")
         if "\\vspace{-" in text or "\\vskip{-" in text:
             raise SystemExit(f"{path.relative_to(ROOT)} contains AAAI-disallowed negative vertical spacing")
+        setlength_without_tabcolsep = re.sub(
+            r"\\setlength\s*\{\s*\\tabcolsep\s*\}\s*\{[^}]*\}",
+            "",
+            text,
+        )
+        if "\\setlength" in setlength_without_tabcolsep:
+            raise SystemExit(f"{path.relative_to(ROOT)} contains a non-tabcolsep setlength command")
+        if re.search(r"\\includegraphics(?:\[[^\]]*(?:clip|trim|viewport)[^\]]*\])?", text):
+            for options in re.findall(r"\\includegraphics\[([^\]]*)\]", text):
+                if any(token in options for token in ("clip", "trim", "viewport")):
+                    raise SystemExit(
+                        f"{path.relative_to(ROOT)} uses forbidden includegraphics crop options"
+                    )
+        for value in re.findall(r"line width\s*=\s*([0-9.]+)pt", text):
+            if float(value) < 0.5:
+                raise SystemExit(
+                    f"{path.relative_to(ROOT)} contains a figure stroke below 0.5pt"
+                )
+
+
+def strip_tex_comments(text: str) -> str:
+    return "\n".join(re.sub(r"(?<!\\)%.*$", "", line) for line in text.splitlines())
+
+
+def collect_main_tex_sources() -> list[Path]:
+    paper_root = ROOT / "papers"
+    pending = [paper_root / "main.tex"]
+    sources: list[Path] = []
+    seen: set[Path] = set()
+    while pending:
+        path = pending.pop()
+        if path in seen:
+            continue
+        seen.add(path)
+        sources.append(path)
+        text = strip_tex_comments(path.read_text(errors="replace"))
+        for target in re.findall(r"\\input\{([^}]+)\}", text):
+            child = paper_root / target
+            if child.suffix == "":
+                child = child.with_suffix(".tex")
+            if not child.is_file():
+                raise SystemExit(f"Missing main-paper input {child.relative_to(ROOT)}")
+            pending.append(child)
+    return sorted(sources)
 
 
 def check_reproducibility_checklist() -> None:
     checklist = ROOT / "papers/reproducibility_checklist.tex"
     text = checklist.read_text(errors="replace")
-    if "Type your response here" in text:
-        raise SystemExit("papers/reproducibility_checklist.tex contains unanswered placeholder text")
     if "\\usepackage[submission]{aaai2027}" not in text:
         raise SystemExit("papers/reproducibility_checklist.tex must use official AAAI-27 submission mode")
-    answers = re.findall(r"\}\{[^}]+\}\s*\n(yes|no|partial|NA)\b", text)
-    if len(answers) < 25:
-        raise SystemExit("papers/reproducibility_checklist.tex appears to have missing checklist answers")
-    required_markers = [
-        "upstream-authority-bridge",
-        "hosted-authority-service",
-        "end-to-end agent workflow",
-        "imported-trace",
-        "crash-recovery",
-        "the full artifact gate checks these replay paths or their stored outputs",
-    ]
-    missing = [marker for marker in required_markers if marker not in text]
-    if missing:
+    marker = "% The questions start here"
+    if marker not in text:
+        raise SystemExit("papers/reproducibility_checklist.tex is not based on the official template")
+    prefix, body = text.split(marker, 1)
+    answer_pattern = re.compile(r"(?m)^([ \t]*)(yes|no|partial|NA)$")
+    answers = answer_pattern.findall(body)
+    if len(answers) != 31:
+        raise SystemExit("papers/reproducibility_checklist.tex must contain exactly 31 official responses")
+    restored_body = answer_pattern.sub(
+        lambda match: match.group(1) + "Type your response here",
+        body,
+    )
+    restored = (prefix + marker + restored_body).rstrip("\n").encode()
+    if hashlib.sha256(restored).hexdigest() != OFFICIAL_CHECKLIST_TEMPLATE_SHA256:
         raise SystemExit(
-            "papers/reproducibility_checklist.tex missing experiment-coverage marker(s): " + ", ".join(missing)
+            "papers/reproducibility_checklist.tex modifies the official template beyond response fields"
         )
 
 
