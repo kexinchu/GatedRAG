@@ -111,7 +111,7 @@ Leave in place unless you also narrow the checker’s `papers/figures` policy.
 ```bash
 # identity scan on the would-be keep set
 python experiments/check_memkernel_artifact.py --list-artifact-files \
-  | tr '\n' '\0' | xargs -0 rg -n 'kec23008|kexinchu|chukexin|Chu, Kexin' || echo OK
+  | tr '\n' '\0' | xargs -0 rg -n 'local-username|personal-clone-host|author-surname' || echo OK
 
 # optional integrity (may fail until PDFs/manifest refreshed)
 python experiments/check_memkernel_artifact.py --skip-latex
@@ -121,6 +121,5 @@ python experiments/check_memkernel_artifact.py --skip-latex
 
 ## Status
 
-- Local REDACT + DROP applied
-- Index deletions staged via `git rm --cached` (AUTHOR_REVIEW + agent-os note)
-- **Not committed, not pushed**
+- Local REDACT + DROP applied for the open-source tree
+- Author-only handoff notes removed from the public index
